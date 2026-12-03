@@ -1,0 +1,127 @@
+import { grade } from "../domain/answers.js";
+import { remainingTime } from "../domain/timer.js";
+import { bundledReviewProvider } from "../domain/review.js";
+import { createAttemptRepository } from "../data/attempt-repository.js";
+import { createVocabulary } from "../features/notebooks/index.js";
+import { bindExamEvents } from "../features/exam-events.js";
+import { createReviewFeature } from "../features/review.js";
+import { createQuestionsFeature } from "../features/questions.js";
+import { createReadingFeature } from "../features/reading.js";
+import { createWritingFeature } from "../features/writing.js";
+import { createAnnotationsFeature } from "../features/annotations.js";
+import { createHistoryFeature } from "../features/history.js";
+import { createTimerFeature } from "../features/timer.js";
+import { createNavigationFeature } from "../features/navigation.js";
+
+/** Composition root. All DOM, storage, clock and review-provider dependencies enter here. */
+export function startExam(window, options = {}) {
+  const { document } = window;
+  const data =
+    options.data ||
+    JSON.parse(document.querySelector("#test-data").textContent);
+  const now = options.now || (() => window.Date.now());
+  const cleanup = [];
+  const onStorageError = () => {
+    document.querySelector("#storage-warning").hidden = false;
+  };
+  const repository =
+    options.attemptRepository ||
+    createAttemptRepository({
+      storage: options.storage || window.localStorage,
+      key: data.storageKey,
+      highlightMoves: data.highlightMoves,
+      onError: onStorageError,
+    });
+  const record = repository.load();
+  const session = {
+    mode: "reading",
+    groupIndex: 0,
+    writingIndex: 0,
+    writingReferenceHeight: 34,
+    currentQuestion: null,
+    review: null,
+    selection: [],
+    reviewFilter: "all",
+    chatQuestion: null,
+    displayedHistory: [],
+    chatThreads: new Map(),
+  };
+  const vocabulary =
+    options.vocabulary ||
+    createVocabulary(window, {
+      storage: options.storage || window.localStorage,
+    });
+  const provider = options.reviewProvider || bundledReviewProvider;
+  const actions = {
+    attempt: () => session.review || record.attempts[session.mode],
+    save: () => {
+      const saved = repository.save(record);
+      if (!saved) onStorageError();
+      return saved;
+    },
+  };
+  const services = {
+    now,
+    grade: (answers) =>
+      grade(
+        data.groups.flatMap((group) => group.questions),
+        answers,
+      ),
+    remainingTime: (active) => remainingTime(active, now()),
+    reviewReply: (message, number) =>
+      provider.reply(message, number, {
+        data,
+        answers: actions.attempt().answers,
+      }),
+  };
+  const listen = (node, event, handler) => {
+    node.addEventListener(event, handler);
+    cleanup.push(() => node.removeEventListener(event, handler));
+  };
+  const context = {
+    data,
+    record,
+    session,
+    vocabulary,
+    document,
+    window,
+    actions,
+    services,
+    listen,
+    questionRenderers: options.questionRenderers,
+  };
+  Object.assign(actions, createReviewFeature(context));
+  Object.assign(actions, createQuestionsFeature(context));
+  Object.assign(actions, createReadingFeature(context));
+  Object.assign(actions, createWritingFeature(context));
+  Object.assign(actions, createAnnotationsFeature(context));
+  Object.assign(actions, createHistoryFeature(context));
+  Object.assign(actions, createTimerFeature(context));
+  Object.assign(actions, createNavigationFeature(context));
+  bindExamEvents(context);
+  const parameters = new window.URLSearchParams(window.location.search);
+  if (parameters.has("passage")) {
+    const index = data.groups.findIndex(
+      (group) => String(group.passage) === parameters.get("passage"),
+    );
+    if (index >= 0) session.groupIndex = index;
+  }
+  actions.openModule(
+    parameters.get("mode") === "writing" ? "writing" : "reading",
+  );
+  const interval = window.setInterval(actions.tick, 500);
+  return {
+    destroy() {
+      window.clearInterval(interval);
+      cleanup.forEach((dispose) => dispose());
+      vocabulary.closeReading();
+      vocabulary.closeWriting();
+      session.chatThreads.clear();
+      for (const node of document.querySelectorAll(
+        "#history-list, #merge-history, #reading-tab, #writing-tab, #history-button, #start-timer, #reset-timer, #submit, #submit-dialog, #sections, #review-filters, #numbers, #workspace",
+      )) {
+        node.onclick = node.onchange = node.oninput = node.onclose = null;
+      }
+    },
+  };
+}

@@ -1,0 +1,51 @@
+/** Add a study tool here; carousel navigation derives its length from this list. */
+export const studyTools = [
+  {
+    id: "video",
+    shortTitle: "Video Listening",
+    title: "Video Listening",
+    sub: "Watch closely. Listen deeply.",
+    description: "Build listening skills with focused video practice.",
+    image: "video.webp",
+    ready: false,
+  },
+  {
+    id: "speaking",
+    shortTitle: "AI Speaking",
+    title: "AI Speaking Partner",
+    sub: "Speak with confidence",
+    description: "Practise conversations and build speaking confidence.",
+    image: "speaking.webp",
+    ready: false,
+  },
+  {
+    id: "papers",
+    shortTitle: "Past papers",
+    href: "#library",
+    actionLabel: "Open bookshelf",
+    title: "Past paper practice",
+    sub: "Cambridge 14–20",
+    description: "Reading & Writing · 4 tests per book",
+    image: "papers.webp",
+    ready: true,
+  },
+  {
+    id: "writing",
+    shortTitle: "AI Writing",
+    title: "AI Writing Feedback",
+    sub: "Improve your essays",
+    description:
+      "Review your writing and explore clearer ways to express your ideas.",
+    image: "writing.webp",
+    ready: false,
+  },
+  {
+    id: "dictation",
+    shortTitle: "Dictation",
+    title: "Word & Sentence Dictation",
+    sub: "Listen, type and remember",
+    description: "Strengthen vocabulary and listening through dictation.",
+    image: "dictation.webp",
+    ready: false,
+  },
+];

@@ -4,10 +4,11 @@
   "scripts": {
     "dev": "node preview.mjs",
     "build": "python3 build.py",
-    "test": "node tests/home.test.cjs"
+    "test": "python3 build.py && node --test tests/*.test.cjs && python3 -m unittest discover -s tests"
   },
   "devDependencies": {
     "@phosphor-icons/core": "2.1.1",
     "jsdom": "^31.0.1"
-  }
+  },
+  "type": "module"
 }

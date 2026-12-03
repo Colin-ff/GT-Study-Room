@@ -5,7 +5,7 @@ GitHub `Colin-ff/GT-Study-Room` is the only editable source. The live site remai
 ## Change the website
 
 1. Resolve the current GitHub `main` commit. Fetch/pull it into a GitHub checkout and inspect pending work before making changes.
-2. Edit `frontend/`, `bank/`, `assets/`, the builder or repository scripts in that checkout. Run the applicable tests and `python3 build.py`.
+2. Edit `frontend/`, `bank/`, `assets/`, the builder or repository scripts in that checkout. Run `npm test` and inspect affected built pages in a browser.
 3. Commit/push to GitHub (or use the GitHub connector), then verify the full accepted GitHub commit SHA. Use that fixed commit throughout the release rather than a moving `main` reference.
 4. If GitHub access is supplied by a connector, a verified snapshot is acceptable: every file and mode must match the commit's Git tree/blob hashes. Reuse local file caches only after verifying those hashes. Do not use the previous Sites checkout as an unverified source.
 
@@ -54,11 +54,11 @@ After deployment, verify the live page and `https://gstudyroom.space/release.jso
 ## Checks
 
 ```sh
-python3 build.py
-python3 -m unittest discover -s tests -p 'test_prepare_sites_release.py'
+npm ci
+npm test
 ```
 
-For homepage interactions, install the repository's development dependencies when missing, then run `npm test`. The static Python build itself needs no npm dependencies. Existing test IDs and browser storage keys must stay stable.
+The complete suite covers domain rules, browser interactions, extension interfaces, all 28 compiled Cambridge test packs and release integrity. The static Python build itself needs no npm dependencies. Existing test IDs and browser storage keys must stay stable. Do not run test commands inside the Sites mirror; build/release there only through the supported preparation script, which avoids generating Python caches in the source mirror.
 
 ## Automation boundary
 

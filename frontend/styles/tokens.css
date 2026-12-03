@@ -1,0 +1,12 @@
+:root {
+  color-scheme: light;
+  --ink: #193b30;
+  --muted: #526b60;
+  --navy: #123d30;
+  --blue: #087354; /* Compatibility alias for primary actions. */
+  --line: #d4e2d8;
+  --bg: #eef4ee;
+  --paper: #eef4ee;
+  --green: #166746;
+  --red: #a42839;
+}

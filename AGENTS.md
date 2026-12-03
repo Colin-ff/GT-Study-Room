@@ -21,3 +21,11 @@
 - Preserve existing test IDs, local-storage keys, browser records and domain unless the user requests a migration.
 - Keep generated `dist/`, runtime files and credentials out of GitHub. `.openai/github-source.json` is generated deployment provenance, not application source.
 - Run `python3 build.py`, the applicable existing tests, and `python3 -m unittest discover -s tests -p 'test_prepare_sites_release.py'` for deployment changes. Do not add unrelated product changes during release.
+
+## Architecture and acceptance
+
+- Read `docs/ARCHITECTURE.md` for the code map, `docs/MODULE_API.md` for public interfaces, and `docs/DEVELOPMENT.md` for test/acceptance commands. The frontend uses native ES Modules; keep the existing stack unless a task explicitly changes it.
+- HTML templates, styles, app composition, feature controllers, domain rules and repositories have separate responsibilities. Do not move business logic back into page templates or make domain code depend on DOM/storage/UI.
+- Extend question layouts and review providers through `frontend/config/exam-extensions.js`; add homepage tools through `frontend/config/study-tools.js`. Keep general scoring, storage and feature controllers stable.
+- Run `npm test` for the complete check suite. For UI or module-loading changes, also verify the built pages in a real browser. Existing compiled bank baseline fixtures may only change with an explicitly reviewed content change.
+- Shared-file ownership and future multi-agent handoff rules are in `docs/TEAM_WORKFLOW.md`. Claude is not connected by these files; do not claim an execution integration or branch-protection policy has been configured merely by writing instructions.

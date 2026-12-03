@@ -123,7 +123,7 @@ def prepare(source, stage, commit):
     record = {"schema": 1, "repository": REPOSITORY, "commit": commit, "tree": tree,
               "source_file_count": len(entries), "prepared_at": datetime.now(timezone.utc).isoformat()}
     (stage / ".openai/github-source.json").write_text(json.dumps(record, indent=2) + "\n")
-    subprocess.run([sys.executable, "build.py"], cwd=stage, check=True)
+    subprocess.run([sys.executable, "-B", "build.py"], cwd=stage, check=True)
     (stage / "dist/release.json").write_text(json.dumps(record, indent=2) + "\n")
     return verify(source, stage, commit)
 

@@ -59,6 +59,12 @@ The question bank contains Cambridge IELTS 14–20 General Training, with four t
 | Path | Purpose |
 | --- | --- |
 | `frontend/` | Catalog and exam page templates, styling and browser-side logic |
+| `frontend/domain/` | Scoring, timer, history/highlight rules and bundled review logic |
+| `frontend/features/` | Reading, writing, review, annotations and notebook controllers |
+| `frontend/data/` | Browser-storage adapters with stable record keys |
+| `frontend/config/` and `frontend/questions/` | Registered tools, review providers and extensible question renderers |
+| `frontend/styles/` | Shared visual tokens and page styles |
+| `buildlib/` | Bank validation/compatibility and fingerprinted native-module assets |
 | `bank/` | One JSON file per test with passages, questions, answer keys and available writing references |
 | `bank/reviews/` | Question-by-question evidence anchors, explanations, passage summaries and vocabulary; loaded automatically when present |
 | `importers/` | PDF extraction and OCR scripts for the matching Cambridge editions |
@@ -66,6 +72,12 @@ The question bank contains Cambridge IELTS 14–20 General Training, with four t
 | `dist/` | Generated HTML output, served by any static web host |
 
 Scoring, timers and progress run in the browser. The Python builder runs offline before deployment. The app needs no application server, API keys or database.
+
+## Development and module contracts
+
+Start with [the code map](docs/ARCHITECTURE.md), [module interfaces](docs/MODULE_API.md), [development and acceptance](docs/DEVELOPMENT.md), and [team workflow](docs/TEAM_WORKFLOW.md). These document what each file owns and how features communicate. The frontend uses native ES Modules, so run a local HTTP server rather than opening HTML files directly.
+
+For all tests, install development dependencies with `npm ci`, then run `npm test` (Node.js 24 and Python required). The checks cover core exam behavior, domain/storage contracts, homepage interactions, bank compatibility and deployment integrity. GitHub Actions runs the same checks on main pushes and pull requests; publishing Sites remains a separate explicit release.
 
 ## Add a question pack
 

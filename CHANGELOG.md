@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-04 — Core regression tests and modular frontend
+
+- Establish the original exam behavior with 14 regression scenarios before extraction, then split the exam template into native ES modules for reading, writing, review, annotations, timers, history and notebook UI.
+- Separate scoring, history/range/timer rules and storage repositories from DOM controllers. Preserve existing record keys and all 28 compiled Cambridge question payloads.
+- Add explicit storage, review-provider and question-renderer interfaces, registered extension points and a shared visual token file. Move old book compatibility rules into bank configuration and remove duplicate legacy source files.
+- Publish client modules under a content-derived directory so a release loads matching entry points, imports and styles. Build clean output and generate bookshelf volumes from the available question packs.
+- Add architecture/domain/interaction/build checks, CI, a code map, API contracts, developer onboarding and future multi-agent ownership/acceptance rules. Claude execution remains a later integration.
+
 ## 2026-12-04 — GitHub as the single source for Sites releases
 
 - Make the GitHub repository the only development source. Keep Sites as a deployment mirror with the same `frontend/` layout, domain and audience.
