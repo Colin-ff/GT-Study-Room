@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04 — GitHub as the single source for Sites releases
+
+- Make the GitHub repository the only development source. Keep Sites as a deployment mirror with the same `frontend/` layout, domain and audience.
+- Add repository working rules, a deployment guide and a release preparation/verification script that checks a committed source tree and rejects direct staging edits.
+- Build releases from clean output and publish the source GitHub commit at `/release.json`. Preserve existing question IDs, browser records and the preceding Sites version for rollback.
+
 ## 2026-11-28 — Forest-green practice theme
 
 - Carry the homepage palette into Reading, Writing, test lists, vocabulary sidebars and history/review dialogs. Use dark forest navigation, emerald controls, sage borders and warm paper reading surfaces.

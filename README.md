@@ -91,5 +91,9 @@ Review extracted text, blank positions and answer keys before publishing a pack.
 
 ## Deploy
 
-Run `python3 build.py` and publish the contents of `dist/` with a static web host. Keep the same site address across updates to retain access to existing browser progress.
+GitHub is the single source of application code. Develop in a checkout of this repository, test, commit and push to GitHub, then deploy that exact accepted commit. Sites is the hosting destination and keeps a generated deployment mirror; do not edit application files there or translate the `frontend/` layout into a second source layout.
+
+The release script checks committed file hashes, prepares a clean build and records the source commit in the published `/release.json`. A GitHub push alone does not publish Sites; the Sites publishing tools still perform the release. No unattended auto-deploy is configured.
+
+See [the deployment guide](DEPLOYMENT.md) and [repository working rules](AGENTS.md). Keep the same site address across updates to retain access to existing browser progress.
 
