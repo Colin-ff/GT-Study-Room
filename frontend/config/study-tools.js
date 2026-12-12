@@ -1,24 +1,6 @@
 /** Add a study tool here; carousel navigation derives its length from this list. */
 export const studyTools = [
   {
-    id: "video",
-    shortTitle: "Video Listening",
-    title: "Video Listening",
-    sub: "Watch closely. Listen deeply.",
-    description: "Build listening skills with focused video practice.",
-    image: "video.webp",
-    ready: false,
-  },
-  {
-    id: "speaking",
-    shortTitle: "AI Speaking",
-    title: "AI Speaking Partner",
-    sub: "Speak with confidence",
-    description: "Practise conversations and build speaking confidence.",
-    image: "speaking.webp",
-    ready: false,
-  },
-  {
     id: "papers",
     shortTitle: "Past papers",
     href: "#library",
@@ -26,17 +8,17 @@ export const studyTools = [
     title: "Past paper practice",
     sub: "Cambridge 14–20",
     description: "Reading & Writing · 4 tests per book",
-    image: "papers.webp",
+    image: "icons/book-open.svg",
     ready: true,
   },
   {
     id: "writing",
-    shortTitle: "AI Writing",
+    shortTitle: "Writing feedback",
     title: "AI Writing Feedback",
     sub: "Improve your essays",
     description:
       "Review your writing and explore clearer ways to express your ideas.",
-    image: "writing.webp",
+    image: "icons/pencil-simple.svg",
     ready: false,
   },
   {
@@ -45,7 +27,25 @@ export const studyTools = [
     title: "Word & Sentence Dictation",
     sub: "Listen, type and remember",
     description: "Strengthen vocabulary and listening through dictation.",
-    image: "dictation.webp",
+    image: "icons/waveform.svg",
+    ready: false,
+  },
+  {
+    id: "video",
+    shortTitle: "Video Listening",
+    title: "Video Listening",
+    sub: "Watch closely. Listen deeply.",
+    description: "Build listening skills with focused video practice.",
+    image: "icons/headphones.svg",
+    ready: false,
+  },
+  {
+    id: "speaking",
+    shortTitle: "AI Speaking",
+    title: "AI Speaking Partner",
+    sub: "Speak with confidence",
+    description: "Practise conversations and build speaking confidence.",
+    image: "icons/microphone.svg",
     ready: false,
   },
 ];

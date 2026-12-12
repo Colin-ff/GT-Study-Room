@@ -16,28 +16,12 @@ export function createStudyToolsFeature(window, tools, books) {
     return d;
   }
   function featureRender() {
-    const stage = $("#feature-stage"),
-      w = stage.clientWidth;
-    const width = w < 500 ? 188 : 224;
-    const spread = Math.min(170, Math.max(40, (w - width * 0.64) / 4 - 6));
     [...$("#feature-cards").children].forEach((card, i) => {
-      const d = relativeIndex(i, featureIndex, features.length),
-        a = Math.abs(d),
-        scale = [1, 0.83, 0.64][Math.min(a, 2)];
-      card.style.visibility = a <= 2 ? "visible" : "hidden";
-      card.querySelector("h3").textContent =
-        d === 0
-          ? features[i].title
-          : features[i].shortTitle || features[i].title;
-      card.style.transform = `translateX(${d * spread}px) scale(${scale}) rotateY(${-Math.sign(d) * (a === 1 ? 14 : 23)}deg)`;
-      card.style.zIndex = String(5 - a);
-      card.style.setProperty(
-        "--label-offset",
-        d < 0 ? "-20px" : d > 0 ? "20px" : "0px",
-      );
-      card.style.opacity = a === 2 ? ".85" : "1";
-      card.classList.toggle("is-active", d === 0);
-      card.setAttribute("aria-pressed", String(d === 0));
+      const distance = Math.abs(relativeIndex(i, featureIndex, features.length));
+      card.hidden = distance > 2;
+      card.style.visibility = card.hidden ? "hidden" : "visible";
+      card.classList.toggle("is-active", i === featureIndex);
+      card.setAttribute("aria-pressed", String(i === featureIndex));
     });
     [...$("#feature-dots").children].forEach((b, i) =>
       b.setAttribute("aria-pressed", String(i === featureIndex)),
@@ -60,7 +44,7 @@ export function createStudyToolsFeature(window, tools, books) {
       "aria-label",
       f.title + (f.ready ? " — available" : " — coming soon"),
     );
-    card.innerHTML = `<img class="feature-image" src="assets/${f.image}" alt="" draggable="false"><h3>${f.title}</h3><small>${f.sub}</small><span class="card-badge ${f.ready ? "available" : ""}">${f.ready ? "Available now" : "Coming soon"}</span>`;
+    card.innerHTML = `<img class="feature-image" src="assets/${f.image}" alt="" draggable="false"><span class="feature-label"><span class="feature-name">${f.shortTitle || f.title}</span><span class="feature-meta">${f.ready ? f.sub : "Coming soon"}</span></span>`;
     card.onclick = () => {
       if (featureIndex === i && f.ready) location.href = f.href || "#library";
       else {
