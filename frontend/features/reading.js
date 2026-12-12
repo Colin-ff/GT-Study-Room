@@ -160,10 +160,15 @@ export function createReadingFeature(context) {
               <button id="clear-all" role="menuitem" title="Clear all highlights in this passage and its questions" disabled>Clear all highlights</button>
             </div>
           </div>
-          <button id="save-vocabulary" title="Select a word or phrase of up to 180 characters" disabled>Add to vocabulary</button>
-          <button id="open-vocabulary">Passage vocabulary</button>
-        </div><span id="vocab-selection-status" role="status"></span>
+        </div>
+        <a id="open-vocabulary" class="vocabulary-link" href="#passage-vocabulary">Vocabulary</a>
+        <span id="vocab-selection-status" role="status"></span>
       </div><article class="scroll passage" id="passage"></article></section>
+      <div id="selection-tools" role="group" aria-label="Selected text actions" hidden>
+        <button type="button" data-highlight-color="yellow" aria-label="Highlight yellow" title="Highlight yellow"></button>
+        <button type="button" data-highlight-color="green" aria-label="Highlight green" title="Highlight green"></button>
+        <button type="button" id="save-vocabulary" aria-label="Add to vocabulary">+ Vocabulary</button>
+      </div>
       <section class="panel"><div class="panel-bar"><span class="eyebrow">Questions ${group.first}–${group.last}</span><span class="muted" id="reading-progress"></span></div>
         <div class="scroll" id="questions"><h2>${group.kind}</h2><p class="muted">${escapeHtml(group.instruction)}</p>
         ${group.kind === "True / False / Not Given" ? '<p class="muted"><strong>TRUE</strong> if the statement agrees with the information<br><strong>FALSE</strong> if it contradicts the information<br><strong>NOT GIVEN</strong> if there is no information on this</p>' : ""}

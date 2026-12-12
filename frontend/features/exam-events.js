@@ -75,6 +75,11 @@ export function bindExamEvents(context) {
     if (button) actions.selectQuestion(Number(button.dataset.jump));
   };
   $("#workspace").onclick = (event) => {
+    if (event.target.closest("#open-vocabulary")) {
+      event.preventDefault();
+      actions.openPassageVocabulary();
+      return;
+    }
     const button = event.target.closest("button");
     if (!button) return;
     if (button.dataset.evidence)
@@ -113,7 +118,7 @@ export function bindExamEvents(context) {
       actions.closeClearMenu(true);
     }
     if (button.id === "save-vocabulary") actions.saveSelectedVocabulary();
-    if (button.id === "open-vocabulary") actions.openPassageVocabulary();
+    if (button.dataset.highlightColor) actions.highlight(button.dataset.highlightColor);
     if (button.id === "open-writing-notes") vocabulary.openWritingNotes();
     if (button.dataset.flag) {
       const number = button.dataset.flag;
@@ -165,6 +170,13 @@ export function bindExamEvents(context) {
     actions.render();
   };
   listen(document, "selectionchange", actions.captureSelection);
+  const hideSelectionTools = () => {
+    const tools = $("#selection-tools");
+    if (tools) tools.hidden = true;
+  };
+  listen(document, "keydown", (event) => {
+    if (event.key === "Escape") hideSelectionTools();
+  });
   listen(document, "click", (event) => {
     if (!event.target.closest(".clear-tools")) actions.closeClearMenu();
   });
@@ -202,7 +214,7 @@ export function bindExamEvents(context) {
     }
   });
   listen($("#workspace"), "pointerdown", (event) => {
-    if (event.target.closest("#highlight, .clear-tools, #save-vocabulary"))
+    if (event.target.closest("#highlight, .clear-tools, #selection-tools"))
       event.preventDefault();
   });
 }

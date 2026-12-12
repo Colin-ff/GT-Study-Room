@@ -776,3 +776,37 @@ mark.highlight-yellow {
   padding: 2px 4px;
   font-size: 11px;
 }
+
+.vocabulary-link {
+  color: inherit;
+  font-size: 0.875rem;
+  text-underline-offset: 3px;
+}
+#selection-tools:not([hidden]) {
+  position: fixed;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px;
+  color: #253224;
+  background: white;
+  border: 1px solid #dce3dc;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px #25322426;
+  user-select: none;
+}
+#selection-tools button {
+  min-height: 28px;
+  padding: 2px 7px;
+}
+#selection-tools [data-highlight-color] {
+  width: 28px;
+  border-color: #b4bd94;
+}
+#selection-tools [data-highlight-color="yellow"] {
+  background: #ffdf7a;
+}
+#selection-tools [data-highlight-color="green"] {
+  background: #a9e2a4;
+}
