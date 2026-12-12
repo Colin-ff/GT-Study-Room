@@ -31,6 +31,66 @@ body.room:before {
     url("../../../forest.webp") center/cover no-repeat;
   z-index: -2;
 }
+.falling-foliage {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.room:has(#home-view[hidden]) .falling-foliage {
+  display: none;
+}
+.falling-foliage span {
+  position: absolute;
+  top: 0;
+  left: var(--start);
+  width: var(--size, 10px);
+  height: var(--size, 10px);
+  animation: foliage-fall var(--fall) var(--delay) linear infinite;
+}
+.falling-foliage span::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 74%;
+  background: linear-gradient(145deg, #b0ba72, #607d4e);
+  border-radius: 78% 4% 77% 5%;
+  animation: foliage-turn var(--turn, 9s) var(--delay) ease-in-out infinite;
+}
+.falling-foliage .petal::before {
+  background: linear-gradient(145deg, #efc8c6, #bd878e);
+  border-radius: 64% 41% 72% 35%;
+}
+.falling-foliage span:nth-child(1) { --start: 5%; --drift: 70px; --fall: 28s; --delay: -23s; }
+.falling-foliage span:nth-child(2) { --start: 15%; --drift: -45px; --fall: 33s; --delay: -7s; --size: 8px; }
+.falling-foliage span:nth-child(3) { --start: 34%; --drift: 118px; --fall: 37s; --delay: -31s; --turn: 13s; }
+.falling-foliage span:nth-child(4) { --start: 46%; --drift: -80px; --fall: 26s; --delay: -13s; --size: 6px; }
+.falling-foliage span:nth-child(5) { --start: 61%; --drift: 104px; --fall: 35s; --delay: -19s; --size: 12px; }
+.falling-foliage span:nth-child(6) { --start: 74%; --drift: -65px; --fall: 31s; --delay: -26s; --size: 7px; --turn: 11s; }
+.falling-foliage span:nth-child(7) { --start: 88%; --drift: -48px; --fall: 29s; --delay: -3s; --turn: 12s; }
+.falling-foliage span:nth-child(8) { --start: 95%; --drift: 42px; --fall: 38s; --delay: -12s; --size: 8px; }
+@keyframes foliage-fall {
+  0% { transform: translate3d(0, -4vh, 0); opacity: 0; }
+  13% { opacity: 0.47; }
+  28% { transform: translate3d(calc(var(--drift) * 0.38), 25vh, 0); }
+  50% { transform: translate3d(calc(var(--drift) * 0.24), 48vh, 0); }
+  77% { transform: translate3d(calc(var(--drift) * 0.82), 79vh, 0); opacity: 0.4; }
+  100% { transform: translate3d(var(--drift), 105vh, 0); opacity: 0; }
+}
+@keyframes foliage-turn {
+  0%, 100% { transform: rotate(-35deg) scaleX(1); }
+  45% { transform: rotate(43deg) scaleX(0.55); }
+  72% { transform: rotate(19deg) scaleX(0.88); }
+}
+@media (max-width: 700px) {
+  .falling-foliage span:is(:nth-child(3), :nth-child(4), :nth-child(7), :nth-child(8)) {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .falling-foliage { display: none; }
+}
 a {
   color: inherit;
   text-decoration: none;
