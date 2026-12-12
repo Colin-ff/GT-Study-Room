@@ -12,6 +12,8 @@ export function createReviewFeature(context) {
   }
 
   function matchesFilter(question) {
+    if (session.reviewFilter === "flagged")
+      return Boolean(actions.attempt().flags?.[question.id]);
     if (!actions.hasReview() || session.reviewFilter === "all") return true;
     const answers = actions.attempt().answers;
     if (!normalize(answers[question.id]))
@@ -27,13 +29,17 @@ export function createReviewFeature(context) {
 
   function renderReviewFilters() {
     const filters = $("#review-filters");
-    filters.hidden = !actions.hasReview();
+    const active = actions.attempt();
+    const hasFlags = Object.values(active.flags || {}).some(Boolean);
+    const explanationsAvailable = actions.hasReview();
+    filters.hidden =
+      session.mode !== "reading" || !active.submittedAt || (!hasFlags && !explanationsAvailable);
     filters.innerHTML = filters.hidden
       ? ""
       : [
           ["all", "All questions"],
-          ["wrong", "Wrong answers"],
-          ["unanswered", "Unanswered"],
+          ...(explanationsAvailable ? [["wrong", "Wrong answers"], ["unanswered", "Unanswered"]] : []),
+          ...(hasFlags ? [["flagged", "Flagged"]] : []),
         ]
           .map(
             ([value, label]) =>

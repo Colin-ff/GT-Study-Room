@@ -21,7 +21,7 @@ export function createQuestionsFeature(context) {
     return active.submittedAt
       ? ""
       : `<button class="flag" data-flag="${number}" aria-label="Flag question ${number}"
-      aria-pressed="${Boolean(active.flags[number])}">Flag</button>`;
+      aria-pressed="${Boolean(active.flags?.[number])}">Flag</button>`;
   }
 
   function resultMarkup(question, active) {
@@ -29,6 +29,9 @@ export function createQuestionsFeature(context) {
     return (
       `<p class="key ${correct ? "right-text" : "wrong-text"}">${correct ? "Correct" : "Incorrect"} · Your answer:
       ${escapeHtml(active.answers[question.id] || "—")} · Answer key: <strong>${escapeHtml(question.answer)}</strong></p>` +
+      (active.flags?.[question.id]
+        ? '<span class="review-flag">Flagged</span>'
+        : "") +
       (actions.hasReview()
         ? `<div class="review-actions"><button data-evidence="${question.id}">Locate evidence</button><button data-explain="${question.id}" lang="zh">题目解析</button></div>`
         : "")

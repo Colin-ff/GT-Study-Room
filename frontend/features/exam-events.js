@@ -14,6 +14,12 @@ export function bindExamEvents(context) {
 
   $("#start-timer").onclick = actions.toggleTimer;
   $("#reset-timer").onclick = actions.resetTimer;
+  listen($("#begin-mock"), "click", () => {
+    if (!session.isMock) return;
+    actions.startTimer();
+    actions.render();
+    $("#sections button[aria-pressed='true']")?.focus();
+  });
 
   $("#submit").onclick = () => {
     if (session.review) {
@@ -53,7 +59,7 @@ export function bindExamEvents(context) {
   };
   $("#review-filters").onclick = (event) => {
     const filter = event.target.closest("[data-filter]")?.dataset.filter;
-    if (!actions.hasReview() || !filter) return;
+    if (!filter || session.mode !== "reading" || !actions.attempt().submittedAt) return;
     session.reviewFilter = filter;
     session.chatQuestion = null;
     session.currentQuestion = null;
@@ -111,7 +117,7 @@ export function bindExamEvents(context) {
     if (button.id === "open-writing-notes") vocabulary.openWritingNotes();
     if (button.dataset.flag) {
       const number = button.dataset.flag;
-      const flags = actions.attempt().flags;
+      const flags = (actions.attempt().flags ||= {});
       flags[number] = !flags[number];
       button.setAttribute("aria-pressed", flags[number]);
       actions.save();
@@ -129,7 +135,9 @@ export function bindExamEvents(context) {
   });
   $("#workspace").oninput = (event) => {
     const input = event.target;
-    if (actions.attempt().submittedAt) return;
+    const active = actions.attempt();
+    if (session.isMock && active.deadline) actions.tick();
+    if (active.submittedAt || (session.isMock && !active.deadline)) return;
     if (input.dataset.answer) {
       actions.startTimer();
       actions.attempt().answers[input.dataset.answer] = input.value;

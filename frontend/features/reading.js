@@ -23,7 +23,7 @@ export function createReadingFeature(context) {
                   ? "right"
                   : "wrong"
                 : "";
-              const flag = active.flags[question.id];
+              const flag = active.flags?.[question.id];
               return `<button data-jump="${question.id}" class="${answered ? "answered" : ""} ${flag ? "flagged" : ""} ${result}" aria-label="Question ${question.id}${flag ? ", flagged" : ""}" aria-current="${question.id === session.currentQuestion}">${question.id}</button>`;
             })
             .join("")

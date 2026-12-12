@@ -6,6 +6,7 @@ async function mount({
   saved,
   storage,
   mode = "reading",
+  mock = false,
   blocked = false,
   book = 14,
   number = 1,
@@ -17,14 +18,14 @@ async function mount({
     console = new VirtualConsole();
   console.on("jsdomError", (error) => errors.push(error.message));
   const dom = new JSDOM(html, {
-    url: `https://gstudyroom.space/tests/cambridge-${book}-gt/test-${number}?mode=${mode}`,
+    url: `https://gstudyroom.space/tests/cambridge-${book}-gt/test-${number}?mode=${mode}${mock ? "&practice=mock" : ""}`,
     runScripts: "outside-only",
     pretendToBeVisual: true,
     virtualConsole: console,
   });
   const w = dom.window,
     d = w.document;
-  const key = `cambridge-${book}-gt-test-${number}-v2`;
+  const key = `cambridge-${book}-gt-test-${number}-v2${mock ? ":mock" : ""}`;
   const values = new Map(Object.entries(storage || {}));
   if (saved) values.set(key, JSON.stringify(saved));
   const port = {

@@ -12,7 +12,7 @@
         <a class="home-link" href="__BOOK_URL__">‹ Book tests</a>
         <div class="brand">
           <span class="eyebrow">G Study Room · __BOOK_LABEL__</span
-          ><strong>__TEST_LABEL__</strong>
+          ><strong id="exam-title">__TEST_LABEL__</strong>
         </div>
       </div>
       <nav class="tabs" aria-label="Module">
@@ -20,6 +20,7 @@
         ><button id="writing-tab">Writing</button>
       </nav>
       <div class="actions">
+        <a id="exam-mode-link" class="exam-mode-link">Mock exam</a>
         <span id="clock" aria-label="Time remaining"></span
         ><span class="timer-controls" role="group" aria-label="Timer controls"
           ><button
@@ -42,6 +43,11 @@
       </div>
     </header>
     <main class="shell">
+      <div id="mock-start" class="mock-start" hidden>
+        <h1 id="mock-title"></h1>
+        <p>60 minutes. The timer runs continuously and submits your work when time is up.</p>
+        <button id="begin-mock" type="button" class="primary">Start mock exam</button>
+      </div>
       <nav class="section-nav" id="sections" aria-label="Question groups"></nav>
       <nav class="numbers" id="numbers" aria-label="Question numbers"></nav>
       <nav
