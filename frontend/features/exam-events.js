@@ -75,11 +75,6 @@ export function bindExamEvents(context) {
     if (button) actions.selectQuestion(Number(button.dataset.jump));
   };
   $("#workspace").onclick = (event) => {
-    if (event.target.closest("#open-vocabulary")) {
-      event.preventDefault();
-      actions.openPassageVocabulary();
-      return;
-    }
     const button = event.target.closest("button");
     if (!button) return;
     if (button.dataset.evidence)
@@ -118,6 +113,7 @@ export function bindExamEvents(context) {
       actions.closeClearMenu(true);
     }
     if (button.id === "save-vocabulary") actions.saveSelectedVocabulary();
+    if (button.id === "open-vocabulary") actions.openPassageVocabulary();
     if (button.dataset.highlightColor) actions.highlight(button.dataset.highlightColor);
     if (button.id === "open-writing-notes") vocabulary.openWritingNotes();
     if (button.dataset.flag) {
@@ -169,11 +165,24 @@ export function bindExamEvents(context) {
     $("#history").close();
     actions.render();
   };
-  listen(document, "selectionchange", actions.captureSelection);
+  let selectingWithMouse = false;
   const hideSelectionTools = () => {
     const tools = $("#selection-tools");
     if (tools) tools.hidden = true;
   };
+  listen(document, "selectionchange", () => {
+    if (!selectingWithMouse) actions.captureSelection();
+  });
+  listen(document, "pointerup", () => {
+    if (!selectingWithMouse) return;
+    selectingWithMouse = false;
+    actions.captureSelection();
+  });
+  listen(document, "pointercancel", () => {
+    selectingWithMouse = false;
+  });
+  listen(document, "scroll", hideSelectionTools, true);
+  listen(context.window, "resize", hideSelectionTools);
   listen(document, "keydown", (event) => {
     if (event.key === "Escape") hideSelectionTools();
   });
@@ -214,7 +223,11 @@ export function bindExamEvents(context) {
     }
   });
   listen($("#workspace"), "pointerdown", (event) => {
-    if (event.target.closest("#highlight, .clear-tools, #selection-tools"))
+    if (event.target.closest("#highlight, .clear-tools, #selection-tools")) {
       event.preventDefault();
+    } else if (event.pointerType === "mouse" && event.button === 0) {
+      selectingWithMouse = Boolean(event.target.closest("#passage, #questions"));
+      hideSelectionTools();
+    }
   });
 }

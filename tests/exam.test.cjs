@@ -220,6 +220,20 @@ test("highlights support both colours, partial clearing and passage-scoped clear
   assert.ok(Object.keys(x.record().attempts.reading.highlights).length > 0);
 });
 
+test("selected text opens the color buttons and Escape dismisses the popup", async (t) => {
+  const x = await mount();
+  t.after(() => x.close());
+  x.w.Range.prototype.getBoundingClientRect = () => ({ left: 80, top: 80, bottom: 96, width: 90 });
+  x.select("#passage h1", 0, 8);
+  assert.equal(x.q("#selection-tools").hidden, false);
+  x.click('[data-highlight-color="green"]');
+  assert.deepEqual(x.record().attempts.reading.highlights["0:title"], [[0, 8, "green"]]);
+  assert.equal(x.q("#selection-tools").hidden, true);
+  x.select("#passage h1", 0, 8);
+  x.d.dispatchEvent(new x.w.KeyboardEvent("keydown", { key: "Escape" }));
+  assert.equal(x.q("#selection-tools").hidden, true);
+});
+
 test("review permits passage/question annotations and vocabulary while answers remain locked", async (t) => {
   const submitted = attempt({ submittedAt: 100, answers: { 1: "TRUE" } });
   const x = await mount({
@@ -234,6 +248,9 @@ test("review permits passage/question annotations and vocabulary while answers r
   x.select("#q1 .qtext", 0, 4);
   assert.equal(x.q("#save-vocabulary").disabled, false);
   x.click("#save-vocabulary");
+  assert.equal(x.q("#vocab-sidebar"), null);
+  assert.equal(x.q("#vocab-selection-status").textContent, "Saved to vocabulary");
+  x.click("#open-vocabulary");
   assert.match(x.q("#vocab-sidebar").textContent, /Only/);
   x.select("#passage h1", 0, 10);
   x.click("#highlight");

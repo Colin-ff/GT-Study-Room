@@ -122,9 +122,7 @@ export function createAnnotationsFeature(context) {
 
   function vocabularyAvailable() {
     const link = $("#open-vocabulary");
-    if (!link || link.hidden) return false;
-    const style = window.getComputedStyle(link);
-    return style.display !== "none" && style.visibility !== "hidden";
+    return Boolean(link && !link.hidden);
   }
 
   function updateSelectionTools() {
@@ -215,6 +213,7 @@ export function createAnnotationsFeature(context) {
   }
 
   function openPassageVocabulary(focusKey, focus = true, manual = false) {
+    if (!vocabularyAvailable()) return;
     const passage = data.groups[session.groupIndex].passage;
     vocabulary.open({
       title: "Vocabulary · " + data.passages[passage].title,
@@ -233,10 +232,12 @@ export function createAnnotationsFeature(context) {
     const passage = data.groups[session.groupIndex].passage;
     const { title } = data.passages[passage];
     try {
-      const key = vocabulary.add(data.vocabularyKey, passage, title, text);
-      $("#vocab-selection-status").textContent = "";
+      vocabulary.add(data.vocabularyKey, passage, title, text);
+      $("#vocab-selection-status").textContent = "Saved to vocabulary";
       window.getSelection().removeAllRanges();
-      actions.openPassageVocabulary(key);
+      session.selection = [];
+      actions.updateSelectionTools();
+      if (vocabulary.isOpen()) actions.openPassageVocabulary(undefined, false);
     } catch {
       $("#vocab-selection-status").textContent =
         "Could not save vocabulary in this browser.";

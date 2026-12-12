@@ -161,7 +161,7 @@ export function createReadingFeature(context) {
             </div>
           </div>
         </div>
-        <a id="open-vocabulary" class="vocabulary-link" href="#passage-vocabulary">Vocabulary</a>
+        <button type="button" id="open-vocabulary" class="vocabulary-link" ${session.isMock && !active.submittedAt ? "hidden" : ""}>Vocabulary</button>
         <span id="vocab-selection-status" role="status"></span>
       </div><article class="scroll passage" id="passage"></article></section>
       <div id="selection-tools" role="group" aria-label="Selected text actions" hidden>

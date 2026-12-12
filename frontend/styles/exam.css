@@ -121,9 +121,7 @@ header button[aria-pressed="true"]:hover {
 .mock-exam .timer-controls[hidden],
 .mock-exam #sections[hidden],
 .mock-exam #numbers[hidden],
-.mock-exam #study-layout[hidden],
-.mock-exam #open-vocabulary,
-.mock-exam #save-vocabulary {
+.mock-exam #study-layout[hidden] {
   display: none;
 }
 .section-nav,
@@ -779,8 +777,18 @@ mark.highlight-yellow {
 
 .vocabulary-link {
   color: inherit;
+  background: transparent;
+  border-color: transparent;
   font-size: 0.875rem;
+  text-decoration: underline;
   text-underline-offset: 3px;
+}
+#vocab-selection-status:empty {
+  display: none;
+}
+#vocab-selection-status {
+  color: var(--ink);
+  font-size: 12px;
 }
 #selection-tools:not([hidden]) {
   position: fixed;

@@ -77,9 +77,9 @@ export function startExam(window, options = {}) {
         answers: actions.attempt().answers,
       }),
   };
-  const listen = (node, event, handler) => {
-    node.addEventListener(event, handler);
-    cleanup.push(() => node.removeEventListener(event, handler));
+  const listen = (node, event, handler, options) => {
+    node.addEventListener(event, handler, options);
+    cleanup.push(() => node.removeEventListener(event, handler, options));
   };
   const context = {
     data,
