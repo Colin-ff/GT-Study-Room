@@ -43,6 +43,45 @@ test("answers, flags and writing drafts survive reload and remain independent", 
   assert.equal(y.q("#draft").value, "A separate second task.");
 });
 
+test("flagged questions stay visible and filterable after submission and in history", async (t) => {
+  const legacy = attempt();
+  delete legacy.flags;
+  const x = await mount({ saved: { attempts: { reading: legacy }, history: [] } });
+  t.after(() => x.close());
+  assert.equal(x.q('[data-flag="1"]').getAttribute("aria-pressed"), "false");
+  x.click('[data-flag="1"]');
+  x.submit();
+  assert.equal(x.q("#q1 .review-flag").textContent, "Flagged");
+  x.click('[data-filter="flagged"]');
+  assert.equal(x.d.querySelectorAll("[data-jump]").length, 1);
+  assert.ok(x.q('[data-jump="1"].flagged'));
+  x.click("#history-button");
+  x.click('[data-review="0"]');
+  assert.ok(x.q("#q1 .review-flag"));
+});
+
+test("mock starts separately, keeps time on reload and submits without changing practice", async (t) => {
+  const practice = await mount();
+  t.after(() => practice.close());
+  practice.input('[data-answer="1"][value="TRUE"]', "TRUE");
+  const mock = await mount({ mock: true, storage: Object.fromEntries(practice.values) });
+  t.after(() => mock.close());
+  assert.equal(mock.q("#mock-start").hidden, false);
+  assert.equal(mock.q("#study-layout").hidden, true);
+  mock.click("#begin-mock");
+  assert.equal(mock.q("#study-layout").hidden, false);
+  assert.equal(mock.q(".timer-controls").hidden, true);
+  assert.equal(mock.q("#writing-tab").disabled, true);
+  assert.equal(mock.q('[data-answer="1"][value="TRUE"]').checked, false);
+  const resumed = await mount({ mock: true, storage: Object.fromEntries(mock.values) });
+  t.after(() => resumed.close());
+  assert.equal(resumed.q("#mock-start").hidden, true);
+  resumed.advance(3600000);
+  assert.equal(resumed.q("#clock").textContent, "Finished");
+  assert.equal(resumed.record().history.length, 1);
+  assert.equal(resumed.values.get(practice.key), practice.values.get(practice.key));
+});
+
 test("timer auto-starts, pauses durably, resumes, resets, and expires once", async (t) => {
   const x = await mount();
   t.after(() => x.close());
@@ -181,6 +220,20 @@ test("highlights support both colours, partial clearing and passage-scoped clear
   assert.ok(Object.keys(x.record().attempts.reading.highlights).length > 0);
 });
 
+test("selected text opens the color buttons and Escape dismisses the popup", async (t) => {
+  const x = await mount();
+  t.after(() => x.close());
+  x.w.Range.prototype.getBoundingClientRect = () => ({ left: 80, top: 80, bottom: 96, width: 90 });
+  x.select("#passage h1", 0, 8);
+  assert.equal(x.q("#selection-tools").hidden, false);
+  x.click('[data-highlight-color="green"]');
+  assert.deepEqual(x.record().attempts.reading.highlights["0:title"], [[0, 8, "green"]]);
+  assert.equal(x.q("#selection-tools").hidden, true);
+  x.select("#passage h1", 0, 8);
+  x.d.dispatchEvent(new x.w.KeyboardEvent("keydown", { key: "Escape" }));
+  assert.equal(x.q("#selection-tools").hidden, true);
+});
+
 test("review permits passage/question annotations and vocabulary while answers remain locked", async (t) => {
   const submitted = attempt({ submittedAt: 100, answers: { 1: "TRUE" } });
   const x = await mount({
@@ -195,6 +248,9 @@ test("review permits passage/question annotations and vocabulary while answers r
   x.select("#q1 .qtext", 0, 4);
   assert.equal(x.q("#save-vocabulary").disabled, false);
   x.click("#save-vocabulary");
+  assert.equal(x.q("#vocab-sidebar"), null);
+  assert.equal(x.q("#vocab-selection-status").textContent, "Saved to vocabulary");
+  x.click("#open-vocabulary");
   assert.match(x.q("#vocab-sidebar").textContent, /Only/);
   x.select("#passage h1", 0, 10);
   x.click("#highlight");

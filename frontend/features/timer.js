@@ -26,6 +26,10 @@ export function createTimerFeature(context) {
     toggle.title = label;
     toggle.disabled = $("#reset-timer").disabled = Boolean(active.submittedAt);
     const remaining = Math.ceil(services.remainingTime(active) / 1000);
+    $("#clock").classList.toggle(
+      "mock-time-low",
+      session.isMock && running && remaining <= 300,
+    );
     $("#clock").textContent = active.submittedAt
       ? "Finished"
       : [Math.floor(remaining / 60), remaining % 60]
@@ -60,7 +64,7 @@ export function createTimerFeature(context) {
 
   function toggleTimer() {
     const active = actions.attempt();
-    if (active.submittedAt) return;
+    if (session.isMock || active.submittedAt) return;
     actions.tick();
     if (active.submittedAt) return;
     toggleTimerState(active, services.now());
@@ -69,7 +73,7 @@ export function createTimerFeature(context) {
   }
   function resetTimer() {
     const active = actions.attempt();
-    if (active.submittedAt) return;
+    if (session.isMock || active.submittedAt) return;
     resetTimerState(active);
     actions.save();
     actions.showTime();

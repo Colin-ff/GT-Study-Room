@@ -20,6 +20,8 @@ export function startExam(window, options = {}) {
     options.data ||
     JSON.parse(document.querySelector("#test-data").textContent);
   const now = options.now || (() => window.Date.now());
+  const parameters = new window.URLSearchParams(window.location.search);
+  const isMock = parameters.get("practice") === "mock";
   const cleanup = [];
   const onStorageError = () => {
     document.querySelector("#storage-warning").hidden = false;
@@ -28,12 +30,13 @@ export function startExam(window, options = {}) {
     options.attemptRepository ||
     createAttemptRepository({
       storage: options.storage || window.localStorage,
-      key: data.storageKey,
+      key: isMock ? `${data.storageKey}:mock` : data.storageKey,
       highlightMoves: data.highlightMoves,
       onError: onStorageError,
     });
   const record = repository.load();
   const session = {
+    isMock,
     mode: "reading",
     groupIndex: 0,
     writingIndex: 0,
@@ -74,9 +77,9 @@ export function startExam(window, options = {}) {
         answers: actions.attempt().answers,
       }),
   };
-  const listen = (node, event, handler) => {
-    node.addEventListener(event, handler);
-    cleanup.push(() => node.removeEventListener(event, handler));
+  const listen = (node, event, handler, options) => {
+    node.addEventListener(event, handler, options);
+    cleanup.push(() => node.removeEventListener(event, handler, options));
   };
   const context = {
     data,
@@ -99,8 +102,13 @@ export function startExam(window, options = {}) {
   Object.assign(actions, createTimerFeature(context));
   Object.assign(actions, createNavigationFeature(context));
   bindExamEvents(context);
-  const parameters = new window.URLSearchParams(window.location.search);
-  if (parameters.has("passage")) {
+  document.body.classList.toggle("mock-exam", isMock);
+  if (isMock) {
+    const title = document.querySelector("#exam-title");
+    title.textContent = title.textContent.replace(/ Practice$/, " Mock");
+    document.querySelector("#study-layout").after(document.querySelector("#numbers"));
+  }
+  if (parameters.has("passage") && !isMock) {
     const index = data.groups.findIndex(
       (group) => String(group.passage) === parameters.get("passage"),
     );

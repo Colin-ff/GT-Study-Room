@@ -77,6 +77,17 @@ export function createAnnotationsFeature(context) {
       }
     }
     actions.updateSelectionTools();
+    const tools = $("#selection-tools");
+    if (!tools || !session.selection.length) return;
+    const range = selected.getRangeAt(0);
+    const rect = range.getBoundingClientRect?.();
+    if (!rect || !rect.width) return;
+    tools.hidden = false;
+    const gap = 6;
+    const left = rect.left + (rect.width - tools.offsetWidth) / 2;
+    tools.style.left = Math.max(gap, Math.min(left, window.innerWidth - tools.offsetWidth - gap)) + "px";
+    const above = rect.top - tools.offsetHeight - gap;
+    tools.style.top = (above >= gap ? above : rect.bottom + gap) + "px";
   }
 
   function selectedPassageText() {
@@ -109,9 +120,16 @@ export function createAnnotationsFeature(context) {
     );
   }
 
+  function vocabularyAvailable() {
+    const link = $("#open-vocabulary");
+    return Boolean(link && !link.hidden);
+  }
+
   function updateSelectionTools() {
     const add = $("#save-vocabulary");
     if (!add) return;
+    $("#selection-tools").hidden = true;
+    add.hidden = !vocabularyAvailable();
     const text = actions.selectedPassageText();
     add.disabled =
       !/[\p{L}\p{N}]/u.test(text) ||
@@ -149,6 +167,7 @@ export function createAnnotationsFeature(context) {
 
   function refreshHighlights() {
     window.getSelection().removeAllRanges();
+    session.selection = [];
     // Submitted answers stay locked; study annotations remain editable and durable.
     const active = actions.attempt();
     if (active.submittedAt) {
@@ -194,6 +213,7 @@ export function createAnnotationsFeature(context) {
   }
 
   function openPassageVocabulary(focusKey, focus = true, manual = false) {
+    if (!vocabularyAvailable()) return;
     const passage = data.groups[session.groupIndex].passage;
     vocabulary.open({
       title: "Vocabulary · " + data.passages[passage].title,
@@ -208,14 +228,16 @@ export function createAnnotationsFeature(context) {
 
   function saveSelectedVocabulary() {
     const text = actions.selectedPassageText();
-    if (!text || $("#save-vocabulary").disabled) return;
+    if (!text || !vocabularyAvailable() || $("#save-vocabulary").disabled) return;
     const passage = data.groups[session.groupIndex].passage;
     const { title } = data.passages[passage];
     try {
-      const key = vocabulary.add(data.vocabularyKey, passage, title, text);
-      $("#vocab-selection-status").textContent = "";
+      vocabulary.add(data.vocabularyKey, passage, title, text);
+      $("#vocab-selection-status").textContent = "Saved to vocabulary";
       window.getSelection().removeAllRanges();
-      actions.openPassageVocabulary(key);
+      session.selection = [];
+      actions.updateSelectionTools();
+      if (vocabulary.isOpen()) actions.openPassageVocabulary(undefined, false);
     } catch {
       $("#vocab-selection-status").textContent =
         "Could not save vocabulary in this browser.";

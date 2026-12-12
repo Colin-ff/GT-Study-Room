@@ -90,6 +90,7 @@ export function createWritingFeature(context) {
         <div class="writing-response-body" id="writing-response-body"><textarea class="editor" id="draft" aria-label="Writing response" spellcheck="false" ${active.submittedAt ? "readonly" : ""} placeholder="Type your response here…"></textarea>
         ${active.submittedAt && task.reference ? `<div id="writing-resizer" class="writing-resizer" role="separator" aria-orientation="horizontal" aria-label="Resize reference answer" aria-controls="writing-reference" tabindex="0" title="Drag up to expand the reference answer" hidden><span></span></div><details id="writing-reference" class="writing-reference"><summary>${task.model ? "Book model answer" : "Book sample and examiner comments"}</summary><img src="data:image/jpeg;base64,${task.reference}" alt="Writing Task ${session.writingIndex + 1} reference response from the book">${(task.extraReferences || []).map((image, index) => `<img src="data:image/jpeg;base64,${image}" alt="Reference continuation, page ${index + 2}">`).join("")}</details>` : ""}</div></section>`;
     $("#draft").value = active.drafts[session.writingIndex];
+    $("#open-writing-notes").hidden = session.isMock && !active.submittedAt;
     actions.setupWritingResizer();
     actions.updateWordCount();
   }

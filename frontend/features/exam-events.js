@@ -14,6 +14,12 @@ export function bindExamEvents(context) {
 
   $("#start-timer").onclick = actions.toggleTimer;
   $("#reset-timer").onclick = actions.resetTimer;
+  listen($("#begin-mock"), "click", () => {
+    if (!session.isMock) return;
+    actions.startTimer();
+    actions.render();
+    $("#sections button[aria-pressed='true']")?.focus();
+  });
 
   $("#submit").onclick = () => {
     if (session.review) {
@@ -53,7 +59,7 @@ export function bindExamEvents(context) {
   };
   $("#review-filters").onclick = (event) => {
     const filter = event.target.closest("[data-filter]")?.dataset.filter;
-    if (!actions.hasReview() || !filter) return;
+    if (!filter || session.mode !== "reading" || !actions.attempt().submittedAt) return;
     session.reviewFilter = filter;
     session.chatQuestion = null;
     session.currentQuestion = null;
@@ -108,10 +114,11 @@ export function bindExamEvents(context) {
     }
     if (button.id === "save-vocabulary") actions.saveSelectedVocabulary();
     if (button.id === "open-vocabulary") actions.openPassageVocabulary();
+    if (button.dataset.highlightColor) actions.highlight(button.dataset.highlightColor);
     if (button.id === "open-writing-notes") vocabulary.openWritingNotes();
     if (button.dataset.flag) {
       const number = button.dataset.flag;
-      const flags = actions.attempt().flags;
+      const flags = (actions.attempt().flags ||= {});
       flags[number] = !flags[number];
       button.setAttribute("aria-pressed", flags[number]);
       actions.save();
@@ -129,7 +136,9 @@ export function bindExamEvents(context) {
   });
   $("#workspace").oninput = (event) => {
     const input = event.target;
-    if (actions.attempt().submittedAt) return;
+    const active = actions.attempt();
+    if (session.isMock && active.deadline) actions.tick();
+    if (active.submittedAt || (session.isMock && !active.deadline)) return;
     if (input.dataset.answer) {
       actions.startTimer();
       actions.attempt().answers[input.dataset.answer] = input.value;
@@ -156,7 +165,27 @@ export function bindExamEvents(context) {
     $("#history").close();
     actions.render();
   };
-  listen(document, "selectionchange", actions.captureSelection);
+  let selectingWithMouse = false;
+  const hideSelectionTools = () => {
+    const tools = $("#selection-tools");
+    if (tools) tools.hidden = true;
+  };
+  listen(document, "selectionchange", () => {
+    if (!selectingWithMouse) actions.captureSelection();
+  });
+  listen(document, "pointerup", () => {
+    if (!selectingWithMouse) return;
+    selectingWithMouse = false;
+    actions.captureSelection();
+  });
+  listen(document, "pointercancel", () => {
+    selectingWithMouse = false;
+  });
+  listen(document, "scroll", hideSelectionTools, true);
+  listen(context.window, "resize", hideSelectionTools);
+  listen(document, "keydown", (event) => {
+    if (event.key === "Escape") hideSelectionTools();
+  });
   listen(document, "click", (event) => {
     if (!event.target.closest(".clear-tools")) actions.closeClearMenu();
   });
@@ -194,7 +223,11 @@ export function bindExamEvents(context) {
     }
   });
   listen($("#workspace"), "pointerdown", (event) => {
-    if (event.target.closest("#highlight, .clear-tools, #save-vocabulary"))
+    if (event.target.closest("#highlight, .clear-tools, #selection-tools")) {
       event.preventDefault();
+    } else if (event.pointerType === "mouse" && event.button === 0) {
+      selectingWithMouse = Boolean(event.target.closest("#passage, #questions"));
+      hideSelectionTools();
+    }
   });
 }
