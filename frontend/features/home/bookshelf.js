@@ -127,9 +127,9 @@ export function createBookshelfFeature(window, books, vocabulary, repository) {
       a.href = latest
         ? `tests/cambridge-${latest.n}-gt/test-${latest.t}.html?mode=${latest.mode}`
         : "#library";
+      a.hidden = !latest;
     });
     if (latest) {
-      $(".library-resume").hidden = false;
       $(".library-resume").textContent =
         `Continue Cambridge ${latest.n} · Test ${latest.t}`;
       bookIndex = books.indexOf(latest.n);

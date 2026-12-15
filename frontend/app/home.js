@@ -30,7 +30,7 @@ export function startHome(window, { tools = studyTools } = {}) {
     () => $("#book-prev").click(),
     () => $("#book-next").click(),
   );
-  function route() {
+  function route(event) {
     const library = location.hash === "#library";
     $("#home-view").hidden = library;
     $("#library-view").hidden = !library;
@@ -47,6 +47,11 @@ export function startHome(window, { tools = studyTools } = {}) {
       bookshelf.render();
     });
     window.scrollTo(0, 0);
+    if (event) {
+      const heading = $(library ? "#library-view h1" : "#home-view h1");
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+    }
   }
   window.addEventListener("hashchange", route);
   window.addEventListener("resize", () => {

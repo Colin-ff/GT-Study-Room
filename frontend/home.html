@@ -12,6 +12,11 @@
   </head>
   <body class="room">
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="falling-foliage" aria-hidden="true">
+      <span></span><span class="petal"></span><span></span>
+      <span class="petal"></span><span></span><span class="petal"></span>
+      <span></span><span class="petal"></span>
+    </div>
     <header class="room-nav">
       <a class="brand" href="#home" aria-label="G Study Room home"
         ><img src="assets/logo.png" alt="" width="38" height="38" /><span
@@ -30,7 +35,7 @@
           >GitHub</a
         >
       </nav>
-      <a class="resume nav-resume" href="#library">Continue practice</a>
+      <a class="resume nav-resume" href="#library" hidden>Continue practice</a>
     </header>
     <main id="main">
       <section id="home-view" class="home-layout" aria-label="Your study room">
@@ -48,8 +53,7 @@
         </div>
         <section class="feature-panel glass" aria-label="Practice features">
           <div class="panel-heading">
-            <h2>G-study-room</h2>
-            <p>Find your next practice</p>
+            <h2>Study tools</h2>
           </div>
           <div
             class="feature-stage"
@@ -94,7 +98,6 @@
               <img src="assets/icons/arrow-right.svg" alt="" />
             </button>
           </div>
-          <p class="swipe-hint">Swipe to explore</p>
         </section>
       </section>
       <section
