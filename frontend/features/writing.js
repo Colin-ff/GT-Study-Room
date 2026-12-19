@@ -3,7 +3,7 @@ import { escapeHtml } from "../shared/html.js";
 
 /** @param {import("../contracts.js").ExamContext} context */
 export function createWritingFeature(context) {
-  const { data, session, vocabulary, document, window, actions, services } = context;
+  const { data, session, record, vocabulary, document, window, actions, services } = context;
   const $ = (selector) => document.querySelector(selector);
   const revisionColors = new Set(["red", "green"]);
 
@@ -76,7 +76,7 @@ export function createWritingFeature(context) {
 
   function normalizeEditorSpans(editor) {
     for (const span of [...editor.querySelectorAll("span[data-revision-color]")]) {
-      if (!span.textContent) {
+      if (!span.textContent && !span.querySelector("br")) {
         span.remove();
         continue;
       }
@@ -93,10 +93,15 @@ export function createWritingFeature(context) {
     const color = revisionColor();
     const html = `<span class="${revisionClass(color)}" data-revision-color="${color}">${escapeHtml(value).replace(/\r?\n/g, "<br>")}</span>`;
     let inserted = false;
-    try {
-      inserted = Boolean(document.execCommand?.("insertHTML", false, html));
-    } catch {
-      inserted = false;
+    // Chromium's insertHTML normalizes a span containing a newline and can
+    // discard the surrounding line break. Use the explicit range path for
+    // newlines so Enter and pasted multiline text retain every line.
+    if (!String(value).includes("\n")) {
+      try {
+        inserted = Boolean(document.execCommand?.("insertHTML", false, html));
+      } catch {
+        inserted = false;
+      }
     }
     if (!inserted) {
       range.deleteContents();
@@ -201,6 +206,20 @@ export function createWritingFeature(context) {
     active.draftRevisionTimestamps ||= {};
     active.draftRevisions[session.writingIndex] = safeRevisionMarkup(editor.innerHTML);
     active.draftRevisionTimestamps[session.writingIndex] = services.now();
+    // The current submitted attempt has a snapshot in history. Keep that
+    // reviewable copy in sync so reopening History restores the revisions.
+    if (!session.review) {
+      const historyEntry = record.history.find(
+        (entry) =>
+          entry.module === "writing" && entry.submittedAt === active.submittedAt,
+      );
+      if (historyEntry && historyEntry !== active) {
+        historyEntry.draftRevisions = [...active.draftRevisions];
+        historyEntry.draftRevisionTimestamps = {
+          ...(active.draftRevisionTimestamps || {}),
+        };
+      }
+    }
     actions.save();
     updateWordCount();
   }
