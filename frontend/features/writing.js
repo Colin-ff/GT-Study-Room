@@ -55,7 +55,9 @@ export function createWritingFeature(context) {
 
   function revisionMarkup(active, index) {
     const saved = active.draftRevisions?.[index];
-    return saved ? safeRevisionMarkup(saved) : originalMarkup(active.drafts?.[index]);
+    return typeof saved === "string"
+      ? safeRevisionMarkup(saved)
+      : originalMarkup(active.drafts?.[index]);
   }
 
   function revisionModeMarkup() {
@@ -91,34 +93,33 @@ export function createWritingFeature(context) {
     const range = revisionSelection(editor);
     if (!range) return;
     const color = revisionColor();
-    const html = `<span class="${revisionClass(color)}" data-revision-color="${color}">${escapeHtml(value).replace(/\r?\n/g, "<br>")}</span>`;
-    let inserted = false;
-    // Chromium's insertHTML normalizes a span containing a newline and can
-    // discard the surrounding line break. Use the explicit range path for
-    // newlines so Enter and pasted multiline text retain every line.
-    if (!String(value).includes("\n")) {
-      try {
-        inserted = Boolean(document.execCommand?.("insertHTML", false, html));
-      } catch {
-        inserted = false;
-      }
+    // Insert the semantic colour span directly. Chromium's insertHTML can
+    // replace it with an inline style, which sanitization strips on reload.
+    range.deleteContents();
+    const span = document.createElement("span");
+    span.className = revisionClass(color);
+    span.dataset.revisionColor = color;
+    const lines = String(value).split(/\r?\n/);
+    lines.forEach((line, index) => {
+      if (index) span.append(document.createElement("br"));
+      span.append(document.createTextNode(line));
+    });
+    range.insertNode(span);
+    // Browsers can move a caret after a span back inside it. Split the old
+    // colour around the insertion so repeated typing stays flat and recolouring
+    // text in the middle retains the surrounding revision colour.
+    while (span.parentElement !== editor && span.parentElement?.matches("span[data-revision-color]")) {
+      const parent = span.parentElement;
+      const after = parent.cloneNode(false);
+      while (span.nextSibling) after.append(span.nextSibling);
+      parent.after(span);
+      if (after.hasChildNodes()) span.after(after);
+      if (!parent.hasChildNodes()) parent.remove();
     }
-    if (!inserted) {
-      range.deleteContents();
-      const span = document.createElement("span");
-      span.className = revisionClass(color);
-      span.dataset.revisionColor = color;
-      const lines = String(value).split(/\r?\n/);
-      lines.forEach((line, index) => {
-        if (index) span.append(document.createElement("br"));
-        span.append(document.createTextNode(line));
-      });
-      range.insertNode(span);
-      range.selectNodeContents(span);
-      range.collapse(false);
-      document.getSelection()?.removeAllRanges();
-      document.getSelection()?.addRange(range);
-    }
+    range.setStartAfter(span);
+    range.collapse(true);
+    document.getSelection()?.removeAllRanges();
+    document.getSelection()?.addRange(range);
     normalizeEditorSpans(editor);
     editor.dispatchEvent(new window.Event("input", { bubbles: true }));
   }

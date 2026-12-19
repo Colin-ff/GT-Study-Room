@@ -79,7 +79,7 @@ export function mergeHistoryRecords(records, submittedAt) {
       }
     }
     for (const [index, revision] of (record.draftRevisions || []).entries()) {
-      if (typeof revision !== "string" || !revision) continue;
+      if (typeof revision !== "string") continue;
       const timestamp =
         record.draftRevisionTimestamps?.[index] ?? record.submittedAt;
       if (timestamp >= (merged.draftRevisionTimestamps[index] ?? 0)) {
