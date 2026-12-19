@@ -9,6 +9,10 @@ export const newAttempt = () => ({
   flags: {},
   highlights: {},
   drafts: ["", ""],
+  // Submitted writing remains in `drafts`; revisions are an independent,
+  // optional pair of sanitized editor fragments. Older records omit this key.
+  draftRevisions: [null, null],
+  draftRevisionTimestamps: {},
   submittedAt: null,
 });
 
@@ -72,6 +76,15 @@ export function mergeHistoryRecords(records, submittedAt) {
       if (timestamp >= (merged.draftTimestamps[index] ?? 0)) {
         merged.drafts[index] = draft;
         merged.draftTimestamps[index] = timestamp;
+      }
+    }
+    for (const [index, revision] of (record.draftRevisions || []).entries()) {
+      if (typeof revision !== "string" || !revision) continue;
+      const timestamp =
+        record.draftRevisionTimestamps?.[index] ?? record.submittedAt;
+      if (timestamp >= (merged.draftRevisionTimestamps[index] ?? 0)) {
+        merged.draftRevisions[index] = revision;
+        merged.draftRevisionTimestamps[index] = timestamp;
       }
     }
     Object.assign(merged.flags, record.flags || {});

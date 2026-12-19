@@ -3,8 +3,207 @@ import { escapeHtml } from "../shared/html.js";
 
 /** @param {import("../contracts.js").ExamContext} context */
 export function createWritingFeature(context) {
-  const { data, session, vocabulary, document, actions } = context;
+  const { data, session, vocabulary, document, window, actions, services } = context;
   const $ = (selector) => document.querySelector(selector);
+  const revisionColors = new Set(["red", "green"]);
+
+  function revisionColor() {
+    return session.writingRevisionColor === "green" ? "green" : "red";
+  }
+
+  function revisionClass(color) {
+    return color === "green" ? "revision-green" : "revision-red";
+  }
+
+  function safeRevisionMarkup(markup) {
+    const holder = document.createElement("div");
+    holder.innerHTML = String(markup || "");
+    const render = (node) => {
+      if (node.nodeType === 3) return escapeHtml(node.nodeValue);
+      if (node.nodeType !== 1) return "";
+      const tag = node.tagName.toLowerCase();
+      if (tag === "br") return "<br>";
+      const children = [...node.childNodes].map(render).join("");
+      if (tag === "div" || tag === "p") return children + "<br>";
+      if (tag !== "span") return children;
+      const color = revisionColors.has(node.dataset.revisionColor)
+        ? node.dataset.revisionColor
+        : "";
+      return color
+        ? `<span class="${revisionClass(color)}" data-revision-color="${color}">${children}</span>`
+        : children;
+    };
+    return [...holder.childNodes].map(render).join("");
+  }
+
+  function textFromNode(node) {
+    if (!node) return "";
+    if (node.nodeType === 3) return node.nodeValue;
+    if (node.nodeType !== 1) return "";
+    if (node.tagName.toLowerCase() === "br") return "\n";
+    const text = [...node.childNodes].map(textFromNode).join("");
+    return ["div", "p"].includes(node.tagName.toLowerCase()) ? text + "\n" : text;
+  }
+
+  function plainRevisionText(editor) {
+    return textFromNode(editor).replace(/\n$/, "");
+  }
+
+  function originalMarkup(value) {
+    return escapeHtml(value || "").replace(/\r?\n/g, "<br>");
+  }
+
+  function revisionMarkup(active, index) {
+    const saved = active.draftRevisions?.[index];
+    return saved ? safeRevisionMarkup(saved) : originalMarkup(active.drafts?.[index]);
+  }
+
+  function revisionModeMarkup() {
+    const color = revisionColor();
+    return `<div class="writing-revision-tools" role="group" aria-label="Revision colour">
+      <button type="button" data-revision-color="red" aria-pressed="${color === "red"}">修改</button>
+      <button type="button" data-revision-color="green" aria-pressed="${color === "green"}">订正</button>
+    </div>`;
+  }
+
+  function revisionSelection(editor) {
+    const selection = document.getSelection?.();
+    if (!selection?.rangeCount || !selection.anchorNode || !editor.contains(selection.anchorNode))
+      return null;
+    const range = selection.getRangeAt(0);
+    return range;
+  }
+
+  function normalizeEditorSpans(editor) {
+    for (const span of [...editor.querySelectorAll("span[data-revision-color]")]) {
+      if (!span.textContent) {
+        span.remove();
+        continue;
+      }
+      const onlyChild = span.childNodes.length === 1 ? span.firstChild : null;
+      if (onlyChild?.nodeType === 1 && onlyChild.tagName.toLowerCase() === "span")
+        span.replaceWith(onlyChild);
+    }
+  }
+
+  function insertRevisionText(editor, value) {
+    if (!value) return;
+    const range = revisionSelection(editor);
+    if (!range) return;
+    const color = revisionColor();
+    const html = `<span class="${revisionClass(color)}" data-revision-color="${color}">${escapeHtml(value).replace(/\r?\n/g, "<br>")}</span>`;
+    let inserted = false;
+    try {
+      inserted = Boolean(document.execCommand?.("insertHTML", false, html));
+    } catch {
+      inserted = false;
+    }
+    if (!inserted) {
+      range.deleteContents();
+      const span = document.createElement("span");
+      span.className = revisionClass(color);
+      span.dataset.revisionColor = color;
+      const lines = String(value).split(/\r?\n/);
+      lines.forEach((line, index) => {
+        if (index) span.append(document.createElement("br"));
+        span.append(document.createTextNode(line));
+      });
+      range.insertNode(span);
+      range.selectNodeContents(span);
+      range.collapse(false);
+      document.getSelection()?.removeAllRanges();
+      document.getSelection()?.addRange(range);
+    }
+    normalizeEditorSpans(editor);
+    editor.dispatchEvent(new window.Event("input", { bubbles: true }));
+  }
+
+  function setupWritingRevisionEditor() {
+    const editor = $("#draft-revision");
+    if (!editor) return;
+    let compositionStart = null;
+    editor.oncompositionstart = () => {
+      const range = revisionSelection(editor);
+      compositionStart = range
+        ? { container: range.startContainer, offset: range.startOffset }
+        : null;
+    };
+    editor.oncompositionend = () => {
+      if (!compositionStart) return;
+      const selection = document.getSelection?.();
+      try {
+        if (selection?.rangeCount && selection.anchorNode && editor.contains(selection.anchorNode)) {
+          const range = document.createRange();
+          range.setStart(compositionStart.container, compositionStart.offset);
+          range.setEnd(selection.anchorNode, selection.anchorOffset);
+          if (!range.collapsed) {
+            const span = document.createElement("span");
+            span.className = revisionClass(revisionColor());
+            span.dataset.revisionColor = revisionColor();
+            span.append(range.extractContents());
+            range.insertNode(span);
+            range.selectNodeContents(span);
+            range.collapse(false);
+            selection.removeAllRanges();
+            selection.addRange(range);
+          }
+        }
+      } catch {
+        // Composition can replace the node containing the initial range.
+        // The input handler still saves the resulting plain text safely.
+      }
+      compositionStart = null;
+      editor.dispatchEvent(new window.Event("input", { bubbles: true }));
+    };
+    editor.onbeforeinput = (event) => {
+      if (event.isComposing || event.inputType === "insertCompositionText") return;
+      if (event.inputType === "insertText" && event.data) {
+        event.preventDefault();
+        insertRevisionText(editor, event.data);
+      } else if (event.inputType === "insertFromPaste") {
+        const text = event.data ?? event.clipboardData?.getData("text/plain") ?? "";
+        event.preventDefault();
+        insertRevisionText(editor, text);
+      } else if (event.inputType === "insertParagraph") {
+        event.preventDefault();
+        insertRevisionText(editor, "\n");
+      }
+    };
+    editor.onpaste = (event) => {
+      event.preventDefault();
+      insertRevisionText(editor, event.clipboardData?.getData("text/plain") || "");
+    };
+    editor.ondrop = (event) => {
+      event.preventDefault();
+      insertRevisionText(editor, event.dataTransfer?.getData("text/plain") || "");
+    };
+    editor.onkeydown = (event) => {
+      if (event.key === "Enter" && !event.shiftKey) {
+        event.preventDefault();
+        insertRevisionText(editor, "\n");
+      }
+    };
+  }
+
+  function setWritingRevisionMode(color) {
+    if (!revisionColors.has(color)) return;
+    session.writingRevisionColor = color;
+    $(".writing-revision-tools")?.querySelectorAll("[data-revision-color]").forEach((button) =>
+      button.setAttribute("aria-pressed", String(button.dataset.revisionColor === color)),
+    );
+  }
+
+  function writingRevisionInput() {
+    const editor = $("#draft-revision");
+    const active = actions.attempt();
+    if (!editor || !active?.submittedAt) return;
+    active.draftRevisions ||= [null, null];
+    active.draftRevisionTimestamps ||= {};
+    active.draftRevisions[session.writingIndex] = safeRevisionMarkup(editor.innerHTML);
+    active.draftRevisionTimestamps[session.writingIndex] = services.now();
+    actions.save();
+    updateWordCount();
+  }
   function writingPromptMarkup(prompt) {
     const lines = prompt
       .trim()
@@ -86,10 +285,11 @@ export function createWritingFeature(context) {
     $("#workspace").innerHTML = `
       <section class="panel"><div class="panel-bar"><span class="eyebrow">Writing prompt</span><button id="open-writing-notes">词语积累</button></div>
         <div class="scroll passage writing-prompt">${actions.writingPromptMarkup(task.prompt)}</div></section>
-      <section class="panel"><div class="panel-bar"><span class="eyebrow">Your response</span><span id="word-count"></span></div>
-        <div class="writing-response-body" id="writing-response-body"><textarea class="editor" id="draft" aria-label="Writing response" spellcheck="false" ${active.submittedAt ? "readonly" : ""} placeholder="Type your response here…"></textarea>
+      <section class="panel"><div class="panel-bar"><span class="eyebrow">Your response</span><span id="word-count"></span>${active.submittedAt ? revisionModeMarkup() : ""}</div>
+        <div class="writing-response-body" id="writing-response-body">${active.submittedAt ? `<textarea class="editor writing-original-source" id="draft" aria-label="Submitted writing response" readonly hidden>${escapeHtml(active.drafts?.[session.writingIndex] || "")}</textarea><div class="editor writing-revision-editor" id="draft-revision" aria-label="Writing response revision" contenteditable="true" role="textbox" aria-multiline="true" spellcheck="false">${revisionMarkup(active, session.writingIndex)}</div><details class="writing-original"><summary>查看交卷原稿</summary><pre class="writing-original-text">${escapeHtml(active.drafts?.[session.writingIndex] || "")}</pre></details>` : `<textarea class="editor" id="draft" aria-label="Writing response" spellcheck="false" placeholder="Type your response here…"></textarea>`}
         ${active.submittedAt && task.reference ? `<div id="writing-resizer" class="writing-resizer" role="separator" aria-orientation="horizontal" aria-label="Resize reference answer" aria-controls="writing-reference" tabindex="0" title="Drag up to expand the reference answer" hidden><span></span></div><details id="writing-reference" class="writing-reference"><summary>${task.model ? "Book model answer" : "Book sample and examiner comments"}</summary><img src="data:image/jpeg;base64,${task.reference}" alt="Writing Task ${session.writingIndex + 1} reference response from the book">${(task.extraReferences || []).map((image, index) => `<img src="data:image/jpeg;base64,${image}" alt="Reference continuation, page ${index + 2}">`).join("")}</details>` : ""}</div></section>`;
-    $("#draft").value = active.drafts[session.writingIndex];
+    if (active.submittedAt) setupWritingRevisionEditor();
+    else $("#draft").value = active.drafts[session.writingIndex];
     $("#open-writing-notes").hidden = session.isMock && !active.submittedAt;
     actions.setupWritingResizer();
     actions.updateWordCount();
@@ -151,8 +351,9 @@ export function createWritingFeature(context) {
   }
 
   function updateWordCount() {
+    const revision = $("#draft-revision");
     $("#word-count").textContent =
-      countWords($("#draft").value) +
+      countWords(revision ? plainRevisionText(revision) : $("#draft").value) +
       " words · minimum " +
       data.writing[session.writingIndex].minimum;
   }
@@ -162,5 +363,8 @@ export function createWritingFeature(context) {
     renderWriting,
     setupWritingResizer,
     updateWordCount,
+    setupWritingRevisionEditor,
+    setWritingRevisionMode,
+    writingRevisionInput,
   };
 }
