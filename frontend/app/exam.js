@@ -40,6 +40,7 @@ export function startExam(window, options = {}) {
     mode: "reading",
     groupIndex: 0,
     writingIndex: 0,
+    writingRevisionColor: "red",
     writingReferenceHeight: 34,
     currentQuestion: null,
     review: null,

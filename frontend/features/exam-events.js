@@ -116,6 +116,8 @@ export function bindExamEvents(context) {
     if (button.id === "open-vocabulary") actions.openPassageVocabulary();
     if (button.dataset.highlightColor) actions.highlight(button.dataset.highlightColor);
     if (button.id === "open-writing-notes") vocabulary.openWritingNotes();
+    if (button.dataset.revisionColor)
+      actions.setWritingRevisionMode(button.dataset.revisionColor);
     if (button.dataset.flag) {
       const number = button.dataset.flag;
       const flags = (actions.attempt().flags ||= {});
@@ -138,6 +140,10 @@ export function bindExamEvents(context) {
     const input = event.target;
     const active = actions.attempt();
     if (session.isMock && active.deadline) actions.tick();
+    if (input.id === "draft-revision") {
+      if (active.submittedAt) actions.writingRevisionInput();
+      return;
+    }
     if (active.submittedAt || (session.isMock && !active.deadline)) return;
     if (input.dataset.answer) {
       actions.startTimer();

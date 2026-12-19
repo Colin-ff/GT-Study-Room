@@ -521,6 +521,53 @@ mark {
   line-height: 1.65;
   outline-offset: -4px;
 }
+.writing-revision-editor {
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  cursor: text;
+}
+.writing-revision-editor:focus-visible {
+  outline: 2px solid var(--blue);
+}
+.revision-red {
+  color: var(--red);
+}
+.revision-green {
+  color: var(--green);
+}
+.writing-revision-tools {
+  display: inline-flex;
+  gap: 6px;
+  margin-left: auto;
+}
+.writing-revision-tools button {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 12px;
+  background: #fff;
+  font-weight: 650;
+}
+.writing-revision-tools button[data-revision-color="red"] {
+  color: var(--red);
+}
+.writing-revision-tools button[data-revision-color="green"] {
+  color: var(--green);
+}
+.writing-revision-tools button[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px currentColor;
+}
+.writing-original {
+  flex: 0 0 auto;
+  max-height: 30%;
+  overflow: auto;
+}
+.writing-original-text {
+  white-space: pre-wrap;
+  font: inherit;
+  line-height: 1.65;
+  margin: 8px 0 0;
+}
 #word-count {
   font-variant-numeric: tabular-nums;
 }
