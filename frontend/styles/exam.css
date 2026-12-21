@@ -379,6 +379,22 @@ mark {
   background: #f0f6ef;
   border-radius: 8px;
 }
+.worksheet-with-source {
+  display: grid;
+  gap: 1rem;
+}
+.worksheet-source {
+  margin: 0;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+.worksheet-source img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .options.long {
   flex-direction: column;
   align-items: flex-start;
