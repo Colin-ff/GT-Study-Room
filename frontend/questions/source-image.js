@@ -22,12 +22,25 @@ export function sourceImageIsIllustration(group) {
   return sourceImageDetails(group)?.role === "illustration";
 }
 
+export function sourceImageHasStructuredQuestions(group) {
+  return Boolean(
+    group?.questions?.some(
+      (question) =>
+        typeof question?.text === "string" && question.text.trim().length > 0,
+    ),
+  );
+}
+
 export const sourceImageRenderer = Object.freeze({
   // A source image is the final layout fallback. Structured worksheets are
   // rendered first so a recovered semantic layout is never hidden by the
   // original-page scan.
   supports: (group) =>
-    Boolean(sourceImageDetails(group)?.data && !group.worksheet?.length),
+    Boolean(
+      sourceImageDetails(group)?.data &&
+        !group.worksheet?.length &&
+        !sourceImageHasStructuredQuestions(group),
+    ),
   render({ group, active, visibleQuestions, questionMarkup }) {
     const image = sourceImageDetails(group);
     const answers = visibleQuestions

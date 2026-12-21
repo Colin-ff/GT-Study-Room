@@ -341,9 +341,9 @@ def question_group(spec, key, scans):
     if kind in {"table","flow"}:
         figure = True
     elif kind in {"notes","summary"}:
-        if book == 16:
+        if book in {15, 16, 17}:
             # Keep the original narrative and inline numbered blanks whenever the text layer supports them.
-            start = next((i for i,line in enumerate(lines) if re.search(r"your answer sheet",line,re.I)), -1)
+            start = next((i for i,line in enumerate(lines) if re.search(r"answer\s+sheet",line,re.I)), -1)
             body = [line.strip() for line in lines[start+1:] if line.strip()]
             if body:
                 text = " ".join(body[1:]) if kind == "summary" else "\n".join(body[1:])
@@ -424,6 +424,7 @@ if book in {15, 17}:
             work.update((p,3) for p in range(first,last+1))
     for specs in GROUPS[book]:
         work.update((spec[0],6) for spec in specs if spec[4] not in {"table","flow","notes","summary"})
+        work.update((spec[0],6) for spec in specs if spec[4] in {"notes","summary"})
     work.update((WRITING_START[book]+22*t+j,3) for t in range(4) for j in range(2))
 else:
     work.update((p,3) for p in (93,94))
