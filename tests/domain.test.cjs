@@ -136,3 +136,37 @@ test("question registry rejects broken extensions and uses the first matching re
     /No renderer/,
   );
 });
+
+test("structured worksheets take precedence over source-image fallbacks", async () => {
+  const { createQuestionRegistry, defaultQuestionRenderers } =
+    await import("../frontend/questions/registry.js");
+  const registry = createQuestionRegistry(defaultQuestionRenderers);
+  const context = {
+    group: {
+      kind: "Note completion",
+      worksheet: ["Notes", "[[1]]"],
+      first: 1,
+      last: 1,
+    },
+    active: { answers: {} },
+    visibleQuestions: [{ id: 1, text: "", options: {} }],
+    questionMarkup: () => "<p>question</p>",
+    worksheetMarkup: () => '<p id="structured">worksheet</p>',
+  };
+  assert.equal(registry.render(context), '<p id="structured">worksheet</p>');
+  assert.match(
+    registry.render({
+      ...context,
+      group: { ...context.group, sourceImage: "encoded-image", worksheet: [] },
+      worksheetMarkup: () => '<p id="unexpected">worksheet</p>',
+    }),
+    /source-sheet/,
+  );
+  assert.match(
+    registry.render({
+      ...context,
+      group: { ...context.group, sourceImage: "encoded-image" },
+    }),
+    /worksheet-source/,
+  );
+});

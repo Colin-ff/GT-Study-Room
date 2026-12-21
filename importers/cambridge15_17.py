@@ -365,8 +365,11 @@ def question_group(spec, key, scans):
             if count != 1:
                 figure = True
             item["text"] = value
+    # Keep any question text that OCR recovered even when the complete paper
+    # layout still needs a source image. Clearing all items here used to turn
+    # a partial extraction into a row of unlabeled answer boxes. The image is
+    # retained as a visual fallback while the recovered prompts remain usable.
     if figure:
-        items = {}
         labels = {}
     if choices:
         assert all(key[n-1] in choices for n in ids), (book,page,choices,key)

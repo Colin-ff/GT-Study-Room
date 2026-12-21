@@ -3,8 +3,8 @@ import { worksheetRenderer } from "./worksheet.js";
 import { standardRenderer } from "./standard.js";
 
 export const defaultQuestionRenderers = Object.freeze([
-  sourceImageRenderer,
   worksheetRenderer,
+  sourceImageRenderer,
   standardRenderer,
 ]);
 

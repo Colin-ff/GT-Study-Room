@@ -1,5 +1,8 @@
 export const sourceImageRenderer = Object.freeze({
-  supports: (group) => Boolean(group.sourceImage),
+  // A source image is the final layout fallback. Structured worksheets are
+  // rendered first so a recovered semantic layout is never hidden by the
+  // original-page scan.
+  supports: (group) => Boolean(group.sourceImage && !group.worksheet?.length),
   render({ group, active, visibleQuestions, questionMarkup }) {
     const answers = visibleQuestions
       .map((question) => questionMarkup(question, group, active))
