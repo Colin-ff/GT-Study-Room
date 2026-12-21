@@ -162,11 +162,23 @@ test("structured worksheets take precedence over source-image fallbacks", async 
     }),
     /source-sheet/,
   );
-  assert.match(
+  assert.doesNotMatch(
     registry.render({
       ...context,
       group: { ...context.group, sourceImage: "encoded-image" },
     }),
     /worksheet-source/,
+  );
+  assert.match(
+    registry.render({
+      ...context,
+      group: {
+        ...context.group,
+        sourceImage: "encoded-image",
+        sourceImageRole: "illustration",
+        sourceImageAnchor: "q1",
+      },
+    }),
+    /data-source-image-role="illustration"[^>]+data-source-image-anchor="q1"/,
   );
 });
