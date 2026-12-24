@@ -359,25 +359,105 @@ mark {
   accent-color: var(--blue);
 }
 .worksheet {
-  line-height: 2;
+  line-height: 1.7;
+  margin: 16px 0;
+  border: 1px solid #c9d5c5;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(38 65 43 / 5%);
+  max-width: 100%;
+}
+.worksheet-header {
+  display: block;
+  position: relative;
+  padding: 14px 18px 12px;
+  border-bottom: 1px solid #dbe5d8;
+  background: #eef5eb;
+  color: inherit;
+}
+.worksheet-kicker {
+  color: #547255;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
 }
 .worksheet h3 {
-  line-height: 1.4;
+  max-width: calc(100% - 130px);
+  margin: 3px 0 0;
+  line-height: 1.35;
+  color: #203b27;
 }
-.worksheet p {
-  margin-bottom: 8px;
+.worksheet-range {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  color: #607263;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.worksheet-body {
+  padding: 14px 18px 16px;
+  min-width: 0;
+}
+.worksheet-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0 0 10px;
+  min-width: 0;
+}
+.worksheet-row > span:last-child {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.worksheet-row:last-child {
+  margin-bottom: 0;
+}
+.worksheet-bullet-mark {
+  flex: 0 0 14px;
+  color: #527453;
+  font-weight: 700;
+  text-align: center;
 }
 .worksheet-blank {
   white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin: 0 2px;
+  vertical-align: baseline;
+}
+.worksheet-blank .qnum {
+  color: #47624a;
+  font-size: 12px;
 }
 .worksheet-blank .blank {
   width: 8em;
   margin: 0 4px;
 }
+@media (min-width: 761px) {
+  .worksheet-blank .blank {
+    width: 7em;
+  }
+}
 .worksheet.flow p {
   padding: 8px 12px;
   background: #f0f6ef;
   border-radius: 8px;
+}
+.worksheet.flow .worksheet-body {
+  display: grid;
+  gap: 8px;
+}
+.worksheet.flow .worksheet-row {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid #dbe5d8;
+  border-radius: 7px;
+  background: #f7faf6;
 }
 .worksheet-with-source {
   display: grid;
@@ -453,6 +533,101 @@ mark {
 .choice-list div {
   display: grid;
   grid-template-columns: 2.2em 1fr;
+}
+.structured-layout {
+  margin: 16px 0 10px;
+  max-width: 100%;
+}
+.structured-table {
+  overflow-x: auto;
+}
+.structured-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  line-height: 1.45;
+}
+.structured-table caption {
+  caption-side: top;
+  padding: 10px 12px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-align: center;
+  background: #f0f6ef;
+  border: 1px solid var(--line);
+  border-bottom: 0;
+}
+.structured-table th,
+.structured-table td {
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+  min-width: 8rem;
+  vertical-align: top;
+  text-align: left;
+}
+.structured-table thead th {
+  background: #f0f6ef;
+  text-align: center;
+}
+.structured-table th[scope="row"] {
+  background: #f7faf5;
+  font-weight: 600;
+}
+.structured-blank {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.structured-blank .qnum {
+  font-weight: 700;
+}
+.structured-blank .blank {
+  width: min(10rem, 100%);
+  margin: 0 2px;
+}
+.structured-blank .flag {
+  margin-left: 2px;
+}
+.structured-flow {
+  max-width: 760px;
+  margin-inline: auto;
+}
+.structured-flow h3 {
+  margin: 0 0 12px;
+  text-align: center;
+}
+.structured-flow-node {
+  border: 1px solid #77887c;
+  background: #fff;
+  padding: 14px 16px;
+  text-align: center;
+  line-height: 1.5;
+}
+.structured-flow-arrow {
+  height: 28px;
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  color: var(--blue);
+}
+@media (max-width: 700px) {
+  .structured-table th,
+  .structured-table td {
+    min-width: 7rem;
+    padding: 8px;
+    font-size: 0.93rem;
+  }
+  .structured-blank {
+    white-space: normal;
+    flex-wrap: wrap;
+  }
+  .structured-blank .blank {
+    width: min(9rem, 100%);
+  }
+  .structured-flow-node {
+    padding: 12px 10px;
+  }
 }
 .blank {
   width: clamp(85px, 26%, 160px);
@@ -661,6 +836,21 @@ dialog::backdrop {
   }
   .options {
     margin-left: 16px;
+  }
+  .worksheet-header {
+    padding-right: 14px;
+  }
+  .worksheet h3 {
+    max-width: 100%;
+    padding-right: 0;
+  }
+  .worksheet-range {
+    position: static;
+    display: block;
+    margin-top: 5px;
+  }
+  .worksheet-body {
+    padding: 12px 14px 14px;
   }
 }
 

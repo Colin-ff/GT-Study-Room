@@ -182,3 +182,61 @@ test("structured worksheets take precedence over source-image fallbacks", async 
     /data-source-image-role="illustration"[^>]+data-source-image-anchor="q1"/,
   );
 });
+
+
+test("attempt repository reads the pre-v2 key without changing the stable key contract", async () => {
+  const { createAttemptRepository } =
+    await import("../frontend/data/attempt-repository.js");
+  const legacy = {
+    attempts: { reading: { answers: { 1: "TRUE" } } },
+    history: [],
+  };
+  const values = new Map([["cambridge-14-gt-test-1", JSON.stringify(legacy)]]);
+  const repository = createAttemptRepository({
+    key: "cambridge-14-gt-test-1-v2",
+    fallbackKeys: ["cambridge-14-gt-test-1"],
+    storage: {
+      getItem: (name) => values.get(name) ?? null,
+      setItem: (name, value) => values.set(name, String(value)),
+    },
+  });
+  assert.deepEqual(repository.load(), legacy);
+  assert.equal(repository.save(legacy), true);
+  assert.equal(values.get("cambridge-14-gt-test-1-v2"), JSON.stringify(legacy));
+});
+
+test("a valid legacy attempt cannot overwrite an unreadable current record", async () => {
+  const { createAttemptRepository } =
+    await import("../frontend/data/attempt-repository.js");
+  const values = new Map([
+    ["test-v2", "{broken"],
+    ["test", JSON.stringify({ attempts: {}, history: [] })],
+  ]);
+  const errors = [];
+  const repository = createAttemptRepository({
+    key: "test-v2",
+    fallbackKeys: ["test"],
+    storage: {
+      getItem: (name) => values.get(name) ?? null,
+      setItem: (name, value) => values.set(name, value),
+    },
+    onError: (error) => errors.push(error),
+  });
+  const record = repository.load();
+  assert.equal(errors.length, 1);
+  assert.equal(repository.save(record), false);
+  assert.equal(values.get("test-v2"), "{broken");
+});
+
+test("exam storage keys derive old pages and preserve mock suffixes", async () => {
+  const { examStorageKeys } = await import("../frontend/app/exam.js");
+  const window = { location: { pathname: "/tests/cambridge-14-gt/test-1.html" } };
+  assert.deepEqual(examStorageKeys(window, {}, false), {
+    key: "cambridge-14-gt-test-1-v2",
+    fallbackKeys: ["cambridge-14-gt-test-1"],
+  });
+  assert.deepEqual(examStorageKeys(window, { storageKey: "stable-key-v2" }, true), {
+    key: "stable-key-v2:mock",
+    fallbackKeys: ["stable-key:mock"],
+  });
+});

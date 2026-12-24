@@ -13,6 +13,22 @@ import { createHistoryFeature } from "../features/history.js";
 import { createTimerFeature } from "../features/timer.js";
 import { createNavigationFeature } from "../features/navigation.js";
 
+/** Resolve the stable attempt key while accepting pages built before storageKey was embedded. */
+export function examStorageKeys(window, data, isMock = false) {
+  let base = typeof data?.storageKey === "string" ? data.storageKey.trim() : "";
+  if (!base) {
+    const match = String(window.location?.pathname || "").match(
+      /\/tests\/([^/]+)\/(test-\d+)(?:\.html)?\/?$/i,
+    );
+    if (match) base = `${decodeURIComponent(match[1])}-${match[2]}-v2`;
+  }
+  if (!base) throw new Error("Exam data needs a storageKey or test URL");
+  const current = isMock ? `${base}:mock` : base;
+  const legacyBase = base.endsWith("-v2") ? base.slice(0, -3) : "";
+  const legacy = legacyBase && (isMock ? `${legacyBase}:mock` : legacyBase);
+  return { key: current, fallbackKeys: legacy ? [legacy] : [] };
+}
+
 /** Composition root. All DOM, storage, clock and review-provider dependencies enter here. */
 export function startExam(window, options = {}) {
   const { document } = window;
@@ -30,7 +46,7 @@ export function startExam(window, options = {}) {
     options.attemptRepository ||
     createAttemptRepository({
       storage: options.storage || window.localStorage,
-      key: isMock ? `${data.storageKey}:mock` : data.storageKey,
+      ...examStorageKeys(window, data, isMock),
       highlightMoves: data.highlightMoves,
       onError: onStorageError,
     });

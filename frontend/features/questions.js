@@ -1,16 +1,14 @@
 import { isCorrect } from "../domain/answers.js";
 import { escapeHtml } from "../shared/html.js";
-import {
-  createQuestionRegistry,
-  defaultQuestionRenderers,
-} from "../questions/registry.js";
+import { createQuestionRegistry } from "../questions/registry.js";
+import { examExtensions } from "../config/exam-extensions.js";
 
 /** @param {import("../contracts.js").ExamContext} context */
 export function createQuestionsFeature(context) {
   const { document, actions } = context;
   const $ = (selector) => document.querySelector(selector);
   const registry = createQuestionRegistry(
-    context.questionRenderers || defaultQuestionRenderers,
+    context.questionRenderers || examExtensions.questionRenderers,
   );
   function answerBox(number, active) {
     return `<input class="blank" data-answer="${number}" aria-label="Answer ${number}" autocomplete="off"
@@ -41,14 +39,18 @@ export function createQuestionsFeature(context) {
   function worksheetMarkup(group, active) {
     const [title, ...blocks] = group.worksheet;
     const contents = blocks
-      .map(
-        (block) =>
-          `<p>${escapeHtml(block).replace(
-            /\[\[(\d+)\]\]/g,
-            (_, id) =>
-              `<span class="worksheet-blank" id="q${id}" tabindex="-1"><strong class="qnum">${id}</strong>${actions.answerBox(id, active)}${actions.flagButton(id, active)}</span>`,
-          )}</p>`,
-      )
+      .map((block) => {
+        const escaped = escapeHtml(block).replace(
+          /\[\[(\d+)\]\]/g,
+          (_, id) =>
+            `<span class="worksheet-blank" id="q${id}" tabindex="-1"><strong class="qnum">${id}</strong>${actions.answerBox(id, active)}${actions.flagButton(id, active)}</span>`,
+        );
+        const bullet = /^[\u2022\ufffd]\s*/.test(block);
+        const body = bullet ? escaped.replace(/^[\u2022\ufffd]\s*/, "") : escaped;
+        return `<p class="worksheet-row${bullet ? " worksheet-bullet" : ""}">${
+          bullet ? `<span class="worksheet-bullet-mark" aria-hidden="true">\u2022</span>` : ""
+        }<span>${body}</span></p>`;
+      })
       .join("");
     const results = active.submittedAt
       ? group.questions
@@ -59,7 +61,10 @@ export function createQuestionsFeature(context) {
           )
           .join("")
       : "";
-    return `<div class="worksheet ${group.kind === "Flow-chart completion" ? "flow" : ""}"><h3>${escapeHtml(title)}</h3>${contents}</div>${results}`;
+    return `<section class="worksheet ${group.kind === "Flow-chart completion" ? "flow" : ""}" aria-label="Questions ${group.first}–${group.last}">
+      <header class="worksheet-header"><div class="worksheet-kicker">${escapeHtml(group.kind)}</div><h3>${escapeHtml(title)}</h3><span class="worksheet-range">Questions ${group.first}–${group.last}</span></header>
+      <div class="worksheet-body">${contents}</div>
+    </section>${results}`;
   }
 
   function questionMarkup(question, group, active) {
@@ -107,6 +112,10 @@ export function createQuestionsFeature(context) {
       visibleQuestions,
       questionMarkup,
       worksheetMarkup,
+      answerBox: actions.answerBox,
+      flagButton: actions.flagButton,
+      resultMarkup: actions.resultMarkup,
+      matchesFilter: actions.matchesFilter,
     });
   }
 

@@ -4,6 +4,7 @@ import { migrateHighlights } from "../domain/attempts.js";
 export function createAttemptRepository({
   storage,
   key,
+  fallbackKeys = [],
   highlightMoves,
   onError = () => {},
 }) {
@@ -12,12 +13,15 @@ export function createAttemptRepository({
     load() {
       const state = { attempts: {}, history: [] };
       try {
-        const raw = storage.getItem(key);
-        if (raw) {
+        for (const candidate of [key, ...fallbackKeys]) {
+          if (!candidate) continue;
+          const raw = storage.getItem(candidate);
+          if (raw == null) continue;
           const saved = JSON.parse(raw);
           if (
             !saved ||
             typeof saved !== "object" ||
+            Array.isArray(saved) ||
             !saved.attempts ||
             Array.isArray(saved.attempts) ||
             typeof saved.attempts !== "object" ||
@@ -25,6 +29,7 @@ export function createAttemptRepository({
           )
             throw new Error("Invalid attempt record");
           Object.assign(state, saved);
+          break;
         }
         migrateHighlights(state, highlightMoves);
       } catch (error) {

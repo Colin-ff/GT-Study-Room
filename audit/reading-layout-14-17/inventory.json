@@ -1,0 +1,4572 @@
+{
+  "scope": "Cambridge GT 14-17 Reading layout audit",
+  "generatedFrom": "bank/cambridge-{14,15,16,17}-gt/test-*.json",
+  "generatedAt": "2026-12-24",
+  "sourcePolicy": {
+    "pdfManifest": "D:\\G-study-room-sources\\cambridge-gt-14-20\\MANIFEST.md",
+    "pdfsOutsideWorktree": true,
+    "ocrAvailable": false,
+    "doNotGuessQuestionText": true
+  },
+  "crossWorktree": {
+    "cambridge17Q11_14": {
+      "status": "implemented-and-accepted-in-reading-layout-core",
+      "accepted": true,
+      "source": "reading-layout-core worktree",
+      "desktopEvidence": "reading-layout-core/evidence/c17t1q11-14-final-desktop.png",
+      "mobileEvidence": "reading-layout-core/evidence/c17t1q11-14-final-mobile.png",
+      "mobileViewport": "390x844"
+    }
+  },
+  "screenshotRoots": {
+    "main": ".",
+    "external": "Sibling worktrees named in the paths. These files are outside the main checkout."
+  },
+  "groups": [
+    {
+      "book": 14,
+      "test": 1,
+      "groupIndex": 0,
+      "range": "1-6",
+      "first": 1,
+      "last": 6,
+      "kind": "True / False / Not Given",
+      "page": 18,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 18
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "desktop": "reading-layout-core/evidence/pr5-c14-t1-desktop.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 1,
+      "groupIndex": 1,
+      "range": "7-14",
+      "first": 7,
+      "last": 14,
+      "kind": "Matching",
+      "page": 20,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 20
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 1,
+      "groupIndex": 2,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Short answer",
+      "page": 23,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 23
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 1,
+      "groupIndex": 3,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Short answer",
+      "page": 25,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 25
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 1,
+      "groupIndex": 4,
+      "range": "28-32",
+      "first": 28,
+      "last": 32,
+      "kind": "Matching headings",
+      "page": 26,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 26
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 1,
+      "groupIndex": 5,
+      "range": "33-37",
+      "first": 33,
+      "last": 37,
+      "kind": "Multiple choice",
+      "page": 29,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 29
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 1,
+      "groupIndex": 6,
+      "range": "38-40",
+      "first": 38,
+      "last": 40,
+      "kind": "Summary completion",
+      "page": 30,
+      "questionCount": 3,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 30
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "mobile": "reading-layout-core/evidence/pr5-c14-t1-q38-mobile.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 2,
+      "groupIndex": 0,
+      "range": "1-7",
+      "first": 1,
+      "last": 7,
+      "kind": "Matching",
+      "page": 41,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 41
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 2,
+      "groupIndex": 1,
+      "range": "8-14",
+      "first": 8,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 43,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 43
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 2,
+      "groupIndex": 2,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Sentence completion",
+      "page": 45,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 45
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 2,
+      "groupIndex": 3,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Note completion",
+      "page": 47,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 47
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 2,
+      "groupIndex": 4,
+      "range": "28-35",
+      "first": 28,
+      "last": 35,
+      "kind": "Matching",
+      "page": 50,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 50
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 2,
+      "groupIndex": 5,
+      "range": "36-40",
+      "first": 36,
+      "last": 40,
+      "kind": "Sentence completion",
+      "page": 51,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 51
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 3,
+      "groupIndex": 0,
+      "range": "1-7",
+      "first": 1,
+      "last": 7,
+      "kind": "Matching",
+      "page": 63,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 63
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "desktop": "reading-layout-core/evidence/cambridge14-test3-structured.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 3,
+      "groupIndex": 1,
+      "range": "8-14",
+      "first": 8,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 65,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 65
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 3,
+      "groupIndex": 2,
+      "range": "15-21",
+      "first": 15,
+      "last": 21,
+      "kind": "Note completion",
+      "page": 67,
+      "questionCount": 7,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 67
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 3,
+      "groupIndex": 3,
+      "range": "22-27",
+      "first": 22,
+      "last": 27,
+      "kind": "Flow-chart completion",
+      "page": 69,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 69
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 3,
+      "groupIndex": 4,
+      "range": "28-32",
+      "first": 28,
+      "last": 32,
+      "kind": "Multiple choice",
+      "page": 72,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 72
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 3,
+      "groupIndex": 5,
+      "range": "33-36",
+      "first": 33,
+      "last": 36,
+      "kind": "Matching researchers",
+      "page": 73,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 73
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 3,
+      "groupIndex": 6,
+      "range": "37-40",
+      "first": 37,
+      "last": 40,
+      "kind": "Summary completion",
+      "page": 74,
+      "questionCount": 4,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 74
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 4,
+      "groupIndex": 0,
+      "range": "1-8",
+      "first": 1,
+      "last": 8,
+      "kind": "Matching",
+      "page": 86,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 86
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 4,
+      "groupIndex": 1,
+      "range": "9-14",
+      "first": 9,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 88,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 88
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 4,
+      "groupIndex": 2,
+      "range": "15-19",
+      "first": 15,
+      "last": 19,
+      "kind": "Note completion",
+      "page": 90,
+      "questionCount": 5,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 90
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 4,
+      "groupIndex": 3,
+      "range": "20-27",
+      "first": 20,
+      "last": 27,
+      "kind": "Sentence completion",
+      "page": 92,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 92
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 4,
+      "groupIndex": 4,
+      "range": "28-32",
+      "first": 28,
+      "last": 32,
+      "kind": "Multiple choice",
+      "page": 95,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 95
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 14,
+      "test": 4,
+      "groupIndex": 5,
+      "range": "33-40",
+      "first": 33,
+      "last": 40,
+      "kind": "True / False / Not Given",
+      "page": 96,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-14-gt.pdf",
+        "sha256": "20089b741e00ed4da2b2b11f5233430df581597d2ba8f3d85c14b16ca507317f",
+        "page": 96
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 1,
+      "groupIndex": 0,
+      "range": "1-6",
+      "first": 1,
+      "last": 6,
+      "kind": "True / False / Not Given",
+      "page": 17,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 17
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 1,
+      "groupIndex": 1,
+      "range": "7-14",
+      "first": 7,
+      "last": 14,
+      "kind": "Matching",
+      "page": 19,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 19
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 1,
+      "groupIndex": 2,
+      "range": "15-22",
+      "first": 15,
+      "last": 22,
+      "kind": "Note completion",
+      "page": 21,
+      "questionCount": 8,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 21
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 1,
+      "groupIndex": 3,
+      "range": "23-27",
+      "first": 23,
+      "last": 27,
+      "kind": "Sentence completion",
+      "page": 23,
+      "questionCount": 5,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 23
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 1,
+      "groupIndex": 4,
+      "range": "28-31",
+      "first": 28,
+      "last": 31,
+      "kind": "Multiple choice",
+      "page": 26,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 26
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 1,
+      "groupIndex": 5,
+      "range": "32-36",
+      "first": 32,
+      "last": 36,
+      "kind": "Matching",
+      "page": 27,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 27
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 1,
+      "groupIndex": 6,
+      "range": "37-40",
+      "first": 37,
+      "last": 40,
+      "kind": "Summary completion",
+      "page": 28,
+      "questionCount": 4,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 28
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 2,
+      "groupIndex": 0,
+      "range": "1-6",
+      "first": 1,
+      "last": 6,
+      "kind": "True / False / Not Given",
+      "page": 39,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 39
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 2,
+      "groupIndex": 1,
+      "range": "7-14",
+      "first": 7,
+      "last": 14,
+      "kind": "Matching",
+      "page": 41,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 41
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 2,
+      "groupIndex": 2,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Table completion",
+      "page": 43,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": false,
+      "hasStructuredLayout": true,
+      "structuredLayoutType": "table",
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-structured-layout",
+      "implemented": true,
+      "accepted": true,
+      "source": "structuredLayout with embedded blanks",
+      "source_confirmed": true,
+      "semantic_reconstruction": "structured-layout-present",
+      "current_renderer": "structured-layout",
+      "reason": "structuredLayout with embedded blanks",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 43
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "audit/final-screenshots/c15-test2-structured-desktop.png",
+          "mobile": "audit/final-screenshots/c15-test2-structured-mobile-390x844.png"
+        },
+        "external": {
+          "desktop": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-15-gt-test-2-g2-desktop.png",
+          "mobile": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-15-gt-test-2-g2-mobile.png"
+        }
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 15,
+      "test": 2,
+      "groupIndex": 3,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Note completion",
+      "page": 45,
+      "questionCount": 7,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 45
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 2,
+      "groupIndex": 4,
+      "range": "28-33",
+      "first": 28,
+      "last": 33,
+      "kind": "Matching headings",
+      "page": 46,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 46
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 2,
+      "groupIndex": 5,
+      "range": "34-37",
+      "first": 34,
+      "last": 37,
+      "kind": "Multiple choice",
+      "page": 49,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 49
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 2,
+      "groupIndex": 6,
+      "range": "38-40",
+      "first": 38,
+      "last": 40,
+      "kind": "Summary completion",
+      "page": 50,
+      "questionCount": 3,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 50
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 3,
+      "groupIndex": 0,
+      "range": "1-7",
+      "first": 1,
+      "last": 7,
+      "kind": "True / False / Not Given",
+      "page": 61,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 61
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 3,
+      "groupIndex": 1,
+      "range": "8-14",
+      "first": 8,
+      "last": 14,
+      "kind": "Matching",
+      "page": 63,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 63
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 3,
+      "groupIndex": 2,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Sentence completion",
+      "page": 65,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 65
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 3,
+      "groupIndex": 3,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Matching",
+      "page": 67,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 67
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 3,
+      "groupIndex": 4,
+      "range": "28-30",
+      "first": 28,
+      "last": 30,
+      "kind": "Multiple choice",
+      "page": 70,
+      "questionCount": 3,
+      "questionTextCount": 3,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 70
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 3,
+      "groupIndex": 5,
+      "range": "31-35",
+      "first": 31,
+      "last": 35,
+      "kind": "Summary completion",
+      "page": 71,
+      "questionCount": 5,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 71
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 3,
+      "groupIndex": 6,
+      "range": "36-40",
+      "first": 36,
+      "last": 40,
+      "kind": "Matching",
+      "page": 72,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 72
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 4,
+      "groupIndex": 0,
+      "range": "1-7",
+      "first": 1,
+      "last": 7,
+      "kind": "Matching",
+      "page": 83,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 83
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 4,
+      "groupIndex": 1,
+      "range": "8-14",
+      "first": 8,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 85,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 85
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 4,
+      "groupIndex": 2,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Sentence completion",
+      "page": 87,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 87
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 4,
+      "groupIndex": 3,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Note completion",
+      "page": 89,
+      "questionCount": 7,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 89
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 4,
+      "groupIndex": 4,
+      "range": "28-32",
+      "first": 28,
+      "last": 32,
+      "kind": "Summary completion",
+      "page": 92,
+      "questionCount": 5,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 92
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 4,
+      "groupIndex": 5,
+      "range": "33-37",
+      "first": 33,
+      "last": 37,
+      "kind": "Matching",
+      "page": 93,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 93
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 4,
+      "groupIndex": 6,
+      "range": "38-40",
+      "first": 38,
+      "last": 40,
+      "kind": "Multiple choice",
+      "page": 94,
+      "questionCount": 3,
+      "questionTextCount": 3,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-15-gt.pdf",
+        "sha256": "9229e524c06c67ceda7616f6d1f9d65b94e5e47ba6f3cc92da463db4be7beb5a",
+        "page": 94
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 1,
+      "groupIndex": 0,
+      "range": "1-6",
+      "first": 1,
+      "last": 6,
+      "kind": "Matching",
+      "page": 20,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 20
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 1,
+      "groupIndex": 1,
+      "range": "7-14",
+      "first": 7,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 22,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 22
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 1,
+      "groupIndex": 2,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Table completion",
+      "page": 24,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": false,
+      "hasStructuredLayout": true,
+      "structuredLayoutType": "table",
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-structured-layout",
+      "implemented": true,
+      "accepted": true,
+      "source": "structuredLayout with embedded blanks",
+      "source_confirmed": true,
+      "semantic_reconstruction": "structured-layout-present",
+      "current_renderer": "structured-layout",
+      "reason": "structuredLayout with embedded blanks",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 24
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "desktop": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-16-gt-test-1-g2-desktop.png",
+          "mobile": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-16-gt-test-1-g2-mobile.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 1,
+      "groupIndex": 3,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Sentence completion",
+      "page": 26,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 26
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 1,
+      "groupIndex": 4,
+      "range": "28-34",
+      "first": 28,
+      "last": 34,
+      "kind": "Matching headings",
+      "page": 27,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 27
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 1,
+      "groupIndex": 5,
+      "range": "35-37",
+      "first": 35,
+      "last": 37,
+      "kind": "Multiple choice",
+      "page": 30,
+      "questionCount": 3,
+      "questionTextCount": 3,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 30
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 1,
+      "groupIndex": 6,
+      "range": "38-40",
+      "first": 38,
+      "last": 40,
+      "kind": "Summary completion",
+      "page": 31,
+      "questionCount": 3,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 31
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "mobile": "reading-layout-core/evidence/pr5-c16-t1-q38-mobile.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 2,
+      "groupIndex": 0,
+      "range": "1-7",
+      "first": 1,
+      "last": 7,
+      "kind": "True / False / Not Given",
+      "page": 42,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 42
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 2,
+      "groupIndex": 1,
+      "range": "8-14",
+      "first": 8,
+      "last": 14,
+      "kind": "Matching",
+      "page": 44,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 44
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 2,
+      "groupIndex": 2,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Note completion",
+      "page": 46,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 46
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 2,
+      "groupIndex": 3,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Sentence completion",
+      "page": 48,
+      "questionCount": 7,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 48
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c16-test2-q21-27-desktop.png",
+          "mobile": "../final-screenshots/c16-test2-q21-27-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 16,
+      "test": 2,
+      "groupIndex": 4,
+      "range": "28-32",
+      "first": 28,
+      "last": 32,
+      "kind": "Multiple choice",
+      "page": 51,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 51
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 2,
+      "groupIndex": 5,
+      "range": "33-36",
+      "first": 33,
+      "last": 36,
+      "kind": "Matching",
+      "page": 52,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 52
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 2,
+      "groupIndex": 6,
+      "range": "37-40",
+      "first": 37,
+      "last": 40,
+      "kind": "Summary completion",
+      "page": 53,
+      "questionCount": 4,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 53
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 3,
+      "groupIndex": 0,
+      "range": "1-5",
+      "first": 1,
+      "last": 5,
+      "kind": "Matching",
+      "page": 64,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 64
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 3,
+      "groupIndex": 1,
+      "range": "6-14",
+      "first": 6,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 66,
+      "questionCount": 9,
+      "questionTextCount": 9,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 66
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 3,
+      "groupIndex": 2,
+      "range": "15-22",
+      "first": 15,
+      "last": 22,
+      "kind": "Note completion",
+      "page": 68,
+      "questionCount": 8,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 68
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 3,
+      "groupIndex": 3,
+      "range": "23-27",
+      "first": 23,
+      "last": 27,
+      "kind": "Flow-chart completion",
+      "page": 70,
+      "questionCount": 5,
+      "questionTextCount": 0,
+      "hasWorksheet": false,
+      "hasStructuredLayout": true,
+      "structuredLayoutType": "flow",
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-structured-layout",
+      "implemented": true,
+      "accepted": true,
+      "source": "structuredLayout with embedded blanks",
+      "source_confirmed": true,
+      "semantic_reconstruction": "structured-layout-present",
+      "current_renderer": "structured-layout",
+      "reason": "structuredLayout with embedded blanks",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 70
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "desktop": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-16-gt-test-3-g3-desktop.png",
+          "mobile": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-16-gt-test-3-g3-mobile.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 3,
+      "groupIndex": 4,
+      "range": "28-33",
+      "first": 28,
+      "last": 33,
+      "kind": "Matching headings",
+      "page": 71,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 71
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 3,
+      "groupIndex": 5,
+      "range": "34-36",
+      "first": 34,
+      "last": 36,
+      "kind": "Multiple choice",
+      "page": 74,
+      "questionCount": 3,
+      "questionTextCount": 3,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 74
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 3,
+      "groupIndex": 6,
+      "range": "37-40",
+      "first": 37,
+      "last": 40,
+      "kind": "Matching",
+      "page": 75,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 75
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 4,
+      "groupIndex": 0,
+      "range": "1-8",
+      "first": 1,
+      "last": 8,
+      "kind": "Matching",
+      "page": 86,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 86
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 4,
+      "groupIndex": 1,
+      "range": "9-14",
+      "first": 9,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 88,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 88
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 4,
+      "groupIndex": 2,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Sentence completion",
+      "page": 90,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 90
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c16-test4-q15-20-desktop.png",
+          "mobile": "../final-screenshots/c16-test4-q15-20-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 16,
+      "test": 4,
+      "groupIndex": 3,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Note completion",
+      "page": 92,
+      "questionCount": 7,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 92
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 4,
+      "groupIndex": 4,
+      "range": "28-31",
+      "first": 28,
+      "last": 31,
+      "kind": "Multiple choice",
+      "page": 95,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 95
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 4,
+      "groupIndex": 5,
+      "range": "32-37",
+      "first": 32,
+      "last": 37,
+      "kind": "Matching",
+      "page": 96,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 96
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 4,
+      "groupIndex": 6,
+      "range": "38-40",
+      "first": 38,
+      "last": 40,
+      "kind": "Summary completion",
+      "page": 97,
+      "questionCount": 3,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": false,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-16-gt.pdf",
+        "sha256": "78f59573a3a5e5d22836c46ffc6eb5ef57a87f62cf55758319dde5d278f7fffe",
+        "page": 97
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 1,
+      "groupIndex": 0,
+      "range": "1-5",
+      "first": 1,
+      "last": 5,
+      "kind": "Matching",
+      "page": 18,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 18
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 1,
+      "groupIndex": 1,
+      "range": "6-10",
+      "first": 6,
+      "last": 10,
+      "kind": "True / False / Not Given",
+      "page": 20,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 20
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 1,
+      "groupIndex": 2,
+      "range": "11-14",
+      "first": 11,
+      "last": 14,
+      "kind": "Sentence completion",
+      "page": 22,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": true,
+      "hasSemanticData": true,
+      "status": "accepted-worksheet",
+      "implemented": true,
+      "accepted": true,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 22
+      },
+      "acceptanceEvidence": {
+        "status": "implemented-and-accepted-in-reading-layout-core",
+        "accepted": true,
+        "source": "reading-layout-core worktree",
+        "desktopEvidence": "reading-layout-core/evidence/c17t1q11-14-final-desktop.png",
+        "mobileEvidence": "reading-layout-core/evidence/c17t1q11-14-final-mobile.png",
+        "mobileViewport": "390x844"
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "desktop": "reading-layout-core/evidence/c17t1q11-14-final-desktop.png",
+          "mobile": "reading-layout-core/evidence/c17t1q11-14-final-mobile.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 1,
+      "groupIndex": 3,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Sentence completion",
+      "page": 24,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 24
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c17-test1-q15-20-desktop.png",
+          "mobile": "../final-screenshots/c17-test1-q15-20-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 17,
+      "test": 1,
+      "groupIndex": 4,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Note completion",
+      "page": 26,
+      "questionCount": 7,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 26
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c17-test1-q21-27-desktop.png",
+          "mobile": "../final-screenshots/c17-test1-q21-27-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 17,
+      "test": 1,
+      "groupIndex": 5,
+      "range": "28-32",
+      "first": 28,
+      "last": 32,
+      "kind": "Matching headings",
+      "page": 27,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 27
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 1,
+      "groupIndex": 6,
+      "range": "33-36",
+      "first": 33,
+      "last": 36,
+      "kind": "Summary completion",
+      "page": 30,
+      "questionCount": 4,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 30
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c17-test1-q33-36-desktop.png",
+          "mobile": "../final-screenshots/c17-test1-q33-36-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 17,
+      "test": 1,
+      "groupIndex": 7,
+      "range": "37-40",
+      "first": 37,
+      "last": 40,
+      "kind": "Multiple choice",
+      "page": 31,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 31
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 2,
+      "groupIndex": 0,
+      "range": "1-5",
+      "first": 1,
+      "last": 5,
+      "kind": "Matching",
+      "page": 42,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 42
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 2,
+      "groupIndex": 1,
+      "range": "6-14",
+      "first": 6,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 44,
+      "questionCount": 9,
+      "questionTextCount": 9,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 44
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 2,
+      "groupIndex": 2,
+      "range": "15-20",
+      "first": 15,
+      "last": 20,
+      "kind": "Note completion",
+      "page": 46,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 46
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c17-test2-q15-20-desktop.png",
+          "mobile": "../final-screenshots/c17-test2-q15-20-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 17,
+      "test": 2,
+      "groupIndex": 3,
+      "range": "21-27",
+      "first": 21,
+      "last": 27,
+      "kind": "Sentence completion",
+      "page": 48,
+      "questionCount": 7,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 48
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c17-test2-q21-27-desktop.png",
+          "mobile": "../final-screenshots/c17-test2-q21-27-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 17,
+      "test": 2,
+      "groupIndex": 4,
+      "range": "28-32",
+      "first": 28,
+      "last": 32,
+      "kind": "Matching",
+      "page": 51,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 51
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 2,
+      "groupIndex": 5,
+      "range": "33-36",
+      "first": 33,
+      "last": 36,
+      "kind": "Multiple choice",
+      "page": 52,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 52
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 2,
+      "groupIndex": 6,
+      "range": "37-40",
+      "first": 37,
+      "last": 40,
+      "kind": "Summary completion",
+      "page": 53,
+      "questionCount": 4,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 53
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c17-test2-q37-40-desktop.png",
+          "mobile": "../final-screenshots/c17-test2-q37-40-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 17,
+      "test": 3,
+      "groupIndex": 0,
+      "range": "1-6",
+      "first": 1,
+      "last": 6,
+      "kind": "Matching",
+      "page": 64,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 64
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 3,
+      "groupIndex": 1,
+      "range": "7-14",
+      "first": 7,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 66,
+      "questionCount": 8,
+      "questionTextCount": 8,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 66
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 3,
+      "groupIndex": 2,
+      "range": "15-21",
+      "first": 15,
+      "last": 21,
+      "kind": "Flow-chart completion",
+      "page": 68,
+      "questionCount": 7,
+      "questionTextCount": 0,
+      "hasWorksheet": false,
+      "hasStructuredLayout": true,
+      "structuredLayoutType": "flow",
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-structured-layout",
+      "implemented": true,
+      "accepted": true,
+      "source": "structuredLayout with embedded blanks",
+      "source_confirmed": true,
+      "semantic_reconstruction": "structured-layout-present",
+      "current_renderer": "structured-layout",
+      "reason": "structuredLayout with embedded blanks",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 68
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "desktop": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-17-gt-test-3-g2-desktop.png",
+          "mobile": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-17-gt-test-3-g2-mobile.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 3,
+      "groupIndex": 3,
+      "range": "22-27",
+      "first": 22,
+      "last": 27,
+      "kind": "Sentence completion",
+      "page": 70,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 70
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c17-test3-q22-27-desktop.png",
+          "mobile": "../final-screenshots/c17-test3-q22-27-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 17,
+      "test": 3,
+      "groupIndex": 4,
+      "range": "28-33",
+      "first": 28,
+      "last": 33,
+      "kind": "Matching headings",
+      "page": 71,
+      "questionCount": 6,
+      "questionTextCount": 6,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 71
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 3,
+      "groupIndex": 5,
+      "range": "34-36",
+      "first": 34,
+      "last": 36,
+      "kind": "Multiple choice",
+      "page": 74,
+      "questionCount": 3,
+      "questionTextCount": 3,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 74
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 3,
+      "groupIndex": 6,
+      "range": "37-40",
+      "first": 37,
+      "last": 40,
+      "kind": "Summary completion",
+      "page": 75,
+      "questionCount": 4,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 75
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c17-test3-q37-40-desktop.png",
+          "mobile": "../final-screenshots/c17-test3-q37-40-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 17,
+      "test": 4,
+      "groupIndex": 0,
+      "range": "1-7",
+      "first": 1,
+      "last": 7,
+      "kind": "Matching",
+      "page": 86,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 86
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 4,
+      "groupIndex": 1,
+      "range": "8-14",
+      "first": 8,
+      "last": 14,
+      "kind": "True / False / Not Given",
+      "page": 88,
+      "questionCount": 7,
+      "questionTextCount": 7,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 88
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 4,
+      "groupIndex": 2,
+      "range": "15-21",
+      "first": 15,
+      "last": 21,
+      "kind": "Flow-chart completion",
+      "page": 90,
+      "questionCount": 7,
+      "questionTextCount": 0,
+      "hasWorksheet": false,
+      "hasStructuredLayout": true,
+      "structuredLayoutType": "flow",
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-structured-layout",
+      "implemented": true,
+      "accepted": true,
+      "source": "structuredLayout with embedded blanks",
+      "source_confirmed": true,
+      "semantic_reconstruction": "structured-layout-present",
+      "current_renderer": "structured-layout",
+      "reason": "structuredLayout with embedded blanks",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 90
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "desktop": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-17-gt-test-4-g2-desktop.png",
+          "mobile": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-17-gt-test-4-g2-mobile.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 4,
+      "groupIndex": 3,
+      "range": "22-27",
+      "first": 22,
+      "last": 27,
+      "kind": "Table completion",
+      "page": 92,
+      "questionCount": 6,
+      "questionTextCount": 0,
+      "hasWorksheet": false,
+      "hasStructuredLayout": true,
+      "structuredLayoutType": "table",
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-structured-layout",
+      "implemented": true,
+      "accepted": true,
+      "source": "structuredLayout with embedded blanks",
+      "source_confirmed": true,
+      "semantic_reconstruction": "structured-layout-present",
+      "current_renderer": "structured-layout",
+      "reason": "structuredLayout with embedded blanks",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 92
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {},
+        "external": {
+          "desktop": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-17-gt-test-4-g3-desktop.png",
+          "mobile": "reading-layout-14-17/audit/reading-layout-14-17/screenshots/cambridge-17-gt-test-4-g3-mobile.png"
+        }
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 4,
+      "groupIndex": 4,
+      "range": "28-31",
+      "first": 28,
+      "last": 31,
+      "kind": "Summary completion",
+      "page": 95,
+      "questionCount": 4,
+      "questionTextCount": 0,
+      "hasWorksheet": true,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "implemented-worksheet",
+      "implemented": true,
+      "accepted": false,
+      "source": "numbered blanks in worksheet",
+      "source_confirmed": true,
+      "semantic_reconstruction": "worksheet-present",
+      "current_renderer": "worksheet",
+      "reason": "numbered blanks in worksheet",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 95
+      },
+      "transcriptionEvidence": {
+        "sourceImageRemoved": true,
+        "jpegReviewed": true
+      },
+      "screenshots": {
+        "main": {
+          "desktop": "../final-screenshots/c17-test4-q28-31-desktop.png",
+          "mobile": "../final-screenshots/c17-test4-q28-31-mobile-390x844.png"
+        },
+        "external": {}
+      },
+      "missingScreenshots": []
+    },
+    {
+      "book": 17,
+      "test": 4,
+      "groupIndex": 5,
+      "range": "32-36",
+      "first": 32,
+      "last": 36,
+      "kind": "Multiple choice",
+      "page": 96,
+      "questionCount": 5,
+      "questionTextCount": 5,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 96
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 4,
+      "groupIndex": 6,
+      "range": "37-40",
+      "first": 37,
+      "last": 40,
+      "kind": "Matching",
+      "page": 97,
+      "questionCount": 4,
+      "questionTextCount": 4,
+      "hasWorksheet": false,
+      "hasStructuredLayout": false,
+      "structuredLayoutType": null,
+      "hasSourceImage": false,
+      "hasSemanticData": true,
+      "status": "accepted-standard-text",
+      "implemented": true,
+      "accepted": true,
+      "source": "question text in bank",
+      "source_confirmed": false,
+      "semantic_reconstruction": "not-needed",
+      "current_renderer": "standard-text",
+      "reason": "question text in bank",
+      "missing_sources": [],
+      "pdf": {
+        "available": true,
+        "path": "D:/G-study-room-sources/cambridge-gt-14-20/cambridge-17-gt.pdf",
+        "sha256": "704703831a00f93e6058a07d8da10ba25b3cade46ae5935ec5c2357b9ae71de4",
+        "page": 97
+      },
+      "screenshots": {
+        "main": {},
+        "external": {}
+      },
+      "missingScreenshots": [
+        "desktop",
+        "mobile"
+      ]
+    }
+  ]
+}
