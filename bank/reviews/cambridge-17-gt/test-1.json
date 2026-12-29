@@ -87,8 +87,8 @@
     "anchors": [
       [
         3,
-        "e shop at stores with the ‘Tax Free Shopping’ logo e spend a minimum amount of S$100 at any one shop, and at least S$$300 in total e obtain a Global Refund Cheque from the place of purchase.",
-        "e shop at stores with the ‘Tax Free Shopping’ logo e spend a minimum amount of S$100 at any one shop, and at least S$$300 in total e obtain a Global Refund Cheque from the place of purchase."
+        "• shop at stores with the ‘Tax Free Shopping’ logo • spend a minimum amount of S$100 at any one shop, and at least S$300 in total • obtain a Global Refund Cheque from the place of purchase.",
+        "• shop at stores with the ‘Tax Free Shopping’ logo • spend a minimum amount of S$100 at any one shop, and at least S$300 in total • obtain a Global Refund Cheque from the place of purchase."
       ]
     ],
     "reason": "选 TRUE。退税条件是 shop at stores with the Tax Free Shopping logo，正对应只能在 certain shops 购买。",
@@ -99,8 +99,8 @@
     "anchors": [
       [
         3,
-        "e shop at stores with the ‘Tax Free Shopping’ logo e spend a minimum amount of S$100 at any one shop, and at least S$$300 in total e obtain a Global Refund Cheque from the place of purchase.",
-        "e shop at stores with the ‘Tax Free Shopping’ logo e spend a minimum amount of S$100 at any one shop, and at least S$$300 in total e obtain a Global Refund Cheque from the place of purchase."
+        "• shop at stores with the ‘Tax Free Shopping’ logo • spend a minimum amount of S$100 at any one shop, and at least S$300 in total • obtain a Global Refund Cheque from the place of purchase.",
+        "• shop at stores with the ‘Tax Free Shopping’ logo • spend a minimum amount of S$100 at any one shop, and at least S$300 in total • obtain a Global Refund Cheque from the place of purchase."
       ]
     ],
     "reason": "选 FALSE。退税要求总额至少 S$300，而 S$150 不足；题干说可退税与门槛冲突。",
@@ -116,8 +116,8 @@
       ],
       [
         3,
-        "e shop at stores with the ‘Tax Free Shopping’ logo e spend a minimum amount of S$100 at any one shop, and at least S$$300 in total e obtain a Global Refund Cheque from the place of purchase.",
-        "e shop at stores with the ‘Tax Free Shopping’ logo e spend a minimum amount of S$100 at any one shop, and at least S$$300 in total e obtain a Global Refund Cheque from the place of purchase."
+        "• shop at stores with the ‘Tax Free Shopping’ logo • spend a minimum amount of S$100 at any one shop, and at least S$300 in total • obtain a Global Refund Cheque from the place of purchase.",
+        "• shop at stores with the ‘Tax Free Shopping’ logo • spend a minimum amount of S$100 at any one shop, and at least S$300 in total • obtain a Global Refund Cheque from the place of purchase."
       ]
     ],
     "reason": "选 NOT GIVEN。原文列了退税购物条件和所需凭据，没有给 reclaim tax 的时限。",
@@ -157,7 +157,7 @@
   "12": {
     "anchors": [
       [
-        2,
+        1,
         "The plot faced a cemetery, which could be considered a bad omen.",
         "The plot faced a cemetery, which could be considered a bad omen."
       ]
@@ -169,7 +169,7 @@
   "13": {
     "anchors": [
       [
-        2,
+        1,
         "Even when the original building was torn down in 1982 to give way to the present superstore and skyscraper hotel, it retained its unique Chinese architecture.",
         "Even when the original building was torn down in 1982 to give way to the present superstore and skyscraper hotel, it retained its unique Chinese architecture."
       ]
@@ -181,7 +181,7 @@
   "14": {
     "anchors": [
       [
-        5,
+        3,
         "Also available are a number of computer terminals for self-booking.",
         "Also available are a number of computer terminals for self-booking."
       ]

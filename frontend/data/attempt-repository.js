@@ -1,4 +1,5 @@
 import { migrateHighlights } from "../domain/attempts.js";
+import { migrateReadingText } from "../domain/highlights.js";
 
 /** AttemptRepository: synchronous load/save port; preserves existing storage keys. */
 export function createAttemptRepository({
@@ -6,6 +7,7 @@ export function createAttemptRepository({
   key,
   fallbackKeys = [],
   highlightMoves,
+  readingTextMoves,
   onError = () => {},
 }) {
   let invalid = false;
@@ -32,6 +34,7 @@ export function createAttemptRepository({
           break;
         }
         migrateHighlights(state, highlightMoves);
+        migrateReadingText(state, readingTextMoves);
       } catch (error) {
         invalid = true;
         onError(error);

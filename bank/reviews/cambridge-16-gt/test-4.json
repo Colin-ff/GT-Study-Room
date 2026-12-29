@@ -106,8 +106,8 @@
     "anchors": [
       [
         1,
-        "Whether you Ye keen to learn everything you need to know to get you started, or simply extremely interested in the idea of keeping bees, this one-day interactive workshop will teach you the fascinating secrets of the honeybee and how to care for and keep bees.",
-        "Whether you Ye keen to learn everything you need to know to get you started, or simply extremely interested in the idea of keeping bees, this one-day interactive workshop will teach you the fascinating secrets of the honeybee and how to care for and keep bees."
+        "Whether you’re keen to learn everything you need to know to get you started, or simply extremely interested in the idea of keeping bees, this one-day interactive workshop will teach you the fascinating secrets of the honeybee and how to care for and keep bees.",
+        "Whether you’re keen to learn everything you need to know to get you started, or simply extremely interested in the idea of keeping bees, this one-day interactive workshop will teach you the fascinating secrets of the honeybee and how to care for and keep bees."
       ]
     ],
     "reason": "选 FALSE。课程帮助 get you started，也欢迎 simply ... interested 的人；题干 only ... already keep their own bees 错把范围限于已有经验者。",
@@ -124,8 +124,8 @@
     "anchors": [
       [
         2,
-        "Youll learn about the life cycle of a colony, disease prevention and caring for bees and of course how to harvest honey for your personal use or for sale.",
-        "Youll learn about the life cycle of a colony, disease prevention and caring for bees and of course how to harvest honey for your personal use or for sale."
+        "You’ll learn about the life cycle of a colony, disease prevention and caring for bees and of course how to harvest honey for your personal use or for sale.",
+        "You’ll learn about the life cycle of a colony, disease prevention and caring for bees and of course how to harvest honey for your personal use or for sale."
       ]
     ],
     "reason": "选 NOT GIVEN。原文说学习采蜜可供自用或销售，但没说会见到向公众卖蜂蜜的人。",
@@ -136,8 +136,8 @@
     "anchors": [
       [
         5,
-        "Well provide everything you need, including unlimited organic tea or coffee, lunch cooked in our outdoor, wood-fired oven and beekeeping suits for the day.",
-        "Well provide everything you need, including unlimited organic tea or coffee, lunch cooked in our outdoor, wood-fired oven and beekeeping suits for the day."
+        "We’ll provide everything you need, including unlimited organic tea or coffee, lunch cooked in our outdoor, wood-fired oven and beekeeping suits for the day.",
+        "We’ll provide everything you need, including unlimited organic tea or coffee, lunch cooked in our outdoor, wood-fired oven and beekeeping suits for the day."
       ]
     ],
     "reason": "选 NOT GIVEN。写明提供午餐、茶和咖啡，却没有说可提前预约 vegetarian refreshments。",
@@ -148,8 +148,8 @@
     "anchors": [
       [
         5,
-        "Well provide everything you need, including unlimited organic tea or coffee, lunch cooked in our outdoor, wood-fired oven and beekeeping suits for the day.",
-        "Well provide everything you need, including unlimited organic tea or coffee, lunch cooked in our outdoor, wood-fired oven and beekeeping suits for the day."
+        "We’ll provide everything you need, including unlimited organic tea or coffee, lunch cooked in our outdoor, wood-fired oven and beekeeping suits for the day.",
+        "We’ll provide everything you need, including unlimited organic tea or coffee, lunch cooked in our outdoor, wood-fired oven and beekeeping suits for the day."
       ]
     ],
     "reason": "选 FALSE。What’s included in the price 下写提供 beekeeping suits，说明当天防护服已含在费用中，并非 pay extra。",
@@ -239,8 +239,8 @@
     "anchors": [
       [
         5,
-        "Youll probably need to answer an in-depth email questionnaire or be interviewed before any writing actually starts.",
-        "Youll probably need to answer an in-depth email questionnaire or be interviewed before any writing actually starts."
+        "You’ll probably need to answer an in-depth email questionnaire or be interviewed before any writing actually starts.",
+        "You’ll probably need to answer an in-depth email questionnaire or be interviewed before any writing actually starts."
       ]
     ],
     "reason": "填 questionnaire。work through ... as a first step 对应 before any writing ... answer ... questionnaire，先完成问卷。",
@@ -281,8 +281,8 @@
     "anchors": [
       [
         2,
-        "You've probably already been into the office for an interview, so youll have some idea of what the dress code is.",
-        "You've probably already been into the office for an interview, so youll have some idea of what the dress code is."
+        "You've probably already been into the office for an interview, so you’ll have some idea of what the dress code is.",
+        "You've probably already been into the office for an interview, so you’ll have some idea of what the dress code is."
       ]
     ],
     "reason": "填 dress code。outfit conforms to 对应了解办公室的 dress code（着装规范）并稍正式。",
@@ -329,8 +329,8 @@
     "anchors": [
       [
         6,
-        "Ifs important that you approach your new job with an open mind, and that youYe ready to soak it all in.",
-        "Ifs important that you approach your new job with an open mind, and that youYe ready to soak it all in."
+        "It’s important that you approach your new job with an open mind, and that you’re ready to soak it all in.",
+        "It’s important that you approach your new job with an open mind, and that you’re ready to soak it all in."
       ]
     ],
     "reason": "填 open mind。keep a completely ... 对应 approach ... with an open mind，表示愿意接纳和学习。",
@@ -353,11 +353,11 @@
     "anchors": [
       [
         0,
-        "In one town in 18th- century Scotland, single women played an annual match against their married counterparts, though the motives behind the contest were",
-        "In one town in 18th- century Scotland, single women played an annual match against their married counterparts, though the motives behind the contest were"
+        "In one town in 18th-century Scotland, single women played an annual match against their married counterparts, though the motives behind the contest were",
+        "In one town in 18th-century Scotland, single women played an annual match against their married counterparts, though the motives behind the contest were"
       ],
       [
-        1,
+        0,
         "Some accounts say that the games were watched by a crowd of single men, who hoped to pick out a potential bride based on her footballing ability.",
         "Some accounts say that the games were watched by a crowd of single men, who hoped to pick out a potential bride based on her footballing ability."
       ]
@@ -377,7 +377,7 @@
   "29": {
     "anchors": [
       [
-        3,
+        2,
         "Honeyball was an alias: like many of the middle- and upper-class women who played in the late 19th century, she was not keen to publicise her involvement with a contact sport played on muddy fields.",
         "Honeyball was an alias: like many of the middle- and upper-class women who played in the late 19th century, she was not keen to publicise her involvement with a contact sport played on muddy fields."
       ]
@@ -389,17 +389,17 @@
   "30": {
     "anchors": [
       [
-        4,
+        3,
         "These initially attracted healthy numbers of supporters although early newspaper reports were not particularly generous, with one reporter suggesting ‘when the novelty has worn off, I",
         "These initially attracted healthy numbers of supporters although early newspaper reports were not particularly generous, with one reporter suggesting ‘when the novelty has worn off, I"
       ],
       [
-        5,
+        3,
         "And crowds did drop off as the growing popularity of the men’s game came to dominate public interest.",
         "And crowds did drop off as the growing popularity of the men’s game came to dominate public interest."
       ],
       [
-        6,
+        3,
         "were not yet allowed to vote, it would take extraordinary circumstances for their efforts on the football pitch to attract widespread attention.",
         "were not yet allowed to vote, it would take extraordinary circumstances for their efforts on the football pitch to attract widespread attention."
       ]
@@ -411,7 +411,7 @@
   "31": {
     "anchors": [
       [
-        7,
+        4,
         "After some initial uncertainty, their superiors came to see these games as a means to boost morale and thus increase productivity.",
         "After some initial uncertainty, their superiors came to see these games as a means to boost morale and thus increase productivity."
       ]
@@ -423,7 +423,7 @@
   "32": {
     "anchors": [
       [
-        15,
+        7,
         "Women’s football was tolerated during the war, but in the years that followed, driven by the fear that the women’s game could affect Football League attendances, the FA sought to assert itself.",
         "Women’s football was tolerated during the war, but in the years that followed, driven by the fear that the women’s game could affect Football League attendances, the FA sought to assert itself."
       ]
@@ -435,12 +435,12 @@
   "33": {
     "anchors": [
       [
-        8,
+        5,
         "Watching from a window above the yard where they played, office worker Alfred Frankland spotted their talent and he",
         "Watching from a window above the yard where they played, office worker Alfred Frankland spotted their talent and he"
       ],
       [
-        9,
+        5,
         "set about forming a team.",
         "set about forming a team."
       ]
@@ -452,7 +452,7 @@
   "34": {
     "anchors": [
       [
-        4,
+        3,
         "The BLFC arranged games between teams representing the north and the south of England, where money would be raised for those in need.",
         "The BLFC arranged games between teams representing the north and the south of England, where money would be raised for those in need."
       ]
@@ -464,12 +464,12 @@
   "35": {
     "anchors": [
       [
-        22,
+        12,
         "It took pressure from the Union of European Football Associations (UEFA),",
         "It took pressure from the Union of European Football Associations (UEFA),"
       ],
       [
-        23,
+        12,
         "to finally force the FA to end restrictions on women’s football in 1971.",
         "to finally force the FA to end restrictions on women’s football in 1971."
       ]
@@ -481,7 +481,7 @@
   "36": {
     "anchors": [
       [
-        21,
+        11,
         "There was outrage from players, with the captain of Plymouth Ladies remarking that the FA was ‘a hundred years behind the times’ and calling its decision ‘purely sex prejudice’.",
         "There was outrage from players, with the captain of Plymouth Ladies remarking that the FA was ‘a hundred years behind the times’ and calling its decision ‘purely sex prejudice’."
       ]
@@ -493,7 +493,7 @@
   "37": {
     "anchors": [
       [
-        3,
+        2,
         "We know more about Lady Florence Dixie, who was appointed president of the BLFC in 1895 and who was an ardent believer in equality between the sexes.",
         "We know more about Lady Florence Dixie, who was appointed president of the BLFC in 1895 and who was an ardent believer in equality between the sexes."
       ]
@@ -505,7 +505,7 @@
   "38": {
     "anchors": [
       [
-        17,
+        9,
         "5 December 1921, the FA banned its members from allowing women’s football to be played at its grounds, saying that football was ‘quite unsuitable for females’.",
         "5 December 1921, the FA banned its members from allowing women’s football to be played at its grounds, saying that football was ‘quite unsuitable for females’."
       ]
@@ -517,17 +517,17 @@
   "39": {
     "anchors": [
       [
-        17,
+        9,
         "The FA also forbade",
         "The FA also forbade"
       ],
       [
-        18,
+        9,
         "its members from acting as referees at women’s",
         "its members from acting as referees at women’s"
       ],
       [
-        19,
+        9,
         "games.",
         "games."
       ]
@@ -539,7 +539,7 @@
   "40": {
     "anchors": [
       [
-        21,
+        11,
         "There was outrage from players, with the captain of Plymouth Ladies remarking that the FA was ‘a hundred years behind the times’ and calling its decision ‘purely sex prejudice’.",
         "There was outrage from players, with the captain of Plymouth Ladies remarking that the FA was ‘a hundred years behind the times’ and calling its decision ‘purely sex prejudice’."
       ]

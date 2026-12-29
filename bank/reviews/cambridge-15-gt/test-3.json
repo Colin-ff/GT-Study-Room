@@ -21,8 +21,8 @@
     "anchors": [
       [
         3,
-        "You must include: - initial ideas about the clothing — aclose-up photograph of the front and back view of the finished clothing. 2) Please label each sheet clearly with your name and school (on the back). 3) Print off a copy of your registration form and attach it to your work. 4) Post your entry to the Young Fashion Designer Centre.",
-        "You must include: - initial ideas about the clothing — aclose-up photograph of the front and back view of the finished clothing. 2) Please label each sheet clearly with your name and school (on the back). 3) Print off a copy of your registration form and attach it to your work. 4) Post your entry to the Young Fashion Designer Centre."
+        "You must include: - initial ideas about the clothing — a close-up photograph of the front and back view of the finished clothing. 2) Please label each sheet clearly with your name and school (on the back). 3) Print off a copy of your registration form and attach it to your work. 4) Post your entry to the Young Fashion Designer Centre.",
+        "You must include: - initial ideas about the clothing — a close-up photograph of the front and back view of the finished clothing. 2) Please label each sheet clearly with your name and school (on the back). 3) Print off a copy of your registration form and attach it to your work. 4) Post your entry to the Young Fashion Designer Centre."
       ]
     ],
     "reason": "题干 thoughts that led to the item 对应 initial ideas（最初构思）；原文 must include 明确要求提交，因此选 TRUE。",
@@ -44,7 +44,7 @@
   "4": {
     "anchors": [
       [
-        5,
+        4,
         "to add as much creativity to your stand as possible.",
         "to add as much creativity to your stand as possible."
       ]
@@ -56,7 +56,7 @@
   "5": {
     "anchors": [
       [
-        5,
+        4,
         "Some students bring tablets/ laptops with slideshows or further images of work but it should be emphasised that these may not necessarily improve your chances of success.",
         "Some students bring tablets/ laptops with slideshows or further images of work but it should be emphasised that these may not necessarily improve your chances of success."
       ]
@@ -68,7 +68,7 @@
   "6": {
     "anchors": [
       [
-        6,
+        5,
         "You are welcome to ask the judges questions.",
         "You are welcome to ask the judges questions."
       ]
@@ -80,7 +80,7 @@
   "7": {
     "anchors": [
       [
-        7,
+        6,
         "The judges can also decide to award special prizes if the work merits this.",
         "The judges can also decide to award special prizes if the work merits this."
       ]
@@ -183,7 +183,7 @@
   "15": {
     "anchors": [
       [
-        2,
+        1,
         "It won’t be long before you’re familiar with the staff and the departments that you need to deal with.",
         "It won’t be long before you’re familiar with the staff and the departments that you need to deal with."
       ]
@@ -202,7 +202,7 @@
   "16": {
     "anchors": [
       [
-        3,
+        2,
         "In a small business you're likely to have considerable variety in your workload, including opportunities to work in different areas of the company, which will allow you to identify abilities that you didn’t know you had.",
         "In a small business you're likely to have considerable variety in your workload, including opportunities to work in different areas of the company, which will allow you to identify abilities that you didn’t know you had."
       ]
@@ -214,7 +214,7 @@
   "17": {
     "anchors": [
       [
-        3,
+        2,
         "This variety in your work will help to make it stimulating, so you have a good reason for getting out of bed in the morning.",
         "This variety in your work will help to make it stimulating, so you have a good reason for getting out of bed in the morning."
       ]
@@ -226,7 +226,7 @@
   "18": {
     "anchors": [
       [
-        4,
+        3,
         "You'll have plenty of opportunity to show what you can do, and to have your potential noticed.",
         "You'll have plenty of opportunity to show what you can do, and to have your potential noticed."
       ]
@@ -238,7 +238,7 @@
   "19": {
     "anchors": [
       [
-        4,
+        3,
         "The result is very likely to be that promotion comes to you faster.",
         "The result is very likely to be that promotion comes to you faster."
       ]
@@ -250,7 +250,7 @@
   "20": {
     "anchors": [
       [
-        5,
+        4,
         "Small businesses are usually flexible, something that is rarely true of large organisations.",
         "Small businesses are usually flexible, something that is rarely true of large organisations."
       ]
@@ -379,7 +379,7 @@
   "29": {
     "anchors": [
       [
-        11,
+        8,
         "Each kilogram contributes about 10 to 15 kilocalories a day to our metabolism when resting — which doesn’t sound like much until you realise that muscles account for about 40 percent of the average person’s body mass.",
         "Each kilogram contributes about 10 to 15 kilocalories a day to our metabolism when resting — which doesn’t sound like much until you realise that muscles account for about 40 percent of the average person’s body mass."
       ]
@@ -391,7 +391,7 @@
   "30": {
     "anchors": [
       [
-        13,
+        10,
         "He argues that long ago on the African savannah, natural selection made us into ‘supremely adapted’ endurance athletes, capable of running prey into the ground and ranging over long distances with unusual efficiency.",
         "He argues that long ago on the African savannah, natural selection made us into ‘supremely adapted’ endurance athletes, capable of running prey into the ground and ranging over long distances with unusual efficiency."
       ]
@@ -456,7 +456,7 @@
         "Barnacle geese, Halsey suggests, may be responding to an environmental change such as"
       ],
       [
-        7,
+        6,
         "temperature, which helps their bodies somehow ‘know’ that a big physical challenge is looming.",
         "temperature, which helps their bodies somehow ‘know’ that a big physical challenge is looming."
       ]
@@ -480,7 +480,7 @@
   "37": {
     "anchors": [
       [
-        14,
+        11,
         "‘I don’t know that all animals are the same, performance-wise... and we don’t know whether training would enhance their ability, he says.",
         "‘I don’t know that all animals are the same, performance-wise... and we don’t know whether training would enhance their ability, he says."
       ]
@@ -492,7 +492,7 @@
   "38": {
     "anchors": [
       [
-        9,
+        6,
         "If they are subjected to the right daylight cycle, ‘we can take them out of the cage and put them in the wind tunnel, and they fly for 10 hours.’",
         "If they are subjected to the right daylight cycle, ‘we can take them out of the cage and put them in the wind tunnel, and they fly for 10 hours.’"
       ]
@@ -504,7 +504,7 @@
   "39": {
     "anchors": [
       [
-        12,
+        9,
         "“This makes us evolutionarily different from most other animals,’ says Lieberman.",
         "“This makes us evolutionarily different from most other animals,’ says Lieberman."
       ]
@@ -521,7 +521,7 @@
         "Barnacle geese, Halsey suggests, may be responding to an environmental change such as"
       ],
       [
-        7,
+        6,
         "temperature, which helps their bodies somehow ‘know’ that a big physical challenge is looming.",
         "temperature, which helps their bodies somehow ‘know’ that a big physical challenge is looming."
       ]

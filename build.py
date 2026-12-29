@@ -20,6 +20,9 @@ def build(root=ROOT):
     catalog_template = (root / "frontend/catalog.html").read_text(encoding="utf-8")
     reading_headings = json.loads((root / "bank/reading-headings.json").read_text(encoding="utf-8"))
     compatibility = json.loads((root / "bank/compatibility.json").read_text(encoding="utf-8"))
+    compatibility["reading_text_moves"] = json.loads(
+        (root / "bank/reading-highlight-map.json").read_text(encoding="utf-8")
+    )
     exam_styles, exam_script = page_assets("exam", "../../", version)
     catalog_styles, catalog_script = page_assets("catalog", "../", version)
 
