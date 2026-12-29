@@ -13,6 +13,7 @@ export function createVocabulary(
     ...createReadingNotebook(window, store),
     ...createWritingNotebook(window, store),
     add: store.add,
+    addWords: store.addWords,
     maxSelectionLength: MAX_SELECTION_LENGTH,
   });
 }

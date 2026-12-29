@@ -113,6 +113,8 @@ export function bindExamEvents(context) {
       actions.closeClearMenu(true);
     }
     if (button.id === "save-vocabulary") actions.saveSelectedVocabulary();
+    if (button.id === "translate-word") actions.translateSelection();
+    if (button.id === "translate-yellow") actions.translateYellow();
     if (button.id === "open-vocabulary") actions.openPassageVocabulary();
     if (button.dataset.highlightColor) actions.highlight(button.dataset.highlightColor);
     if (button.id === "open-writing-notes") vocabulary.openWritingNotes();

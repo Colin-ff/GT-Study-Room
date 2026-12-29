@@ -12,21 +12,33 @@ export function createNotebookRepository(storage) {
   const read = (testKey) => readArray(vocabularyKey(testKey));
   const write = (testKey, entries) =>
     storage.setItem(vocabularyKey(testKey), JSON.stringify(entries));
-  return {
-    read,
-    add(testKey, passage, title, selection) {
-      const text = clean(selection),
-        key = wordKey(text),
-        entries = read(testKey);
+  function addWords(testKey, passage, title, words) {
+    const entries = read(testKey);
+    let changed = false;
+    const keys = words.map(({ text: selection, translation }) => {
+      const text = clean(selection), key = wordKey(text);
       if (!/[\p{L}\p{N}]/u.test(text) || text.length > MAX_SELECTION_LENGTH)
         throw new Error("Invalid word or phrase");
-      if (
-        !entries.some((item) => item.passage === passage && item.key === key)
-      ) {
-        entries.unshift({ passage, title, key, text, note: "" });
-        write(testKey, entries);
+      let entry = entries.find((item) => item.passage === passage && item.key === key);
+      if (!entry) {
+        entry = { passage, title, key, text, note: "" };
+        entries.unshift(entry);
+        changed = true;
+      }
+      if (translation) {
+        entry.translation = translation;
+        changed = true;
       }
       return key;
+    });
+    if (changed) write(testKey, entries);
+    return keys;
+  }
+  return {
+    read,
+    addWords,
+    add(testKey, passage, title, text, translation) {
+      return addWords(testKey, passage, title, [{ text, translation }])[0];
     },
     setNote(testKey, passage, key, note) {
       const entries = read(testKey),

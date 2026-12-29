@@ -141,6 +141,7 @@ export function createReadingFeature(context) {
     session.selection = [];
     const active = actions.attempt();
     const group = data.groups[session.groupIndex];
+    const translate = actions.translationAvailable();
     actions.renderReviewFilters();
     $("#sections").innerHTML = data.groups
       .map(
@@ -162,12 +163,15 @@ export function createReadingFeature(context) {
           </div>
         </div>
         <button type="button" id="open-vocabulary" class="vocabulary-link" ${session.isMock && !active.submittedAt ? "hidden" : ""}>Vocabulary</button>
+        ${translate ? '<button type="button" id="translate-yellow" lang="zh">翻译黄色高亮</button><span id="translation-progress" lang="zh" role="status"></span>' : ""}
         <span id="vocab-selection-status" role="status"></span>
       </div><article class="scroll passage" id="passage"></article></section>
       <div id="selection-tools" role="group" aria-label="Selected text actions" hidden>
         <button type="button" data-highlight-color="yellow" aria-label="Highlight yellow" title="Highlight yellow"></button>
         <button type="button" data-highlight-color="green" aria-label="Highlight green" title="Highlight green"></button>
+        ${translate ? '<button type="button" id="translate-word" lang="zh" hidden>翻译</button>' : ""}
         <button type="button" id="save-vocabulary" aria-label="Add to vocabulary">+ Vocabulary</button>
+        ${translate ? '<div id="word-translation" lang="zh" role="status"></div>' : ""}
       </div>
       <section class="panel"><div class="panel-bar"><span class="eyebrow">Questions ${group.first}–${group.last}</span><span class="muted" id="reading-progress"></span></div>
         <div class="scroll" id="questions"><h2>${group.kind}</h2><p class="muted">${escapeHtml(group.instruction)}</p>
