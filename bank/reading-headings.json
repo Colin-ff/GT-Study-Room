@@ -62,9 +62,9 @@
       "15": "How to claim"
     },
     "38": {
-      "3": "Household storage",
-      "4": "Student storage",
-      "5": "Business storage"
+      "2": "Household storage",
+      "3": "Student storage",
+      "4": "Business storage"
     },
     "40": {
       "0": "A Whittlesey Museum",
@@ -115,7 +115,7 @@
       "7": "G Regatta Clydebank Mid Boots"
     },
     "87": {
-      "4": "Whafs included in the price?"
+      "4": "What’s included in the price?"
     }
   },
   "cambridge-17-gt": {
@@ -141,8 +141,8 @@
     },
     "45": {
       "1": "Workstation furniture",
-      "4": "The working environment",
-      "8": "Task design and rest breaks"
+      "3": "The working environment",
+      "7": "Task design and rest breaks"
     },
     "63": {
       "1": "A Grove Mill",
@@ -152,16 +152,16 @@
       "5": "E Brownwater Trail"
     },
     "69": {
-      "5": "Working conditions and skills",
-      "7": "Requirements"
+      "4": "Working conditions and skills",
+      "6": "Requirements"
     },
     "85": {
       "0": "A Perry Forest",
       "1": "B Pugsley Beach Nature Reserve",
       "2": "C Marston Hall",
-      "4": "D Craven Discovery Centre",
-      "5": "E Shelford Family Wild Outing",
-      "6": "F Garston Park"
+      "3": "D Craven Discovery Centre",
+      "4": "E Shelford Family Wild Outing",
+      "5": "F Garston Park"
     }
   }
 }

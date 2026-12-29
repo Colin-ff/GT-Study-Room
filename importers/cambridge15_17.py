@@ -9,6 +9,7 @@ import re
 import subprocess
 
 import fitz
+from reading_repairs import repair_reading
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("book", type=int, choices=[15, 16, 17])
@@ -134,7 +135,7 @@ def cleaned(value):
 def tidy(text):
     text = " ".join(text.split())
     text = re.sub(r"\s+([,.?!;:])", r"\1", text)
-    for old, new in [(" 一 "," – "),(" ,","'"),("you,re","you’re"),("if s","it’s"),("ifs important","it’s important"),
+    for old, new in [(" 一 "," – "),(" ,","'"),("you,re","you’re"),("ifs important","it’s important"),
                      ("lace-pedilar","lace-pedlar"),("Fernando's","Ferrando's"),("halfa ","half a "),(" | "," I "),("Introductio n","Introduction")]:
         text = text.replace(old,new)
     return text
@@ -437,5 +438,6 @@ for index, specs in enumerate(PASSAGES[book]):
     groups = [question_group(spec,key,scans) for spec in GROUPS[book][index]]
     data = {"passages":[passage(spec,scans) for spec in specs],
             "groups":groups,"writing":writing(index,scans)}
+    repair_reading(data, book, index + 1)
     (directory / f"test-{index+1}.json").write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
     print(f"{book} Test {index+1}: original-layout pages {[g['page'] for g in groups if 'sourceImage' in g]}")

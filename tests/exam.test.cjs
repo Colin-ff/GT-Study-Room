@@ -324,7 +324,10 @@ test("legacy highlight migration runs only once and preserves both current/histo
   });
   t.after(() => x.close());
   const r = x.record();
-  assert.deepEqual(r.attempts.reading.highlights["4:4"], [[578, 586, "green"]]);
+  // The extra space before Caesar’s possessive was removed after the original migration.
+  assert.deepEqual(r.attempts.reading.highlights["4:4"], [[577, 585, "green"]]);
+  x.click('[data-jump="28"]');
+  assert.equal(x.q('[data-block="4"] mark').textContent, "eruption");
   assert.equal(r.attempts.reading.highlights["4:10"], undefined);
   const y = await mount({ storage: Object.fromEntries(x.values) });
   t.after(() => y.close());

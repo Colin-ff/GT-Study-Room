@@ -48,6 +48,7 @@ export function startExam(window, options = {}) {
       storage: options.storage || window.localStorage,
       ...examStorageKeys(window, data, isMock),
       highlightMoves: data.highlightMoves,
+      readingTextMoves: data.readingTextMoves,
       onError: onStorageError,
     });
   const record = repository.load();

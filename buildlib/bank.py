@@ -68,4 +68,7 @@ def load_test(root, source, book_id, reading_headings, compatibility):
         test["explanations"] = explanations
     if pack_id in compatibility["highlight_moves"]:
         test["highlightMoves"] = compatibility["highlight_moves"][pack_id]
+    moves = compatibility.get("reading_text_moves", {}).get(pack_id)
+    if moves:
+        test["readingTextMoves"] = moves
     return test
