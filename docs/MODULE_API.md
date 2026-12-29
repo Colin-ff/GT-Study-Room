@@ -13,6 +13,7 @@
 | `attemptRepository` | 可选，提供 `load()` / `save(record)` 的替代实现 |
 | `now` | 可选，返回毫秒时间戳的函数；计时和提交使用同一个时钟 |
 | `reviewProvider` | 可选，见下文；默认离线解析 |
+| `translationProvider` | 可选，默认使用 Cambridge 15 Test 1 本地词汇样例 |
 | `questionRenderers` | 可选，有序渲染器数组 |
 | `vocabulary` | 可选，现有词汇侧栏 facade 的替代实现 |
 
@@ -33,13 +34,22 @@
 
 由 `createNotebookRepository(storage)` 创建：
 
-- `read(testKey) → Entry[]`；Entry 是 `{passage, title, key, text, note}`。
-- `add(testKey, passage, title, text) → key`：清理空白，按 NFKC + 小写去重；同一篇文章内去重，不跨文章合并。
+- `read(testKey) → Entry[]` 返回 `{passage, title, key, text, note, translation?}`，旧词条无需迁移。
+- `add(testKey, passage, title, text, translation?) → key` 清理空白，按 NFKC + 小写去重，同一篇文章内去重，不跨文章合并。
+- `addWords(testKey, passage, title, [{text, translation?}]) → key[]` 一次写入批量结果。已有词条保留备注与其他字段，查不到释义时保留已有翻译。
 - `setNote(testKey, passage, key, note)`：更新备注，词条不存在时抛错。
 - `remove(testKey, passage, key)`：只删除对应文章、对应词条。
 - `readWritingNotes() → {id, left, right}[]`；`saveWritingNotes(notes)` 写入写作积累。
 
 数据异常或写入失败抛出异常，由侧栏显示操作失败。旧键仍为 `g-study-room:vocabulary:v1:<testKey>` 和 `g-study-room:writing-notes:v1`。
+
+## TranslationProvider
+
+`supports(testKey)` 控制适用套题。默认样例仅支持 `cambridge-15-gt/test-1`，未交卷模考沿用词汇表限制。
+
+`translate(word, {testKey, passage, block, source})` 同步或异步返回 `{pos, meanings, context}`，其中 `meanings` 是 2–3 个常用中文释义，`context` 是本文义。返回 `null` 表示未收录，抛错表示查询失败。界面以纯文本显示结果。文章标题的 block 为 `title`，正文为字符串形式的段落序号，source 为相应原文。题目选词时 block 为 `question`，不传题库答案。
+
+批量翻译只读当前练习或历史记录中的本文黄色高亮，按首次出现的词形去重。未收录和失败的词也加入词汇表并分别计数。切换文章、切换记录或销毁应用时丢弃尚未完成的批次。翻译不调用 AttemptRepository.save。
 
 ## QuestionRenderer
 

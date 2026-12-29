@@ -6,6 +6,11 @@
  * @property {() => {attempts: Object, history: Array}} load
  * @property {(record: Object) => boolean} save
  *
+ * @typedef {{pos: string, meanings: string[], context: string}} Translation
+ * @typedef {Object} TranslationProvider
+ * @property {(testKey: string) => boolean} supports
+ * @property {(word: string, location: {testKey: string, passage: number, block: string, source?: string}) => Translation|null|Promise<Translation|null>} translate
+ *
  * @typedef {Object} QuestionRenderer
  * @property {(group: Object) => boolean} supports
  * @property {(context: Object) => string} render

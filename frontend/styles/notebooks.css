@@ -210,6 +210,13 @@
 .vocab-cell {
   min-width: 0;
 }
+.vocab-translation {
+  grid-column: 1 / -1;
+  white-space: pre-line;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.65;
+}
 .vocab-cell textarea {
   width: 100%;
   display: block;

@@ -1,12 +1,15 @@
 import { element as makeElement } from "../../shared/html.js";
 import { clean, wordKey, MAX_SELECTION_LENGTH } from "../../domain/notebook.js";
+import { translationText } from "../../shared/translation.js";
 
 export function createReadingNotebook(window, repository) {
   const { document, location } = window;
   const { read, add } = repository;
   const maxSelectionLength = MAX_SELECTION_LENGTH;
   const element = (...args) => makeElement(document, ...args);
+  let refreshReading;
   function closeReading() {
+    refreshReading = undefined;
     document.querySelector("#vocab-sidebar")?.remove();
   }
 
@@ -115,7 +118,7 @@ export function createReadingNotebook(window, repository) {
           const entries = read(test.key).filter(
             (item) =>
               (passage === undefined || passage === item.passage) &&
-              wordKey(item.text + " " + item.note).includes(query),
+              wordKey(item.text + " " + item.note + " " + translationText(item.translation)).includes(query),
           );
           for (const entry of entries) {
             if (!byPassage.has(entry.passage)) byPassage.set(entry.passage, []);
@@ -185,6 +188,12 @@ export function createReadingNotebook(window, repository) {
               label.append(note);
               label.append(feedback);
               card.append(word, label, remove);
+              const definition = translationText(entry.translation);
+              if (definition) {
+                const translated = element("div", "vocab-translation", definition);
+                translated.lang = "zh";
+                card.append(translated);
+              }
               group.append(card);
               if (entry.key === focusKey) focusedNote = note;
             }
@@ -205,6 +214,7 @@ export function createReadingNotebook(window, repository) {
       return focusedNote;
     }
 
+    refreshReading = render;
     if (search) search.oninput = () => render();
     dialog.addEventListener("keydown", (event) => {
       if (event.key === "Escape") close.click();
@@ -216,5 +226,5 @@ export function createReadingNotebook(window, repository) {
       note?.closest(".vocab-row").scrollIntoView({ block: "nearest" });
     }
   }
-  return { open, closeReading, isOpen };
+  return { open, closeReading, isOpen, refreshReading: () => refreshReading?.() };
 }

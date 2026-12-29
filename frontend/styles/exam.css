@@ -1112,6 +1112,9 @@ mark.highlight-yellow {
   position: fixed;
   z-index: 10;
   display: flex;
+  flex-wrap: wrap;
+  max-width: min(310px, calc(100vw - 12px));
+  overflow-wrap: anywhere;
   align-items: center;
   gap: 6px;
   padding: 5px;
@@ -1135,4 +1138,27 @@ mark.highlight-yellow {
 }
 #selection-tools [data-highlight-color="green"] {
   background: #a9e2a4;
+}
+#translate-yellow {
+  background: #fff4cb;
+  border-color: #e3c461;
+  font-size: 13px;
+}
+#translate-yellow:hover {
+  background: #ffe79d;
+}
+#translation-progress {
+  font-size: 13px;
+}
+#word-translation:empty,
+#translation-progress:empty {
+  display: none;
+}
+#word-translation {
+  flex-basis: 100%;
+  padding: 6px 5px 2px;
+  border-top: 1px solid var(--line);
+  white-space: pre-line;
+  font-size: 14px;
+  line-height: 1.65;
 }

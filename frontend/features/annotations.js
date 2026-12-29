@@ -77,8 +77,13 @@ export function createAnnotationsFeature(context) {
       }
     }
     actions.updateSelectionTools();
+    positionSelectionTools();
+  }
+
+  function positionSelectionTools() {
+    const selected = window.getSelection();
     const tools = $("#selection-tools");
-    if (!tools || !session.selection.length) return;
+    if (!tools || !session.selection.length || !selected.rangeCount) return;
     const range = selected.getRangeAt(0);
     const rect = range.getBoundingClientRect?.();
     if (!rect || !rect.width) return;
@@ -87,7 +92,8 @@ export function createAnnotationsFeature(context) {
     const left = rect.left + (rect.width - tools.offsetWidth) / 2;
     tools.style.left = Math.max(gap, Math.min(left, window.innerWidth - tools.offsetWidth - gap)) + "px";
     const above = rect.top - tools.offsetHeight - gap;
-    tools.style.top = (above >= gap ? above : rect.bottom + gap) + "px";
+    const top = above >= gap ? above : rect.bottom + gap;
+    tools.style.top = Math.max(gap, Math.min(top, window.innerHeight - tools.offsetHeight - gap)) + "px";
   }
 
   function selectedPassageText() {
@@ -131,6 +137,7 @@ export function createAnnotationsFeature(context) {
     $("#selection-tools").hidden = true;
     add.hidden = !vocabularyAvailable();
     const text = actions.selectedPassageText();
+    actions.updateTranslationTools(text);
     add.disabled =
       !/[\p{L}\p{N}]/u.test(text) ||
       text.length > vocabulary.maxSelectionLength;
@@ -232,7 +239,8 @@ export function createAnnotationsFeature(context) {
     const passage = data.groups[session.groupIndex].passage;
     const { title } = data.passages[passage];
     try {
-      vocabulary.add(data.vocabularyKey, passage, title, text);
+      const lookup = actions.selectedTranslation();
+      vocabulary.add(data.vocabularyKey, passage, title, lookup?.text ?? text, lookup?.translation);
       $("#vocab-selection-status").textContent = "Saved to vocabulary";
       window.getSelection().removeAllRanges();
       session.selection = [];
@@ -247,6 +255,7 @@ export function createAnnotationsFeature(context) {
   return {
     renderQuestionHighlights,
     captureSelection,
+    positionSelectionTools,
     selectedPassageText,
     currentHighlightKeys,
     updateSelectionTools,
