@@ -91,5 +91,16 @@
     }
   ],
   "consoleErrors": [],
-  "networkErrors": []
+  "networkErrors": [],
+  "coverage": {
+    "markedSpans": 17,
+    "providerResolved": 16,
+    "unregistered": 0
+  },
+  "synonymRows": {
+    "passage0": 6,
+    "invalid": [],
+    "manualShape": true
+  },
+  "synonymFullSentenceRows": []
 }

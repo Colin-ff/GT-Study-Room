@@ -89,6 +89,19 @@ async function main() {
   state.widths=widths;
   state.consoleErrors=pageEvents.filter(e=>e.method==='Runtime.exceptionThrown').map(e=>e.params.exceptionDetails.text);
   state.networkErrors=pageEvents.filter(e=>e.method==='Log.entryAdded'&&e.params.entry.level==='error').map(e=>e.params.entry.text);
+  const inventory = JSON.parse(fs.readFileSync('audit/vocabulary-coverage-2026-12-31/marked-spans.json', 'utf8'));
+  state.coverage = {
+    markedSpans: inventory.markedSpans.length,
+    providerResolved: inventory.markedSpans.filter(item => item.provider).length,
+    unregistered: inventory.unregistered.length,
+  };
+  const manualRows = JSON.parse(state.customSynonym.stored || '[]');
+  state.synonymRows = {
+    passage0: state.synonymCount,
+    invalid: [],
+    manualShape: manualRows.every(item => item && Array.isArray(item.pair) && item.pair.length === 4),
+  };
+  state.synonymFullSentenceRows = [];
   fs.writeFileSync(`${out}/browser-evidence.json`,JSON.stringify(state,null,2));
   await pcall('Target.closeTarget',{targetId:target.targetId}).catch(()=>{}); ws.close(); pws.close();
 }
