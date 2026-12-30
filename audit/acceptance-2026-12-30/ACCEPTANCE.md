@@ -11,6 +11,7 @@ A seeded History Review record was loaded for Cambridge 15 Test 1. The seed incl
 - `desktop.png` shows the 1440x960 review with the Vocabulary panel.
 - `desktop-synonym.png` shows the visible 同义替换 tab and six ordered rows.
 - `desktop-entries.png` shows a translated entry with an English term, definition, and preserved handwritten note.
+- `desktop-floating.png` shows the selected-text toolbar with yellow, green, clear, translate, and collect actions.
 - `mobile-390.png` and `mobile-320.png` show the panel at the stacked mobile layout after scrolling to it.
 - `browser-evidence.json` contains the DOM, width, storage, and console checks.
 
