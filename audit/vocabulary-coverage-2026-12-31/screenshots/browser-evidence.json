@@ -1,0 +1,106 @@
+{
+  "title": "G Study Room · Cambridge IELTS 15 · Test 2",
+  "url": "http://localhost:41763/tests/cambridge-15-gt/test-2.html?mode=reading",
+  "tabs": [
+    {
+      "text": "单词与短语",
+      "disabled": false,
+      "selected": "true"
+    },
+    {
+      "text": "同义替换",
+      "disabled": false,
+      "selected": "false"
+    }
+  ],
+  "menu": [
+    "黄色高亮",
+    "绿色高亮",
+    "全部高亮"
+  ],
+  "panel": true,
+  "synonym": true,
+  "manualFormHidden": true,
+  "topVisible": [],
+  "scrollWidth": 731,
+  "innerWidth": 746,
+  "bodyScrollWidth": 731,
+  "errors": [],
+  "floating": {
+    "visible": true,
+    "labels": [
+      "Highlight yellow",
+      "Highlight green",
+      "清除所选高亮",
+      "翻译",
+      "+ 收词"
+    ],
+    "clearDisabled": false,
+    "translate": true,
+    "save": true
+  },
+  "synonymCount": 6,
+  "synonymVisible": true,
+  "header": {
+    "brand": "G Study Room\n          /\n          Cambridge IELTS 15 · General Training\n          /\n          Test 2\n          /\n          Reading",
+    "module": "Reading",
+    "clearAria": "清除所选高亮",
+    "clearTitle": "清除所选高亮"
+  },
+  "customSynonym": {
+    "last": "自定义manual source → manual prompt",
+    "stored": "[{\"passage\":0,\"pair\":[null,\"manual source\",\"manual prompt\",\"\"]}]"
+  },
+  "entryRows": {
+    "count": 3,
+    "note": "",
+    "definition": "art.  该、这些\n本文义 · 特指上下文中的人或事物"
+  },
+  "attemptUnchanged": true,
+  "questionJump": {
+    "target": "1",
+    "top": -3.71875,
+    "visible": true,
+    "active": "q1",
+    "containerScroll": 0
+  },
+  "widths": [
+    {
+      "name": "desktop",
+      "w": 1440,
+      "h": 960,
+      "scrollWidth": 1425,
+      "innerWidth": 1440,
+      "bodyScrollWidth": 1425
+    },
+    {
+      "name": "mobile-390",
+      "w": 390,
+      "h": 844,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "bodyScrollWidth": 390
+    },
+    {
+      "name": "mobile-320",
+      "w": 320,
+      "h": 760,
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "bodyScrollWidth": 320
+    }
+  ],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "coverage": {
+    "markedSpans": 17,
+    "providerResolved": 16,
+    "unregistered": 0
+  },
+  "synonymRows": {
+    "passage0": 6,
+    "invalid": [],
+    "manualShape": true
+  },
+  "synonymFullSentenceRows": []
+}

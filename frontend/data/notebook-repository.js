@@ -1,4 +1,5 @@
 import { MAX_SELECTION_LENGTH, clean, wordKey } from "../domain/notebook.js";
+import { isSynonymPhrase } from "../domain/synonyms.js";
 const vocabularyKey = (testKey) => "g-study-room:vocabulary:v1:" + testKey;
 const synonymKey = (testKey) => "g-study-room:synonyms:v1:" + testKey;
 const WRITING_KEY = "g-study-room:writing-notes:v1";
@@ -17,7 +18,9 @@ export function createNotebookRepository(storage) {
     .filter((item) => item && item.passage === passage && Array.isArray(item.pair))
     .map((item) => item.pair);
   const addSynonym = (testKey, passage, pair) => {
-    if (!Array.isArray(pair) || pair.length < 3) throw new Error("Invalid synonym");
+    if (!Array.isArray(pair) || pair.length < 3 ||
+      !isSynonymPhrase(pair[1]) || !isSynonymPhrase(pair[2]))
+      throw new Error("Invalid synonym");
     const entries = readArray(synonymKey(testKey));
     entries.push({ passage, pair: [pair[0] ?? null, clean(pair[1]), clean(pair[2]), clean(pair[3] || "")] });
     storage.setItem(synonymKey(testKey), JSON.stringify(entries));

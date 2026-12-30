@@ -1,4 +1,4 @@
-﻿# Cambridge 15 GT Test 2 vocabulary acceptance
+# Cambridge 15 GT Test 2 vocabulary acceptance
 
 Date: 2026-12-30
 Target: `http://127.0.0.1:41763/tests/cambridge-15-gt/test-2.html`
@@ -28,4 +28,14 @@ Independent Chromium pages were opened at 1440x960, 390x844, and 320x760. Each p
 - `py -3 build.py` passed.
 - `git diff --check` passed.
 
-No merge or Site deployment was performed. Screenshots and JSON evidence in this directory are local acceptance artifacts.
+Initial browser evidence was captured before publication. The published release and live-domain evidence are recorded below.
+
+## Published release evidence
+
+PR #8 (`https://github.com/Colin-ff/GT-Study-Room/pull/8`) was merged to GitHub `main` as `ac842e20e0157cb1101a5d5cb712a7231aaba4c6`. The accepted tree is `d3a4b084665be5c0e906344a32d7e5cd09ac8fa4`.
+
+The existing public Site `appgprj_6af0787902b48191bef2affe3263798b` retained its audience and domain. Previous Site version 33 was `563f5902c19a7a73d1a1fbb6b5408fbb5bc3707b` and remains available for rollback. Version 34 was saved from the prepared Site mirror commit `fc5512c1b182a0a8ab351f372ae399480b8b7ab8`, with archive SHA-256 `e9845aeef2e211043231616faed7c38d7c1d444c8d6a7d3dc08b17c8f710a22a`, and deployed successfully as deployment `appgdep_6b34fd9023408191a10f0eff6e35c337`.
+
+`https://gstudyroom.space/release.json` returns HTTP 200 and records GitHub merge commit `ac842e20e0157cb1101a5d5cb712a7231aaba4c6` and the accepted tree above. Live Chromium verification used `https://gstudyroom.space/tests/cambridge-15-gt/test-2.html?mode=reading` at 1440x960 and 390x844, with an additional 320x760 overflow check. The live page retained the Vocabulary panel, yellow/green/all translation menu, ordered entries and synonym rows, icon-only eraser, question jump to `q1`, and the seeded attempt record byte-for-byte. Live screenshots and assertions are in `live/desktop-entries.png`, `live/desktop-synonym.png`, `live/mobile-390.png`, `live/mobile-320.png`, and `live/browser-evidence.json`; console and network errors were zero.
+
+The source helper initially hit a transient Schannel early EOF while syncing, then succeeded with a renewed credential and HTTP/1.1. The unrelated unsupported-book hidden `#translate-word` test failure remains documented above.
