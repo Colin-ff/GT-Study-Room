@@ -1176,11 +1176,15 @@ mark.highlight-yellow {
   padding: 2px 7px;
 }
 #selection-tools #selection-clear {
+  width: 30px;
+  min-width: 30px;
+  height: 30px;
+  padding: 0;
+  justify-content: center;
   border-color: #acc5b7;
   color: #285344;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
 }
 #selection-tools #selection-clear svg {
   width: 15px;

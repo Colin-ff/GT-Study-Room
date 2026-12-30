@@ -18,7 +18,7 @@ The final pass used Chromium at 1440x960, 390x844, and 320x760. The browser inte
 - `mobile-390.png` and `mobile-320.png` show the panel at the stacked mobile layout after scrolling to it.
 - `browser-evidence.json` contains the DOM, width, storage, and console checks.
 
-The top passage controls are absent from the visible layout. The Vocabulary title row now keeps 一键翻译 beside the title and close control, while the panel exposes the 单词与短语 and 同义替换 tabs and the 黄色高亮, 绿色高亮, and 全部高亮 menu. The synonym view uses the same readable list treatment for source rows and manual additions, appending a seeded `manual source → manual prompt` pair to the persisted synonym array. The selection toolbar exposes yellow highlight, green highlight, an eraser icon with the 清除所选高亮 accessible label and tooltip, 翻译, and + 收词. The seeded handwritten note stayed `my handwritten note` after translation, while the definition rendered separately in the left entry column.
+The top passage controls are absent from the visible layout. The Vocabulary title row now keeps 一键翻译 beside the title and close control, while the panel exposes the 单词与短语 and 同义替换 tabs and the 黄色高亮, 绿色高亮, and 全部高亮 menu. The synonym view uses the same readable list treatment for source rows and manual additions, appending a seeded `manual source → manual prompt` pair to the persisted synonym array. The selection toolbar exposes yellow highlight, green highlight, an icon-only eraser button with no visible text, the 清除所选高亮 accessible label and tooltip, 翻译, and + 收词. The seeded handwritten note stayed `my handwritten note` after translation, while the definition rendered separately in the left entry column.
 
 | Viewport | scrollWidth | innerWidth | Result |
 | --- | ---: | ---: | --- |
