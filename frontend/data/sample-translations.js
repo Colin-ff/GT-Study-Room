@@ -1,5 +1,6 @@
 import { common, supplements } from "./reading-terms.js";
 import { wordKey } from "../domain/notebook.js";
+import additionalCoverage from "./vocabulary-coverage.js";
 
 // Curated examples by passage. Each row gives the part of speech, two
 // dictionary senses and the meaning in this particular article.
@@ -406,10 +407,14 @@ export const sampleProvider = {
   translate(text, { testKey, passage, block, source = "", start = 0 }) {
     const key = wordKey(text).replaceAll("’", "'");
     const isTest2 = testKey === "cambridge-15-gt/test-2";
-    const table = isTest2 ? { ...(test2Polished[passage] || {}), ...(test2Coverage[passage] || {}) } : examples[passage];
+    const table = isTest2 ? { ...(additionalCoverage[passage] || {}), ...(test2Polished[passage] || {}), ...(test2Coverage[passage] || {}) } : examples[passage];
     if (!table) return null;
     const rows = isTest2 ? [table, common] : [supplements[passage], table, common];
-    let row = rows.find((table) => Object.hasOwn(table, key))?.[key];
+    let row;
+    for (const candidate of rows) {
+      const match = Object.entries(candidate).find(([name]) => wordKey(name) === key);
+      if (match) { row = match[1]; break; }
+    }
     if (!row) return null;
     const after = source.slice(start + text.length);
     if (passage === 4 && key === "take" && block === "question")
