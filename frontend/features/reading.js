@@ -183,7 +183,7 @@ export function createReadingFeature(context) {
       <div id="selection-tools" role="group" aria-label="Selected text actions" hidden>
         <button type="button" data-highlight-color="yellow" aria-label="Highlight yellow" title="Highlight yellow"></button>
         <button type="button" data-highlight-color="green" aria-label="Highlight green" title="Highlight green"></button>
-        <button type="button" id="selection-clear" aria-label="Clear highlight" title="Clear highlight" disabled>清除高亮</button>
+        <button type="button" id="selection-clear" class="selection-clear-action" aria-label="清除所选高亮" title="清除所选高亮" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5 2 9 9-3 3-9-9zM2 13l2-1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>清除高亮</span></button>
         ${translate ? '<button type="button" id="translate-word" lang="zh" hidden>翻译</button>' : ""}
         <button type="button" id="save-vocabulary" aria-label="Add to vocabulary">+ 收词</button>
         ${translate ? '<div id="word-translation" lang="zh" role="status"></div>' : ""}

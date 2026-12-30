@@ -44,6 +44,16 @@ export function createReadingNotebook(window, repository) {
     translation = null,
   }) {
     closeReading();
+    let availablePairs = pairs.slice();
+    if (pairs.length && passage !== undefined && repository.readSynonyms) {
+      try {
+        availablePairs = availablePairs.concat(
+          repository.readSynonyms(tests[0].key, passage),
+        );
+      } catch {
+        // A malformed optional synonym store must not hide the vocabulary panel.
+      }
+    }
     const dialog = element("aside", "vocab-sidebar");
     dialog.id = "vocab-sidebar";
     dialog.setAttribute("aria-labelledby", "vocab-title");
@@ -61,23 +71,7 @@ export function createReadingNotebook(window, repository) {
       closeReading();
       document.querySelector("#open-vocabulary, #book-vocabulary")?.focus();
     };
-    bar.append(heading, close);
-    const list = element("div", "vocab-list");
-    const notice = element("p", "vocab-notice");
-    notice.setAttribute("role", "status");
-    dialog.append(bar, subtitle);
-    const tabs = element("div", "vocab-tabs");
-    const wordsTab = element("button", "vocab-tab", "单词与短语");
-    wordsTab.type = "button";
-    wordsTab.dataset.vocabTab = "words";
-    wordsTab.setAttribute("aria-selected", "true");
-    const pairsTab = element("button", "vocab-tab", "同义替换");
-    pairsTab.type = "button";
-    pairsTab.dataset.vocabTab = "pairs";
-    pairsTab.setAttribute("aria-selected", "false");
-    if (!pairs.length) pairsTab.disabled = true;
-    tabs.append(wordsTab, pairsTab);
-    dialog.append(tabs);
+    bar.append(heading);
     if (translation) {
       const tools = element("div", "vocab-translation-tools");
       const toggle = element("button", "vocab-button", "一键翻译 ▾");
@@ -111,23 +105,68 @@ export function createReadingNotebook(window, repository) {
       progress.id = "vocab-translation-progress";
       progress.setAttribute("role", "status");
       tools.append(toggle, menu, progress);
-      dialog.append(tools);
+      bar.append(tools);
     }
-    if (pairs.length) {
-      const section = element("details", "vocab-pairs");
-      section.open = true;
-      section.append(element("summary", "", "同义替换 · 原文 → 题目"));
-      const rows = element("ol", "");
-      rows.tabIndex = 0;
-      for (const [number, original, prompt, explanation] of pairs) {
-        const row = element("li", "");
-        row.append(element("strong", "", "Q" + number),
-          element("span", "", original + " → " + prompt));
-        if (explanation) row.lastChild.append(element("small", "", explanation));
-        rows.append(row);
-      }
-      section.append(rows);
+    bar.append(close);
+    const list = element("div", "vocab-list");
+    const notice = element("p", "vocab-notice");
+    notice.setAttribute("role", "status");
+    dialog.append(bar, subtitle);
+    const tabs = element("div", "vocab-tabs");
+    const wordsTab = element("button", "vocab-tab", "单词与短语");
+    wordsTab.type = "button";
+    wordsTab.dataset.vocabTab = "words";
+    wordsTab.setAttribute("aria-selected", "true");
+    const pairsTab = element("button", "vocab-tab", "同义替换");
+    pairsTab.type = "button";
+    pairsTab.dataset.vocabTab = "pairs";
+    pairsTab.setAttribute("aria-selected", "false");
+    if (!availablePairs.length) pairsTab.disabled = true;
+    tabs.append(wordsTab, pairsTab);
+    dialog.append(tabs);
+    let pairRows;
+    let pairForm;
+    if (availablePairs.length) {
+      const section = element("section", "vocab-pairs");
       section.dataset.vocabPanel = "pairs";
+      const heading = element("div", "vocab-pairs-heading");
+      heading.append(element("h3", "", "同义替换 · 原文 → 题目"));
+      pairRows = element("ol", "vocab-pair-list");
+      pairRows.tabIndex = 0;
+      section.append(heading, pairRows);
+      if (passage !== undefined && repository.addSynonym) {
+        pairForm = element("form", "vocab-pair-form");
+        const originalInput = element("input", "vocab-search");
+        originalInput.placeholder = "原文短语";
+        originalInput.required = true;
+        originalInput.setAttribute("aria-label", "Original phrase");
+        const promptInput = element("input", "vocab-search");
+        promptInput.placeholder = "题目表达";
+        promptInput.required = true;
+        promptInput.setAttribute("aria-label", "Question paraphrase");
+        const explanationInput = element("input", "vocab-search");
+        explanationInput.placeholder = "备注（可选）";
+        explanationInput.setAttribute("aria-label", "Synonym note");
+        const savePair = element("button", "vocab-button", "保存同义替换");
+        savePair.type = "submit";
+        pairForm.append(originalInput, promptInput, explanationInput, savePair);
+        section.append(pairForm);
+        pairForm.onsubmit = (event) => {
+          event.preventDefault();
+          const original = clean(originalInput.value);
+          const prompt = clean(promptInput.value);
+          if (!original || !prompt) return;
+          try {
+            repository.addSynonym(tests[0].key, passage, [null, original, prompt, explanationInput.value]);
+            availablePairs.push([null, original, prompt, explanationInput.value]);
+            originalInput.value = promptInput.value = explanationInput.value = "";
+            renderPairs();
+            setTab("pairs");
+          } catch {
+            notice.textContent = "Could not save this synonym.";
+          }
+        };
+      }
       dialog.append(section);
     }
     let wordInput;
@@ -211,6 +250,21 @@ export function createReadingNotebook(window, repository) {
     wordsTab.onclick = () => setTab("words");
     pairsTab.onclick = () => setTab("pairs");
     setTab("words");
+
+    function renderPairs() {
+      if (!pairRows) return;
+      pairRows.replaceChildren();
+      for (const [number, original, prompt, explanation] of availablePairs) {
+        const row = element("li", "vocab-pair-row");
+        row.append(
+          element("strong", "vocab-pair-number", number ? "Q" + number : "自定义"),
+          element("span", "vocab-pair-text", original + " → " + prompt),
+        );
+        if (explanation) row.lastChild.append(element("small", "", explanation));
+        pairRows.append(row);
+      }
+    }
+    renderPairs();
 
     function render() {
       list.replaceChildren();

@@ -126,8 +126,6 @@ export function startExam(window, options = {}) {
   bindExamEvents(context);
   document.body.classList.toggle("mock-exam", isMock);
   if (isMock) {
-    const title = document.querySelector("#exam-title");
-    title.textContent = title.textContent.replace(/ Practice$/, " Mock");
     document.querySelector("#study-layout").after(document.querySelector("#numbers"));
   }
   if (parameters.has("passage") && !isMock) {

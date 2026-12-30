@@ -47,7 +47,7 @@ async function main() {
   const pcall=(method,params={})=>new Promise((resolve,reject)=>{const id=++pseq;pp.set(id,m=>m.error?reject(new Error(JSON.stringify(m.error))):resolve(m.result));pws.send(JSON.stringify({id,method,params}));});
   await pcall('Runtime.enable'); await pcall('Page.enable'); await pcall('Log.enable');
   await new Promise(r=>setTimeout(r,700));
-  await pcall('Runtime.evaluate',{expression:`localStorage.setItem('cambridge-15-gt-test-1-v2', ${JSON.stringify(JSON.stringify(saved))}); localStorage.setItem('g-study-room:vocabulary:v1:cambridge-15-gt/test-1', ${JSON.stringify(JSON.stringify(vocabulary))}); location.reload();`});
+  await pcall('Runtime.evaluate',{expression:`localStorage.setItem('cambridge-15-gt-test-1-v2', ${JSON.stringify(JSON.stringify(saved))}); localStorage.setItem('g-study-room:vocabulary:v1:cambridge-15-gt/test-1', ${JSON.stringify(JSON.stringify(vocabulary))}); localStorage.removeItem('g-study-room:synonyms:v1:cambridge-15-gt/test-1'); location.reload();`});
   await new Promise(r=>setTimeout(r,1300));
   const evalJs=async expression=>(await pcall('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true})).result?.value;
   const attemptBefore = await evalJs(`localStorage.getItem('cambridge-15-gt-test-1-v2')`);
@@ -60,8 +60,11 @@ async function main() {
   state.synonymCount = await evalJs(`document.querySelectorAll('.vocab-pairs li').length`);
   await evalJs(`document.querySelector('[data-vocab-tab="pairs"]').click()`); await new Promise(r=>setTimeout(r,150));
   state.synonymVisible = await evalJs(`!document.querySelector('.vocab-pairs').hidden && document.querySelector('[data-vocab-tab="pairs"]').getAttribute('aria-selected')==='true'`);
+  state.header = await evalJs(`({brand:document.querySelector('.brand')?.textContent.trim(), module:document.querySelector('#module-label')?.textContent, clearAria:document.querySelector('#selection-clear')?.getAttribute('aria-label'), clearTitle:document.querySelector('#selection-clear')?.title})`);
   await pcall('Emulation.setDeviceMetricsOverride',{width:1440,height:960,deviceScaleFactor:1,mobile:false}); await new Promise(r=>setTimeout(r,150));
   const synonymShot=await pcall('Page.captureScreenshot',{format:'png',fromSurface:true}); fs.writeFileSync(`${out}/desktop-synonym.png`,Buffer.from(synonymShot.data,'base64'));
+  await evalJs(`(()=>{const f=document.querySelector('.vocab-pair-form');if(!f)return false;const a=f.querySelector('[aria-label="Original phrase"]'),b=f.querySelector('[aria-label="Question paraphrase"]');a.value='manual source';b.value='manual prompt';f.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));return true})()`); await new Promise(r=>setTimeout(r,100));
+  state.customSynonym = await evalJs(`({last:document.querySelector('.vocab-pair-list li:last-child')?.textContent, stored:localStorage.getItem('g-study-room:synonyms:v1:cambridge-15-gt/test-1')})`);
   await evalJs(`document.querySelector('[data-vocab-tab="words"]').click()`); await new Promise(r=>setTimeout(r,100));
   await evalJs(`document.querySelector('#vocab-translate-menu-toggle').click(); document.querySelector('#vocab-translate-menu button[data-translate="yellow"]').click();`);
   for (let i=0;i<50;i++) { if (await evalJs(`!document.querySelector('#vocab-translate-menu-toggle').disabled`)) break; await new Promise(r=>setTimeout(r,50)); }

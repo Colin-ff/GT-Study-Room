@@ -1,5 +1,6 @@
 import { MAX_SELECTION_LENGTH, clean, wordKey } from "../domain/notebook.js";
 const vocabularyKey = (testKey) => "g-study-room:vocabulary:v1:" + testKey;
+const synonymKey = (testKey) => "g-study-room:synonyms:v1:" + testKey;
 const WRITING_KEY = "g-study-room:writing-notes:v1";
 
 /** Synchronous repository port. Rendering never reads or writes localStorage directly. */
@@ -12,6 +13,15 @@ export function createNotebookRepository(storage) {
   const read = (testKey) => readArray(vocabularyKey(testKey));
   const write = (testKey, entries) =>
     storage.setItem(vocabularyKey(testKey), JSON.stringify(entries));
+  const readSynonyms = (testKey, passage) => readArray(synonymKey(testKey))
+    .filter((item) => item && item.passage === passage && Array.isArray(item.pair))
+    .map((item) => item.pair);
+  const addSynonym = (testKey, passage, pair) => {
+    if (!Array.isArray(pair) || pair.length < 3) throw new Error("Invalid synonym");
+    const entries = readArray(synonymKey(testKey));
+    entries.push({ passage, pair: [pair[0] ?? null, clean(pair[1]), clean(pair[2]), clean(pair[3] || "")] });
+    storage.setItem(synonymKey(testKey), JSON.stringify(entries));
+  };
   function addWords(testKey, passage, title, words) {
     const entries = read(testKey);
     const before = JSON.stringify(entries);
@@ -48,6 +58,8 @@ export function createNotebookRepository(storage) {
   }
   return {
     read,
+    readSynonyms,
+    addSynonym,
     addWords,
     add(testKey, passage, title, text, translation) {
       return addWords(testKey, passage, title, [{ text, translation }])[0];

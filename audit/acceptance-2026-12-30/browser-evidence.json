@@ -41,6 +41,16 @@
   },
   "synonymCount": 6,
   "synonymVisible": true,
+  "header": {
+    "brand": "G Study Room\n          /\n          Cambridge IELTS 15 · General Training\n          /\n          Test 1\n          /\n          Reading",
+    "module": "Reading",
+    "clearAria": "清除所选高亮",
+    "clearTitle": "清除所选高亮"
+  },
+  "customSynonym": {
+    "last": "自定义manual source → manual prompt",
+    "stored": "[{\"passage\":0,\"pair\":[null,\"manual source\",\"manual prompt\",\"\"]}]"
+  },
   "entryRows": {
     "count": 2,
     "note": "my handwritten note",
