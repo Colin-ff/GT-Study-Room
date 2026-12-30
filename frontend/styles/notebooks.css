@@ -158,6 +158,73 @@
   padding: 0 14px;
   overflow-wrap: anywhere;
 }
+.vocab-tabs {
+  display: flex;
+  gap: 4px;
+  margin: 10px 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.vocab-tab {
+  flex: 1 1 0;
+  min-width: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 5px 5px 0 0;
+  padding: 8px 6px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+}
+.vocab-tab[aria-selected="true"] {
+  border-bottom-color: var(--blue);
+  color: var(--ink);
+  font-weight: 700;
+}
+.vocab-tab:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+.vocab-translation-tools {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 12px 0;
+}
+.vocab-translation-tools .vocab-button {
+  background: #fff4cb;
+  border-color: #e3c461;
+  font-size: 13px;
+}
+.vocab-translation-tools [role="status"] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--muted);
+  font-size: 12px;
+}
+.vocab-translate-menu {
+  position: absolute;
+  z-index: 4;
+  top: calc(100% + 4px);
+  left: 0;
+  display: grid;
+  gap: 3px;
+  min-width: 156px;
+  padding: 5px;
+  border: 1px solid #acc5b7;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 6px 20px #123d3026;
+}
+.vocab-translate-menu[hidden] { display: none; }
+.vocab-translate-menu .vocab-button {
+  width: 100%;
+  background: #fff;
+  border-color: transparent;
+  text-align: left;
+}
+.vocab-translate-menu .vocab-button:hover { background: #e3f1e8; }
 .vocab-sidebar > .vocab-search {
   margin: 10px 14px 0;
   width: calc(100% - 28px);
@@ -210,12 +277,30 @@
   border-bottom: 1px solid var(--line);
   overflow-wrap: anywhere;
 }
+.vocab-word-cell {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
 .vocab-word {
   font-size: 13px;
   padding-top: 6px;
 }
+.vocab-definition {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+  white-space: pre-line;
+}
 .vocab-cell {
   min-width: 0;
+}
+.vocab-note-label {
+  display: block;
+  margin: 0 0 3px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 650;
 }
 .vocab-pairs {
   margin: 10px 12px 0;
@@ -267,7 +352,7 @@
     sans-serif;
   color: inherit;
   padding: 6px 7px;
-  min-height: 54px;
+  min-height: 58px;
   resize: none;
   overflow: hidden;
 }

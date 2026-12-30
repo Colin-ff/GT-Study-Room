@@ -41,6 +41,7 @@ export function createReadingNotebook(window, repository) {
     manual = false,
     lookup,
     pairs = [],
+    translation = null,
   }) {
     closeReading();
     const dialog = element("aside", "vocab-sidebar");
@@ -65,6 +66,53 @@ export function createReadingNotebook(window, repository) {
     const notice = element("p", "vocab-notice");
     notice.setAttribute("role", "status");
     dialog.append(bar, subtitle);
+    const tabs = element("div", "vocab-tabs");
+    const wordsTab = element("button", "vocab-tab", "单词与短语");
+    wordsTab.type = "button";
+    wordsTab.dataset.vocabTab = "words";
+    wordsTab.setAttribute("aria-selected", "true");
+    const pairsTab = element("button", "vocab-tab", "同义替换");
+    pairsTab.type = "button";
+    pairsTab.dataset.vocabTab = "pairs";
+    pairsTab.setAttribute("aria-selected", "false");
+    if (!pairs.length) pairsTab.disabled = true;
+    tabs.append(wordsTab, pairsTab);
+    dialog.append(tabs);
+    if (translation) {
+      const tools = element("div", "vocab-translation-tools");
+      const toggle = element("button", "vocab-button", "一键翻译 ▾");
+      toggle.type = "button";
+      toggle.id = "vocab-translate-menu-toggle";
+      toggle.setAttribute("aria-haspopup", "menu");
+      toggle.setAttribute("aria-expanded", "false");
+      const menu = element("div", "vocab-translate-menu");
+      menu.id = "vocab-translate-menu";
+      menu.setAttribute("role", "menu");
+      menu.hidden = true;
+      for (const [color, label] of [["yellow", "黄色高亮"], ["green", "绿色高亮"], ["all", "全部高亮"]]) {
+        const option = element("button", "vocab-button", label);
+        option.type = "button";
+        option.dataset.translate = color;
+        option.setAttribute("role", "menuitem");
+        option.onclick = () => {
+          menu.hidden = true;
+          toggle.setAttribute("aria-expanded", "false");
+          translation.translate(color);
+        };
+        menu.append(option);
+      }
+      toggle.onclick = () => {
+        const open = menu.hidden;
+        menu.hidden = !open;
+        toggle.setAttribute("aria-expanded", String(open));
+        if (open) menu.querySelector("button")?.focus();
+      };
+      const progress = element("span", "vocab-translation-progress");
+      progress.id = "vocab-translation-progress";
+      progress.setAttribute("role", "status");
+      tools.append(toggle, menu, progress);
+      dialog.append(tools);
+    }
     if (pairs.length) {
       const section = element("details", "vocab-pairs");
       section.open = true;
@@ -79,6 +127,7 @@ export function createReadingNotebook(window, repository) {
         rows.append(row);
       }
       section.append(rows);
+      section.dataset.vocabPanel = "pairs";
       dialog.append(section);
     }
     let wordInput;
@@ -95,7 +144,7 @@ export function createReadingNotebook(window, repository) {
       const actions = element("div", "vocab-entry-actions");
       const save = element("button", "vocab-button", "Save");
       save.type = "submit";
-      const toggle = element("button", "vocab-button", "Add word");
+      const toggle = element("button", "vocab-button", "+ 加词");
       toggle.type = "button";
       toggle.onclick = () => {
         form.hidden = !form.hidden;
@@ -106,6 +155,7 @@ export function createReadingNotebook(window, repository) {
         }
       };
       actions.append(save);
+      form.dataset.vocabPanel = "words";
       dialog.append(toggle, form);
       form.append(meaning, wordInput, actions);
       form.onsubmit = async (event) => {
@@ -144,7 +194,21 @@ export function createReadingNotebook(window, repository) {
       search.setAttribute("aria-label", search.placeholder);
       dialog.append(search);
     }
+    list.dataset.vocabPanel = "words";
     dialog.append(notice, list);
+
+    function setTab(name) {
+      const pairsView = dialog.querySelector('[data-vocab-panel="pairs"]');
+      const wordsView = dialog.querySelectorAll('[data-vocab-panel="words"]');
+      const pairsActive = name === "pairs" && Boolean(pairsView);
+      wordsTab.setAttribute("aria-selected", String(!pairsActive));
+      pairsTab.setAttribute("aria-selected", String(pairsActive));
+      if (pairsView) pairsView.hidden = !pairsActive;
+      wordsView.forEach((view) => { view.hidden = pairsActive; });
+    }
+    wordsTab.onclick = () => setTab("words");
+    pairsTab.onclick = () => setTab("pairs");
+    setTab("words");
 
     function render() {
       list.replaceChildren();
@@ -182,14 +246,18 @@ export function createReadingNotebook(window, repository) {
             }
             for (const entry of words) {
               const card = element("article", "vocab-row");
+              const wordCell = element("div", "vocab-word-cell");
               const word = element("div", "vocab-word", entry.text);
+              const definition = translationText(entry.translation);
+              if (definition) wordCell.append(element("div", "vocab-definition", definition));
+              wordCell.prepend(word);
               const label = element("div", "vocab-cell");
               const note = editor("Notes for " + entry.text);
-              const definition = translationText(entry.translation);
               // An edited value, including an intentional deletion, wins on reload.
               note.value = entry.noteEdited || entry.note ? entry.note : definition;
               if (definition && entry.note && !entry.noteEdited && !clean(entry.note).includes(clean(definition)))
                 note.value = entry.note + "\n" + definition;
+              const noteLabel = element("span", "vocab-note-label", "我的备注");
               const feedback = element("span", "vocab-feedback");
               feedback.setAttribute("role", "status");
               const remove = element(
@@ -222,9 +290,9 @@ export function createReadingNotebook(window, repository) {
                   feedback.textContent = "Could not remove this entry.";
                 }
               };
-              label.append(note);
+              label.append(noteLabel, note);
               label.append(feedback);
-              card.append(label, word, remove);
+              card.append(wordCell, label, remove);
               group.append(card);
               if (entry.key === focusKey) focusedNote = note;
             }

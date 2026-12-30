@@ -11,6 +11,18 @@ export function createTranslationFeature(context) {
   let selected = null;
   let stopped = false;
 
+  function translationToggles() {
+    return [$("#vocab-translate-menu-toggle"), $("#translate-menu-toggle")].filter(Boolean);
+  }
+
+  function translationButton() {
+    return $("#vocab-translate-menu-toggle") || $("#translate-menu-toggle");
+  }
+
+  function translationStatuses() {
+    return [$("#vocab-translation-progress"), $("#translation-progress")].filter(Boolean);
+  }
+
   function translationAvailable() {
     return (!session.isMock || actions.attempt().submittedAt) &&
       provider.supports(data.vocabularyKey);
@@ -79,29 +91,33 @@ export function createTranslationFeature(context) {
   }
 
   function translationMenu(open, focus = false) {
-    const button = $("#translate-menu-toggle");
-    if (!button || button.disabled) return;
-    $("#translate-menu").hidden = !open;
-    button.setAttribute("aria-expanded", String(open));
-    if (focus) (open ? $("#translate-yellow") : button).focus();
+    const buttons = translationToggles();
+    if (!buttons.length || buttons.every((button) => button.disabled)) return;
+    const menus = [$("#vocab-translate-menu"), $("#translate-menu")].filter(Boolean);
+    menus.forEach((menu) => { menu.hidden = !open; });
+    buttons.forEach((button) => button.setAttribute("aria-expanded", String(open)));
+    if (focus) (open ? menus[0]?.querySelector("button") : buttons[0])?.focus();
   }
 
   async function translateHighlights(color) {
-    const button = $("#translate-menu-toggle");
-    if (!button || button.disabled || !translationAvailable()) return;
+    const buttons = translationToggles();
+    const button = translationButton();
+    if (!button || buttons.some((item) => item.disabled) || !translationAvailable()) return;
     translationMenu(false, true);
     const passage = currentPassage();
     const skipped = [];
     const terms = markedTerms(sources(passage), actions.attempt().highlights, color, skipped);
     const excluded = skipped.length ? "未收录（" + skipped.join("、") + "）" : "";
-    const status = $("#translation-progress");
+    const statuses = translationStatuses();
+    const status = statuses[0];
+    if (!status) return;
     if (!terms.length) {
-      status.textContent = excluded || "请先在本文或题目中标注相应颜色的文字。";
+      statuses.forEach((item) => { item.textContent = excluded || "请先在本文或题目中标注相应颜色的文字。"; });
       return;
     }
-    button.disabled = true;
+    buttons.forEach((item) => { item.disabled = true; });
     const missing = [], failed = [], words = [];
-    status.textContent = "翻译中 0/" + terms.length;
+    statuses.forEach((item) => { item.textContent = "翻译中 0/" + terms.length; });
     for (const [i, term] of terms.entries()) {
       if (i % 8 === 0) await new Promise((resolve) => window.setTimeout(resolve, 0));
       if (stopped || !button.isConnected) return;
@@ -115,20 +131,21 @@ export function createTranslationFeature(context) {
         words.push({ text, order });
       }
       if (stopped || !button.isConnected) return;
-      status.textContent = "翻译中 " + (i + 1) + "/" + terms.length;
+      statuses.forEach((item) => { item.textContent = "翻译中 " + (i + 1) + "/" + terms.length; });
     }
-    button.disabled = false;
+    buttons.forEach((item) => { item.disabled = false; });
     if (document.activeElement === document.body) button.focus({ preventScroll: true });
     try {
       const keys = vocabulary.addWords(data.vocabularyKey, passage, data.passages[passage].title, words);
-      status.textContent = "已保存 " + new Set(keys).size + " 词 · 已翻译 " +
+      const message = "已保存 " + new Set(keys).size + " 词 · 已翻译 " +
         (terms.length - missing.length - failed.length) + "/" + terms.length +
         (missing.length ? " · 未收录 " + missing.length + "（" + missing.join("、") + "）" : "") +
         (failed.length ? " · 失败 " + failed.length + "（" + failed.join("、") + "），可重试" : "") +
         (excluded ? " · " + excluded : "");
+      statuses.forEach((item) => { item.textContent = message; });
       vocabulary.refreshReading?.();
     } catch {
-      status.textContent = "词汇表保存失败，请重试。";
+      statuses.forEach((item) => { item.textContent = "词汇表保存失败，请重试。"; });
     }
   }
 

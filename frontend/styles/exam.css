@@ -1101,6 +1101,11 @@ mark.highlight-yellow {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.legacy-annotation-tools,
+.legacy-vocabulary-link,
+.legacy-translate-tools {
+  display: none !important;
+}
 #vocab-selection-status:empty {
   display: none;
 }
@@ -1128,6 +1133,13 @@ mark.highlight-yellow {
 #selection-tools button {
   min-height: 28px;
   padding: 2px 7px;
+}
+#selection-tools #selection-clear {
+  border-color: #acc5b7;
+  color: #285344;
+}
+#selection-tools #selection-clear:disabled {
+  opacity: .45;
 }
 #selection-tools [data-highlight-color] {
   width: 28px;

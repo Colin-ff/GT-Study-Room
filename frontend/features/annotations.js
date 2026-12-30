@@ -159,16 +159,19 @@ export function createAnnotationsFeature(context) {
     add.disabled =
       !/[\p{L}\p{N}]/u.test(text) ||
       text.length > vocabulary.maxSelectionLength;
-    const buttons = document.querySelectorAll("#highlight");
-    if (!buttons.length) return;
     const highlights = actions.attempt().highlights;
-    for (const button of buttons) button.disabled = !session.selection.length;
-    $("#clear-selection").disabled = !session.selection.some(
+    const hasSelectedHighlight = session.selection.some(
       ([key, start, end]) =>
         (highlights[key] || []).some(
           ([left, right]) => start < right && end > left,
         ),
     );
+    const clearSelection = $("#selection-clear");
+    if (clearSelection) clearSelection.disabled = !hasSelectedHighlight;
+    const buttons = document.querySelectorAll("#highlight");
+    if (!buttons.length) return;
+    for (const button of buttons) button.disabled = !session.selection.length;
+    $("#clear-selection").disabled = !hasSelectedHighlight;
     $("#clear-all").disabled = !actions.currentHighlightKeys().length;
     $("#clear-highlights").disabled = $("#clear-all").disabled;
     if ($("#clear-highlights").disabled) actions.closeClearMenu();
@@ -246,6 +249,12 @@ export function createAnnotationsFeature(context) {
       passage,
       passageTitle: data.passages[passage].title,
       ...actions.notebookOptions(passage),
+      translation: actions.translationAvailable()
+        ? {
+            menu: actions.translationMenu,
+            translate: actions.translateHighlights,
+          }
+        : null,
       manual,
       focusKey,
       focus,

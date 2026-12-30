@@ -113,6 +113,7 @@ export function bindExamEvents(context) {
       actions.closeClearMenu(true);
     }
     if (button.id === "save-vocabulary") actions.saveSelectedVocabulary();
+    if (button.id === "selection-clear") actions.clearSelectedHighlights();
     if (button.id === "translate-word") actions.translateSelection();
     if (button.id === "translate-menu-toggle")
       actions.translationMenu(button.getAttribute("aria-expanded") !== "true", event.detail === 0);
@@ -198,7 +199,7 @@ export function bindExamEvents(context) {
   });
   listen(document, "click", (event) => {
     if (!event.target.closest(".clear-tools")) actions.closeClearMenu();
-    if (!event.target.closest(".translate-tools")) actions.translationMenu(false);
+    if (!event.target.closest(".translate-tools, .vocab-translation-tools")) actions.translationMenu(false);
   });
   listen($("#workspace"), "keydown", (event) => {
     if (event.target.closest(".clear-tools, .translate-tools")) {
