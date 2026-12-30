@@ -1,0 +1,113 @@
+[
+  {
+    "width": 1440,
+    "height": 960,
+    "title": "Harvey's Storage",
+    "hasTitle": true,
+    "menuButtons": 1,
+    "labels": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "sideMenuCount": 1,
+    "sideLabels": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "selected": [
+      "Heavy-duty locks and keys",
+      "share a storage unit"
+    ],
+    "progress": "已保存 2 词 · 已翻译 2/2",
+    "words": [
+      "Heavy-duty locks and keys",
+      "share a storage unit"
+    ],
+    "orderOK": true,
+    "eraser": true,
+    "overflow": {
+      "doc": 1440,
+      "body": 1440,
+      "inner": 1440,
+      "sidebar": 387
+    },
+    "errors": [],
+    "screenshot": "audit/acceptance-2026-12-30/1440-t2-reading.png"
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "title": "Harvey's Storage",
+    "hasTitle": true,
+    "menuButtons": 1,
+    "labels": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "sideMenuCount": 1,
+    "sideLabels": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "selected": [
+      "Heavy-duty locks and keys",
+      "share a storage unit"
+    ],
+    "progress": "已保存 2 词 · 已翻译 2/2",
+    "words": [
+      "Heavy-duty locks and keys",
+      "share a storage unit"
+    ],
+    "orderOK": true,
+    "eraser": true,
+    "overflow": {
+      "doc": 390,
+      "body": 390,
+      "inner": 390,
+      "sidebar": 368
+    },
+    "errors": [],
+    "screenshot": "audit/acceptance-2026-12-30/390-t2-reading.png"
+  },
+  {
+    "width": 320,
+    "height": 760,
+    "title": "Harvey's Storage",
+    "hasTitle": true,
+    "menuButtons": 1,
+    "labels": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "sideMenuCount": 1,
+    "sideLabels": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "selected": [
+      "Heavy-duty locks and keys",
+      "share a storage unit"
+    ],
+    "progress": "已保存 2 词 · 已翻译 2/2",
+    "words": [
+      "Heavy-duty locks and keys",
+      "share a storage unit"
+    ],
+    "orderOK": true,
+    "eraser": true,
+    "overflow": {
+      "doc": 320,
+      "body": 320,
+      "inner": 320,
+      "sidebar": 298
+    },
+    "errors": [],
+    "screenshot": "audit/acceptance-2026-12-30/320-t2-reading.png"
+  }
+]
