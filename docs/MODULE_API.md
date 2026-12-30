@@ -13,7 +13,7 @@
 | `attemptRepository` | 可选，提供 `load()` / `save(record)` 的替代实现 |
 | `now` | 可选，返回毫秒时间戳的函数；计时和提交使用同一个时钟 |
 | `reviewProvider` | 可选，见下文；默认离线解析 |
-| `translationProvider` | 可选，默认使用 Cambridge 15 Test 1 本地词汇样例 |
+| `translationProvider` | 可选，默认使用 Cambridge 15 Test 1 本地语境词库 |
 | `questionRenderers` | 可选，有序渲染器数组 |
 | `vocabulary` | 可选，现有词汇侧栏 facade 的替代实现 |
 
@@ -34,10 +34,10 @@
 
 由 `createNotebookRepository(storage)` 创建：
 
-- `read(testKey) → Entry[]` 返回 `{passage, title, key, text, note, translation?}`，旧词条无需迁移。
-- `add(testKey, passage, title, text, translation?) → key` 清理空白，按 NFKC + 小写去重，同一篇文章内去重，不跨文章合并。
-- `addWords(testKey, passage, title, [{text, translation?}]) → key[]` 一次写入批量结果。已有词条保留备注与其他字段，查不到释义时保留已有翻译。
-- `setNote(testKey, passage, key, note)`：更新备注，词条不存在时抛错。
+- `read(testKey) → Entry[]` 返回 `{passage, title, key, text, note, translation?, order?, noteEdited?}`，旧词条无需迁移。
+- `add(testKey, passage, title, text, translation?) → key` 清理空白，按 NFKC + 小写去重，同篇同义去重。已知的不同词性或本文义分开保存，旧 key 仍可编辑。
+- `addWords(testKey, passage, title, [{text, translation?, order?}]) → key[]` 一次写入批量结果。已有词条保留备注与其他字段，查不到释义时保留已有翻译。可选 order 为 [来源序号, UTF-16 起点]，先标题和正文，再全部题组。
+- `setNote(testKey, passage, key, note)`：更新备注，词条不存在时抛错。已翻译词条手动编辑后设置 noteEdited，清空后也不会重新填入翻译。
 - `remove(testKey, passage, key)`：只删除对应文章、对应词条。
 - `readWritingNotes() → {id, left, right}[]`；`saveWritingNotes(notes)` 写入写作积累。
 
@@ -45,11 +45,11 @@
 
 ## TranslationProvider
 
-`supports(testKey)` 控制适用套题。默认样例仅支持 `cambridge-15-gt/test-1`，未交卷模考沿用词汇表限制。
+`supports(testKey)` 控制适用套题。默认词库仅支持 `cambridge-15-gt/test-1`，未交卷模考沿用词汇表限制。
 
-`translate(word, {testKey, passage, block, source})` 同步或异步返回 `{pos, meanings, context}`，其中 `meanings` 是 2–3 个常用中文释义，`context` 是本文义。返回 `null` 表示未收录，抛错表示查询失败。界面以纯文本显示结果。文章标题的 block 为 `title`，正文为字符串形式的段落序号，source 为相应原文。题目选词时 block 为 `question`，不传题库答案。
+`translate(word, {testKey, passage, block, source, start})` 同步或异步返回 `{pos, meanings, context}`，其中 `meanings` 是 2–3 个常用中文释义，`context` 是本文义。返回 `null` 表示未收录，抛错表示查询失败。界面以纯文本显示结果。文章标题的 block 为 `title`，正文为字符串形式的段落序号，source 为相应原文。题目选词时 block 为 `question`，source 为对应题干或选项节点文本，start 为选区起点，不传题库答案。手动录入时 block 为 `manual`。
 
-批量翻译只读当前练习或历史记录中的本文黄色高亮，按首次出现的词形去重。未收录和失败的词也加入词汇表并分别计数。切换文章、切换记录或销毁应用时丢弃尚未完成的批次。翻译不调用 AttemptRepository.save。
+批量翻译只读取当前篇标题、正文和所有关联题组的用户标注，可选黄、绿或全部。一个区间按完整表达查询，超过 180 字符的段落按空白分词。纯数字仅列为未收录。交卷与历史复盘可查看独立的原文和题目对照。未收录和失败的词也加入词汇表并分别计数。切换文章、切换记录或销毁应用时丢弃尚未完成的批次。翻译不调用 AttemptRepository.save。
 
 ## QuestionRenderer
 

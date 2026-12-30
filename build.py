@@ -62,7 +62,7 @@ def build(root=ROOT):
             data = json.dumps(test, ensure_ascii=False).replace("<", "\\u003c")
             target.write_text(exam.replace("__PAGE_TITLE__", f"G Study Room · {title} · Test {test_number}")
                               .replace("__BOOK_LABEL__", f"{title} · General Training")
-                              .replace("__TEST_LABEL__", f"Test {test_number} Practice")
+                              .replace("__TEST_LABEL__", f"Test {test_number}")
                               .replace("__BOOK_URL__", "../../" + book_url)
                               .replace("__APP_STYLES__", exam_styles).replace("__APP_SCRIPT__", exam_script)
                               .replace("__EXAM_DATA__", data), encoding="utf-8")

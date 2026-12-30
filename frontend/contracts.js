@@ -9,7 +9,7 @@
  * @typedef {{pos: string, meanings: string[], context: string}} Translation
  * @typedef {Object} TranslationProvider
  * @property {(testKey: string) => boolean} supports
- * @property {(word: string, location: {testKey: string, passage: number, block: string, source?: string}) => Translation|null|Promise<Translation|null>} translate
+ * @property {(word: string, location: {testKey: string, passage: number, block: string, source?: string, start?: number}) => Translation|null|Promise<Translation|null>} translate
  *
  * @typedef {Object} QuestionRenderer
  * @property {(group: Object) => boolean} supports

@@ -1,30 +1,40 @@
-import { wordKey } from "./notebook.js";
+import { clean, MAX_SELECTION_LENGTH } from "./notebook.js";
 
-const word = /e\.g\.|[a-z]+(?:['’-][a-z]+)*/gi;
-
-export function singleWord(text) {
-  const matches = text.match(word);
-  return matches?.length === 1 && !/[\p{L}\p{N}]/u.test(text.replace(word, ""))
-    ? matches[0]
-    : null;
+export function selectionText(value) {
+  const text = clean(value).replace(/^[^a-z0-9£$]+|[^a-z0-9%]+$/gi, "");
+  return text.length <= MAX_SELECTION_LENGTH && /[a-z]/i.test(text) ? text : null;
 }
 
-// Read only passage text. Question keys, review evidence and neighbouring
-// passages must never contribute words to this list.
-export function yellowWords(passage, index, highlights) {
-  const words = new Map();
-  function collect(block, text) {
-    for (const [start, end, color = "yellow"] of highlights[index + ":" + block] || []) {
-      if (color !== "yellow" || start < 0 || end <= start) continue;
-      for (const match of text.slice(start, end).matchAll(word)) {
-        const key = wordKey(match[0]);
-        if (!words.has(key)) words.set(key, { text: match[0], block });
+export function translationSources(article, passage, questions) {
+  return [
+    { block: "title", source: article.title },
+    ...article.blocks.map((source, i) => ({ block: String(i), source })),
+    ...questions,
+  ].map((item, index) => ({ key: passage + ":" + item.block, ...item, index }));
+}
+
+// A saved interval is one expression, including internal spaces, apostrophes
+// and hyphens. Long paragraph selections are split only at word boundaries.
+export function markedTerms(sources, highlights, color, skipped = []) {
+  const terms = [];
+  for (const { key, source, block, index } of sources) {
+    const ranges = [...(highlights[key] || [])].sort(([a], [b]) => a - b);
+    for (const [left, right, paint = "yellow"] of ranges) {
+      if (!["yellow", "green"].includes(paint) || (color !== "all" && color !== paint) ||
+          left < 0 || right <= left || right > source.length) continue;
+      const raw = source.slice(left, right);
+      const chunks = raw.length <= MAX_SELECTION_LENGTH ? [raw] : raw.split(/\s+/);
+      let cursor = left;
+      for (const chunk of chunks) {
+        const start = source.indexOf(chunk, cursor);
+        cursor = start + chunk.length;
+        const text = selectionText(chunk);
+        if (text) terms.push({ text, source, block, start, order: [index, start] });
+        else if (/\d/.test(chunk)) skipped.push(clean(chunk));
       }
     }
   }
-  collect("title", passage.title);
-  passage.blocks.forEach((text, i) => collect(String(i), text));
-  return [...words.values()];
+  return terms;
 }
 
 export function validTranslation(value) {
