@@ -199,12 +199,14 @@ export function createReadingNotebook(window, repository) {
 
     function setTab(name) {
       const pairsView = dialog.querySelector('[data-vocab-panel="pairs"]');
-      const wordsView = dialog.querySelectorAll('[data-vocab-panel="words"]');
+      const wordsList = dialog.querySelector('.vocab-list[data-vocab-panel="words"]');
+      const manualForm = dialog.querySelector('.vocab-manual[data-vocab-panel="words"]');
       const pairsActive = name === "pairs" && Boolean(pairsView);
       wordsTab.setAttribute("aria-selected", String(!pairsActive));
       pairsTab.setAttribute("aria-selected", String(pairsActive));
       if (pairsView) pairsView.hidden = !pairsActive;
-      wordsView.forEach((view) => { view.hidden = pairsActive; });
+      if (wordsList) wordsList.hidden = pairsActive;
+      if (manualForm) manualForm.hidden = pairsActive || !manual;
     }
     wordsTab.onclick = () => setTab("words");
     pairsTab.onclick = () => setTab("pairs");
