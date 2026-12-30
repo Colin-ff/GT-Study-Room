@@ -7,8 +7,9 @@ export function createAnnotationsFeature(context) {
     context;
   const $ = (selector) => document.querySelector(selector);
   const { NodeFilter } = window;
-  function renderQuestionHighlights() {
-    const target = $("#questions");
+  // Share the exact legacy text-node indices with off-screen groups. Answer
+  // feedback never participates in translation, even in filtered History.
+  function questionNodes(target, groupIndex) {
     for (const span of target.querySelectorAll("[data-highlight-key]")) {
       span.replaceWith(document.createTextNode(span.textContent));
     }
@@ -26,11 +27,28 @@ export function createAnnotationsFeature(context) {
     const nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
     const counts = new Map();
-    for (const node of nodes) {
+    return nodes.map((node) => {
       const owner = node.parentElement.closest(".q")?.id || "instructions";
       const index = counts.get(owner) || 0;
       counts.set(owner, index + 1);
-      const key = `q:${session.groupIndex}:${owner}:${index}`;
+      return { key: `q:${groupIndex}:${owner}:${index}`, node };
+    });
+  }
+
+  function questionSources(passage) {
+    const sources = [];
+    data.groups.forEach((group, index) => {
+      if (group.passage !== passage) return;
+      const target = document.createElement("div");
+      target.innerHTML = actions.questionContent(group, { answers: {} }, true);
+      for (const { key, node } of questionNodes(target, index))
+        sources.push({ key, source: node.textContent, block: "question" });
+    });
+    return sources;
+  }
+
+  function renderQuestionHighlights() {
+    for (const { node, key } of questionNodes($("#questions"), session.groupIndex)) {
       const span = document.createElement("span");
       span.dataset.highlightKey = key;
       span.innerHTML = highlightedText(
@@ -227,25 +245,30 @@ export function createAnnotationsFeature(context) {
       tests: [{ key: data.vocabularyKey }],
       passage,
       passageTitle: data.passages[passage].title,
+      ...actions.notebookOptions(passage),
       manual,
       focusKey,
       focus,
     });
   }
 
-  function saveSelectedVocabulary() {
+  async function saveSelectedVocabulary() {
     const text = actions.selectedPassageText();
     if (!text || !vocabularyAvailable() || $("#save-vocabulary").disabled) return;
     const passage = data.groups[session.groupIndex].passage;
     const { title } = data.passages[passage];
     try {
-      const lookup = actions.selectedTranslation();
-      vocabulary.add(data.vocabularyKey, passage, title, lookup?.text ?? text, lookup?.translation);
-      $("#vocab-selection-status").textContent = "Saved to vocabulary";
+      const status = $("#vocab-selection-status");
+      const lookup = actions.translationAvailable() ? await actions.selectionEntry(text) : { text };
+      if (!status.isConnected) return;
+      if (actions.translationAvailable()) vocabulary.addWords(data.vocabularyKey, passage, title, [lookup]);
+      else vocabulary.add(data.vocabularyKey, passage, title, text);
+      status.textContent = "Saved to vocabulary" + (actions.translationAvailable() && !lookup.translation
+        ? (lookup.failed ? " · 查询失败 " : " · 未收录 ") + lookup.text : "");
       window.getSelection().removeAllRanges();
       session.selection = [];
       actions.updateSelectionTools();
-      if (vocabulary.isOpen()) actions.openPassageVocabulary(undefined, false);
+      vocabulary.refreshReading?.();
     } catch {
       $("#vocab-selection-status").textContent =
         "Could not save vocabulary in this browser.";
@@ -253,6 +276,8 @@ export function createAnnotationsFeature(context) {
   }
 
   return {
+    questionSources,
+    vocabularyAvailable,
     renderQuestionHighlights,
     captureSelection,
     positionSelectionTools,

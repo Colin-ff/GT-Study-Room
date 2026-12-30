@@ -102,8 +102,9 @@ export function createQuestionsFeature(context) {
     );
   }
 
-  function groupQuestions(group, active) {
-    const visibleQuestions = group.questions.filter(actions.matchesFilter);
+  function groupQuestions(group, active, all = false) {
+    const matchesFilter = all ? () => true : actions.matchesFilter;
+    const visibleQuestions = group.questions.filter(matchesFilter);
     if (!visibleQuestions.length)
       return '<p class="muted">No matching questions in this group.</p>';
     return registry.render({
@@ -115,7 +116,7 @@ export function createQuestionsFeature(context) {
       answerBox: actions.answerBox,
       flagButton: actions.flagButton,
       resultMarkup: actions.resultMarkup,
-      matchesFilter: actions.matchesFilter,
+      matchesFilter,
     });
   }
 

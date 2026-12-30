@@ -7,8 +7,22 @@ export function createReadingNotebook(window, repository) {
   const { read, add } = repository;
   const maxSelectionLength = MAX_SELECTION_LENGTH;
   const element = (...args) => makeElement(document, ...args);
-  let refreshReading;
+  let refreshReading, resize;
+  function fit(note) {
+    note.style.height = "auto";
+    note.style.height = note.scrollHeight + 2 + "px";
+  }
+  function editor(label) {
+    const note = element("textarea", "");
+    note.maxLength = 2000;
+    note.rows = 2;
+    note.placeholder = "Meaning or notes";
+    note.setAttribute("aria-label", label);
+    note.addEventListener("input", () => fit(note));
+    return note;
+  }
   function closeReading() {
+    resize?.disconnect();
     refreshReading = undefined;
     document.querySelector("#vocab-sidebar")?.remove();
   }
@@ -25,6 +39,8 @@ export function createReadingNotebook(window, repository) {
     focusKey,
     focus = true,
     manual = false,
+    lookup,
+    pairs = [],
   }) {
     closeReading();
     const dialog = element("aside", "vocab-sidebar");
@@ -49,6 +65,22 @@ export function createReadingNotebook(window, repository) {
     const notice = element("p", "vocab-notice");
     notice.setAttribute("role", "status");
     dialog.append(bar, subtitle);
+    if (pairs.length) {
+      const section = element("details", "vocab-pairs");
+      section.open = true;
+      section.append(element("summary", "", "同义替换 · 原文 → 题目"));
+      const rows = element("ol", "");
+      rows.tabIndex = 0;
+      for (const [number, original, prompt, explanation] of pairs) {
+        const row = element("li", "");
+        row.append(element("strong", "", "Q" + number),
+          element("span", "", original + " → " + prompt));
+        if (explanation) row.lastChild.append(element("small", "", explanation));
+        rows.append(row);
+      }
+      section.append(rows);
+      dialog.append(section);
+    }
     let wordInput;
     if (passage !== undefined) {
       const form = element("form", "vocab-manual");
@@ -56,28 +88,27 @@ export function createReadingNotebook(window, repository) {
       wordInput = element("input", "vocab-search");
       wordInput.required = true;
       wordInput.maxLength = maxSelectionLength;
-      wordInput.placeholder = "Word or phrase";
+      wordInput.placeholder = "English";
       wordInput.setAttribute("aria-label", "Word or phrase");
-      const meaning = element("textarea", "vocab-search");
-      meaning.placeholder = "Meaning or notes";
-      meaning.setAttribute("aria-label", "Meaning or notes for new word");
-      meaning.maxLength = 2000;
+      const meaning = editor("Meaning or notes for new word");
+      meaning.className = "vocab-search";
       const actions = element("div", "vocab-entry-actions");
       const save = element("button", "vocab-button", "Save");
       save.type = "submit";
-      const addWord = element("button", "vocab-button", "Add word");
-      addWord.type = "button";
-      addWord.onclick = () => {
-        form.hidden = false;
-        wordInput.focus();
-      };
-      actions.append(save, addWord);
       const toggle = element("button", "vocab-button", "Add word");
       toggle.type = "button";
-      toggle.onclick = addWord.onclick;
+      toggle.onclick = () => {
+        form.hidden = !form.hidden;
+        toggle.textContent = form.hidden ? "Add word" : "Cancel";
+        if (!form.hidden) {
+          fit(meaning);
+          wordInput.focus();
+        }
+      };
+      actions.append(save);
       dialog.append(toggle, form);
-      form.append(wordInput, meaning, actions);
-      form.onsubmit = (event) => {
+      form.append(meaning, wordInput, actions);
+      form.onsubmit = async (event) => {
         event.preventDefault();
         const text = clean(wordInput.value);
         if (!/[\p{L}\p{N}]/u.test(text)) {
@@ -85,12 +116,20 @@ export function createReadingNotebook(window, repository) {
           return;
         }
         try {
-          const key = add(tests[0].key, passage, passageTitle || title, text);
-          if (meaning.value.trim())
-            repository.setNote(tests[0].key, passage, key, meaning.value);
+          const translation = lookup && !meaning.value.trim() ? await lookup(text) : null;
+          if (!dialog.isConnected || text !== clean(wordInput.value)) return;
+          const key = add(tests[0].key, passage, passageTitle || title, text, translation);
+          const existing = read(tests[0].key).find((item) => item.passage === passage && item.key === key);
+          if (meaning.value.trim() && (existing.note || existing.noteEdited)) {
+            notice.textContent = "已有笔记，请直接编辑原词条。";
+            return;
+          }
+          if (meaning.value.trim()) repository.setNote(tests[0].key, passage, key, meaning.value);
+          const missing = lookup && !translation && !meaning.value.trim();
           wordInput.value = meaning.value = "";
+          fit(meaning);
           render();
-          notice.textContent = "Saved";
+          notice.textContent = missing ? "已保存 · 暂未收录 " + text : "Saved";
           wordInput.focus();
         } catch {
           notice.textContent = "Could not save this word. Please try again.";
@@ -145,12 +184,12 @@ export function createReadingNotebook(window, repository) {
               const card = element("article", "vocab-row");
               const word = element("div", "vocab-word", entry.text);
               const label = element("div", "vocab-cell");
-              const note = element("textarea", "");
-              note.value = entry.note;
-              note.rows = 1;
-              note.setAttribute("aria-label", "Notes for " + entry.text);
-              note.maxLength = 2000;
-              note.placeholder = "Meaning or notes";
+              const note = editor("Notes for " + entry.text);
+              const definition = translationText(entry.translation);
+              // An edited value, including an intentional deletion, wins on reload.
+              note.value = entry.noteEdited || entry.note ? entry.note : definition;
+              if (definition && entry.note && !entry.noteEdited && !clean(entry.note).includes(clean(definition)))
+                note.value = entry.note + "\n" + definition;
               const feedback = element("span", "vocab-feedback");
               feedback.setAttribute("role", "status");
               const remove = element(
@@ -160,8 +199,6 @@ export function createReadingNotebook(window, repository) {
               );
               remove.type = "button";
               remove.setAttribute("aria-label", "Remove " + entry.text);
-              const matches = (item) =>
-                item.passage === entry.passage && item.key === entry.key;
               note.oninput = () => {
                 try {
                   repository.setNote(
@@ -187,13 +224,7 @@ export function createReadingNotebook(window, repository) {
               };
               label.append(note);
               label.append(feedback);
-              card.append(word, label, remove);
-              const definition = translationText(entry.translation);
-              if (definition) {
-                const translated = element("div", "vocab-translation", definition);
-                translated.lang = "zh";
-                card.append(translated);
-              }
+              card.append(label, word, remove);
               group.append(card);
               if (entry.key === focusKey) focusedNote = note;
             }
@@ -211,6 +242,7 @@ export function createReadingNotebook(window, repository) {
         notice.textContent =
           "This browser could not open the saved vocabulary.";
       }
+      list.querySelectorAll("textarea").forEach(fit);
       return focusedNote;
     }
 
@@ -220,6 +252,10 @@ export function createReadingNotebook(window, repository) {
       if (event.key === "Escape") close.click();
     });
     (document.querySelector("#study-layout") || document.body).append(dialog);
+    if (window.ResizeObserver) {
+      resize = new window.ResizeObserver(() => dialog.querySelectorAll("textarea").forEach(fit));
+      resize.observe(dialog);
+    }
     const note = render();
     if (focus) {
       (manual ? wordInput : note || search || close).focus();

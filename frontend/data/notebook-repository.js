@@ -14,24 +14,36 @@ export function createNotebookRepository(storage) {
     storage.setItem(vocabularyKey(testKey), JSON.stringify(entries));
   function addWords(testKey, passage, title, words) {
     const entries = read(testKey);
-    let changed = false;
-    const keys = words.map(({ text: selection, translation }) => {
-      const text = clean(selection), key = wordKey(text);
+    const before = JSON.stringify(entries);
+    const compare = (a, b) => (a?.[0] ?? Infinity) - (b?.[0] ?? Infinity) ||
+      (a?.[1] ?? Infinity) - (b?.[1] ?? Infinity);
+    const keys = words.map(({ text: selection, translation, order }) => {
+      const text = clean(selection), base = wordKey(text);
       if (!/[\p{L}\p{N}]/u.test(text) || text.length > MAX_SELECTION_LENGTH)
         throw new Error("Invalid word or phrase");
-      let entry = entries.find((item) => item.passage === passage && item.key === key);
+      const candidates = entries.filter((item) => item.passage === passage &&
+        wordKey(item.text).replaceAll("’", "'") === base.replaceAll("’", "'"));
+      // Keep legacy keys. Different senses of the same spelling need independent notes.
+      let entry = candidates.find((item) => !translation || !item.translation ||
+        (item.translation.pos === translation.pos && item.translation.context === translation.context));
       if (!entry) {
+        let key = base;
+        for (let n = 2; entries.some((item) => item.passage === passage && item.key === key); n++)
+          key = base + "\u0000" + n;
         entry = { passage, title, key, text, note: "" };
-        entries.unshift(entry);
-        changed = true;
+        if (order || translation || words.length > 1) entries.push(entry);
+        else entries.unshift(entry);
       }
-      if (translation) {
-        entry.translation = translation;
-        changed = true;
-      }
-      return key;
+      if (order && compare(order, entry.order) < 0) entry.order = order;
+      if (translation && !entry.translation) entry.translation = translation;
+      return entry.key;
     });
-    if (changed) write(testKey, entries);
+    // Only reorder this passage, including results from earlier colour runs.
+    const ordered = entries.filter((entry) => entry.passage === passage)
+      .sort((a, b) => compare(a.order, b.order));
+    let next = 0;
+    const result = entries.map((entry) => entry.passage === passage ? ordered[next++] : entry);
+    if (JSON.stringify(result) !== before) write(testKey, result);
     return keys;
   }
   return {
@@ -47,6 +59,7 @@ export function createNotebookRepository(storage) {
         );
       if (!entry) throw new Error("Entry removed");
       entry.note = note;
+      if (entry.translation) entry.noteEdited = true;
       write(testKey, entries);
     },
     remove(testKey, passage, key) {

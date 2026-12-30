@@ -136,6 +136,12 @@ export function createReadingFeature(context) {
     actions.updateSelectionTools();
   }
 
+  function questionContent(group, active, all = false) {
+    return `<h2>${group.kind}</h2><p class="muted">${escapeHtml(group.instruction)}</p>
+        ${group.kind === "True / False / Not Given" ? '<p class="muted"><strong>TRUE</strong> if the statement agrees with the information<br><strong>FALSE</strong> if it contradicts the information<br><strong>NOT GIVEN</strong> if there is no information on this</p>' : ""}
+        ${actions.groupQuestions(group, active, all)}`;
+  }
+
   function renderReading() {
     vocabulary.closeWriting();
     session.selection = [];
@@ -163,7 +169,15 @@ export function createReadingFeature(context) {
           </div>
         </div>
         <button type="button" id="open-vocabulary" class="vocabulary-link" ${session.isMock && !active.submittedAt ? "hidden" : ""}>Vocabulary</button>
-        ${translate ? '<button type="button" id="translate-yellow" lang="zh">翻译黄色高亮</button><span id="translation-progress" lang="zh" role="status"></span>' : ""}
+        ${translate ? `<div class="translate-tools" lang="zh">
+          <button type="button" id="translate-menu-toggle" aria-haspopup="menu"
+            aria-expanded="false" aria-controls="translate-menu">一键翻译 ▾</button>
+          <div class="clear-menu" id="translate-menu" role="menu" aria-label="一键翻译" hidden>
+            <button id="translate-yellow" role="menuitem" data-translate="yellow">翻译黄色标注</button>
+            <button id="translate-green" role="menuitem" data-translate="green">翻译绿色标注</button>
+            <button id="translate-all" role="menuitem" data-translate="all">翻译全部标注</button>
+          </div>
+        </div><span id="translation-progress" lang="zh" role="status"></span>` : ""}
         <span id="vocab-selection-status" role="status"></span>
       </div><article class="scroll passage" id="passage"></article></section>
       <div id="selection-tools" role="group" aria-label="Selected text actions" hidden>
@@ -174,9 +188,7 @@ export function createReadingFeature(context) {
         ${translate ? '<div id="word-translation" lang="zh" role="status"></div>' : ""}
       </div>
       <section class="panel"><div class="panel-bar"><span class="eyebrow">Questions ${group.first}–${group.last}</span><span class="muted" id="reading-progress"></span></div>
-        <div class="scroll" id="questions"><h2>${group.kind}</h2><p class="muted">${escapeHtml(group.instruction)}</p>
-        ${group.kind === "True / False / Not Given" ? '<p class="muted"><strong>TRUE</strong> if the statement agrees with the information<br><strong>FALSE</strong> if it contradicts the information<br><strong>NOT GIVEN</strong> if there is no information on this</p>' : ""}
-        ${actions.groupQuestions(group, active)}</div>
+        <div class="scroll" id="questions">${actions.questionContent(group, active)}</div>
         ${
           actions.hasReview()
             ? `<aside id="review-chat" class="review-chat" lang="zh" aria-labelledby="review-chat-title" hidden>
@@ -192,7 +204,10 @@ export function createReadingFeature(context) {
     actions.renderPassage();
     actions.renderChat();
     actions.updateProgress();
-    if (vocabulary.isOpen()) actions.openPassageVocabulary(undefined, false);
+    if (!actions.vocabularyAvailable()) vocabulary.closeReading();
+    else if (vocabulary.isOpen() || (translate && active.submittedAt && session.vocabularyReview !== active))
+      actions.openPassageVocabulary(undefined, false);
+    session.vocabularyReview = active.submittedAt ? active : null;
   }
 
   function updateProgress() {
@@ -203,6 +218,7 @@ export function createReadingFeature(context) {
   }
 
   return {
+    questionContent,
     renderNumbers,
     renderSummary,
     renderPassage,

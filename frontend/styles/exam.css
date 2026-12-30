@@ -1139,15 +1139,39 @@ mark.highlight-yellow {
 #selection-tools [data-highlight-color="green"] {
   background: #a9e2a4;
 }
-#translate-yellow {
+#translate-menu-toggle {
   background: #fff4cb;
   border-color: #e3c461;
   font-size: 13px;
 }
-#translate-yellow:hover {
+#translate-menu-toggle:hover {
   background: #ffe79d;
 }
+.translate-tools {
+  position: relative;
+  margin-inline-start: auto;
+}
+#translate-menu {
+  min-width: 156px;
+}
+#translate-menu button {
+  min-height: 42px;
+}
+#translate-menu button::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 9px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #ffdf7a 50%, #a9e2a4 50%);
+}
+#translate-menu #translate-yellow::before { background: #ffdf7a; }
+#translate-menu #translate-green::before { background: #a9e2a4; }
 #translation-progress {
+  overflow-wrap: anywhere;
+  max-height: 4.5em;
+  overflow: auto;
   font-size: 13px;
 }
 #word-translation:empty,

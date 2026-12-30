@@ -114,7 +114,9 @@ export function bindExamEvents(context) {
     }
     if (button.id === "save-vocabulary") actions.saveSelectedVocabulary();
     if (button.id === "translate-word") actions.translateSelection();
-    if (button.id === "translate-yellow") actions.translateYellow();
+    if (button.id === "translate-menu-toggle")
+      actions.translationMenu(button.getAttribute("aria-expanded") !== "true", event.detail === 0);
+    if (button.dataset.translate) actions.translateHighlights(button.dataset.translate);
     if (button.id === "open-vocabulary") actions.openPassageVocabulary();
     if (button.dataset.highlightColor) actions.highlight(button.dataset.highlightColor);
     if (button.id === "open-writing-notes") vocabulary.openWritingNotes();
@@ -196,18 +198,22 @@ export function bindExamEvents(context) {
   });
   listen(document, "click", (event) => {
     if (!event.target.closest(".clear-tools")) actions.closeClearMenu();
+    if (!event.target.closest(".translate-tools")) actions.translationMenu(false);
   });
   listen($("#workspace"), "keydown", (event) => {
-    if (event.target.closest(".clear-tools")) {
-      const menu = $("#clear-menu");
+    if (event.target.closest(".clear-tools, .translate-tools")) {
+      const translating = event.target.closest(".translate-tools");
+      const menu = $(translating ? "#translate-menu" : "#clear-menu");
+      const close = translating ? (focus) => actions.translationMenu(false, focus) : actions.closeClearMenu;
       if (event.key === "Escape") {
         event.preventDefault();
-        actions.closeClearMenu(true);
+        close(true);
       } else if (["ArrowDown", "ArrowUp", "Home", "End"].includes(event.key)) {
         event.preventDefault();
         const items = [...menu.querySelectorAll("button:not(:disabled)")];
         const index = items.indexOf(event.target);
-        actions.openClearMenu();
+        if (translating) actions.translationMenu(true);
+        else actions.openClearMenu();
         const next =
           event.key === "Home"
             ? 0
@@ -220,7 +226,7 @@ export function bindExamEvents(context) {
                 : (index + (event.key === "ArrowUp" ? -1 : 1) + items.length) %
                   items.length;
         items[next]?.focus();
-      } else if (event.key === "Tab") actions.closeClearMenu();
+      } else if (event.key === "Tab") close();
     }
     if (
       event.target.id === "highlight" &&

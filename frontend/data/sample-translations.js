@@ -1,3 +1,4 @@
+import { common, supplements } from "./reading-terms.js";
 import { wordKey } from "../domain/notebook.js";
 
 // Curated examples by passage. Each row gives the part of speech, two
@@ -285,11 +286,34 @@ const examples = [
 
 export const sampleProvider = {
   supports: (testKey) => testKey === "cambridge-15-gt/test-1",
-  translate(text, { passage, block }) {
+  translate(text, { passage, block, source = "", start = 0 }) {
     const key = wordKey(text).replaceAll("’", "'");
-    const rows = examples[passage];
-    if (!rows || !Object.hasOwn(rows, key)) return null;
-    let row = rows[key];
+    if (!examples[passage]) return null;
+    const rows = [supplements[passage], examples[passage], common];
+    let row = rows.find((table) => Object.hasOwn(table, key))?.[key];
+    if (!row) return null;
+    const after = source.slice(start + text.length);
+    if (passage === 4 && key === "take" && block === "question")
+      row = ["v.", "拿取", "承担", "与 on 连用指承担新的职责"];
+    if (passage === 4 && key === "process" && block === "5")
+      row = ["v.", "处理", "加工", "用摇床处理砂石"];
+    if (passage === 4 && key === "dropped")
+      row = block === "question" ? ["v.", "落下", "掉下", "金粒沉到箱底"] :
+        ["v.", "下跌", "下降", "矿工的日薪大幅下降"];
+    if (passage === 4 && key === "set" && /^ off/i.test(after))
+      row = ["v.", "设置", "使开始", "与 off 搭配指引起狂热"];
+    if (passage === 4 && key === "got" && block === "question")
+      row = ["v.", "得到", "获得", "题目选项中指赚到钱"];
+    if (passage === 1 && key === "clean" && block === "question")
+      row = ["adj.", "干净的", "清洁的", "锅盖洗得很干净"];
+    if (passage === 0 && key === "card" && source.includes("card telling"))
+      row = ["n.", "卡片", "明信片", "题目中通知收件人的卡片"];
+    if (passage === 0 && key === "using" && block === "question")
+      row = ["v.", "使用", "运用", "使用银行交易撤款机制"];
+    if (passage === 3 && key === "working" && block === "17")
+      row = ["adj.", "工作的", "运转中的", "与 days 连用表示工作日"];
+    if (passage === 3 && key === "working" && ["8", "9"].includes(block))
+      row = ["v.", "工作", "运转", "从事有报酬的工作"];
     if (passage === 0 && key === "refund" && block === "4")
       row = ["v.", "退还", "偿付", "把货款退回到买家的账户"];
     if (passage === 3 && key === "claim" && ["16", "17"].includes(block))
