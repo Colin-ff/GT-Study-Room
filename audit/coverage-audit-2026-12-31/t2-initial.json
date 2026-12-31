@@ -1,0 +1,279 @@
+{
+  "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-2?mode=reading",
+  "title": "G Study Room · Cambridge IELTS 15 · Test 2",
+  "ls": {
+    "g-study-room:vocabulary:v1:cambridge-15-gt/test-1": "[{\"passage\":0,\"title\":\"Consumer advice\",\"key\":\"consumer\",\"text\":\"Consumer\",\"note\":\"my handwritten note\",\"noteEdited\":true,\"translation\":{\"pos\":\"n.\",\"meanings\":[\"消费者\",\"用户\"],\"context\":\"购买商品的顾客\"},\"order\":[0,0]},{\"passage\":0,\"title\":\"Consumer advice\",\"key\":\"you\",\"text\":\"You\",\"note\":\"\",\"order\":[16,0],\"translation\":{\"pos\":\"pron.\",\"meanings\":[\"你\",\"你们\"],\"context\":\"指阅读建议的消费者\"}}]",
+    "g-study-room:synonyms:v1:cambridge-15-gt/test-2": "[{\"passage\":0,\"pair\":[null,\"manual source\",\"manual prompt\",\"\"]}]",
+    "cambridge-15-gt-test-1-v2": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{\"1\":\"TRUE\"},\"flags\":{\"1\":true},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]],\"0:0\":[[0,4,\"green\"]],\"q:0:q1:0\":[[0,3,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":1700000000000},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"old writing\",\"old essay\"],\"submittedAt\":null}},\"history\":[{\"module\":\"reading\",\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{\"1\":\"TRUE\"},\"flags\":{\"1\":true},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]],\"0:0\":[[0,4,\"green\"]],\"q:0:q1:0\":[[0,3,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":1700000000000}],\"readingTextRevision\":1}",
+    "g-study-room:synonyms:v1:cambridge-15-gt/test-1": "[{\"passage\":0,\"pair\":[null,\"manual source\",\"manual prompt\",\"\"]}]",
+    "cambridge-15-gt-test-2-v2": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{\"1\":\"TRUE\"},\"flags\":{\"1\":true},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]],\"0:0\":[[0,4,\"green\"]],\"q:0:q1:0\":[[0,3,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":1700000000000},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"old writing\",\"old essay\"],\"submittedAt\":null}},\"history\":[{\"module\":\"reading\",\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{\"1\":\"TRUE\"},\"flags\":{\"1\":true},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]],\"0:0\":[[0,4,\"green\"]],\"q:0:q1:0\":[[0,3,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":1700000000000}],\"readingTextRevision\":1}",
+    "g-study-room:vocabulary:v1:cambridge-15-gt/test-2": "[{\"passage\":0,\"title\":\"Harvey's Storage\",\"key\":\"harvey's\",\"text\":\"Harvey's\",\"note\":\"\",\"order\":[0,0]},{\"passage\":0,\"title\":\"Harvey's Storage\",\"key\":\"the\",\"text\":\"The\",\"note\":\"\",\"order\":[14,0],\"translation\":{\"pos\":\"art.\",\"meanings\":[\"该\",\"这些\"],\"context\":\"特指上下文中的人或事物\"}},{\"passage\":0,\"title\":\"Consumer advice\",\"key\":\"consumer\",\"text\":\"Consumer\",\"note\":\"my handwritten note\",\"noteEdited\":true,\"translation\":{\"pos\":\"n.\",\"meanings\":[\"消费者\",\"用户\"],\"context\":\"购买商品的顾客\"}}]"
+  },
+  "spans": [
+    {
+      "key": "0:title",
+      "text": "Harvey's Storage",
+      "html": "<mark class=\"highlight-yellow\">Harvey's</mark> Storage",
+      "marked": [
+        {
+          "tag": "MARK",
+          "cls": "highlight-yellow",
+          "text": "Harvey's",
+          "html": "<mark class=\"highlight-yellow\">Harvey's</mark>"
+        }
+      ]
+    },
+    {
+      "key": "0:0",
+      "block": "0",
+      "text": "Harvey's Storage is a well-established independent company. We are centrally located in the city and provide excellent facilities for all your storage requirements.",
+      "html": "<mark class=\"highlight-green\">Harv</mark>ey's Storage is a well-established independent company. We are centrally located in the city and provide excellent facilities for all your storage requirements.",
+      "marked": [
+        {
+          "tag": "MARK",
+          "cls": "highlight-green",
+          "text": "Harv",
+          "html": "<mark class=\"highlight-green\">Harv</mark>"
+        }
+      ]
+    },
+    {
+      "key": "0:1",
+      "block": "1",
+      "text": "We provide safe and secure units for both long- and short-term storage dependent on your needs. Our rates are competitive and tailored to your specific requirements and your choice of storage unit. Heavy-duty locks and keys are provided to all of our customers and included in the prices listed. You can hire the unit with the storage capacity you need, for the period of time that the storage is required, in a sound and secure environment, monitored by CCTV. With 24-hour access, customers can deliver and collect items when it is convenient to do so, unrestricted by business or office hours. Tarmac roadways allow customers to park cars and lorries immediately outside their units, minimising the effort required to collect or drop items off.",
+      "html": "We provide safe and secure units for both long- and short-term storage dependent on your needs. Our rates are competitive and tailored to your specific requirements and your choice of storage unit. Heavy-duty locks and keys are provided to all of our customers and included in the prices listed. You can hire the unit with the storage capacity you need, for the period of time that the storage is required, in a sound and secure environment, monitored by CCTV. With 24-hour access, customers can deliver and collect items when it is convenient to do so, unrestricted by business or office hours. Tarmac roadways allow customers to park cars and lorries immediately outside their units, minimising the effort required to collect or drop items off.",
+      "marked": []
+    },
+    {
+      "key": "0:2",
+      "block": "2",
+      "text": "Household storage Self-storage is ideal for families or individuals with either a short- or long-term need to store their belongings. Some of our clients are de-cluttering, or they may be getting their property decorated, or planning to go abroad for a time.",
+      "html": "<strong class=\"passage-subheading\" role=\"heading\" aria-level=\"2\">Household storage</strong> Self-storage is ideal for families or individuals with either a short- or long-term need to store their belongings. Some of our clients are de-cluttering, or they may be getting their property decorated, or planning to go abroad for a time.",
+      "marked": []
+    },
+    {
+      "key": "0:3",
+      "block": "3",
+      "text": "Student storage You may be travelling or going home to see family and friends in the vacation, or need time to find a place to stay. You may want to store all your books and personal items, or just a few boxes or a musical instrument. We offer no-nonsense competitive pricing with flexible hire periods and with no hidden extras. We can provide you with short- or long-term affordable hire in a safe and secure environment. You are responsible for organising transport but we can also recommend local van and driver hire companies.",
+      "html": "<strong class=\"passage-subheading\" role=\"heading\" aria-level=\"2\">Student storage</strong> You may be travelling or going home to see family and friends in the vacation, or need time to find a place to stay. You may want to store all your books and personal items, or just a few boxes or a musical instrument. We offer no-nonsense competitive pricing with flexible hire periods and with no hidden extras. We can provide you with short- or long-term affordable hire in a safe and secure environment. You are responsible for organising transport but we can also recommend local van and driver hire companies.",
+      "marked": []
+    },
+    {
+      "key": "0:4",
+      "block": "4",
+      "text": "Business storage Free up your expensive retail space with affordable self-storage. We have three different business storage centres to choose from so you can choose the location that is most convenient for you.",
+      "html": "<strong class=\"passage-subheading\" role=\"heading\" aria-level=\"2\">Business storage</strong> Free up your expensive retail space with affordable self-storage. We have three different business storage centres to choose from so you can choose the location that is most convenient for you.",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:0",
+      "text": "True / False / Not Given",
+      "html": "True / False / Not Given",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:1",
+      "text": "Do the statements agree with the information in the text?",
+      "html": "Do the statements agree with the information in the text?",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:2",
+      "text": "TRUE",
+      "html": "TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:3",
+      "text": " if the statement agrees with the information",
+      "html": " if the statement agrees with the information",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:4",
+      "text": "FALSE",
+      "html": "FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:5",
+      "text": " if it contradicts the information",
+      "html": " if it contradicts the information",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:6",
+      "text": "NOT GIVEN",
+      "html": "NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:7",
+      "text": " if there is no information on this",
+      "html": " if there is no information on this",
+      "marked": []
+    },
+    {
+      "key": "q:0:q1:0",
+      "text": "There is an extra charge for locks and keys.",
+      "html": "<mark class=\"highlight-yellow\">The</mark>re is an extra charge for locks and keys.",
+      "marked": [
+        {
+          "tag": "MARK",
+          "cls": "highlight-yellow",
+          "text": "The",
+          "html": "<mark class=\"highlight-yellow\">The</mark>"
+        }
+      ]
+    },
+    {
+      "key": "q:0:q1:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q1:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q1:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q1:4",
+      "text": "Flagged",
+      "html": "Flagged",
+      "marked": []
+    },
+    {
+      "key": "q:0:q2:0",
+      "text": "It is possible to arrange to share a storage unit with someone else.",
+      "html": "It is possible to arrange to share a storage unit with someone else.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q2:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q2:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q2:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q3:0",
+      "text": "You can pick up your property from the storage unit during the night-time.",
+      "html": "You can pick up your property from the storage unit during the night-time.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q3:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q3:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q3:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q4:0",
+      "text": "You can drive your vehicle right next to your storage unit.",
+      "html": "You can drive your vehicle right next to your storage unit.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q4:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q4:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q4:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q5:0",
+      "text": "Students’ possessions can only be stored during vacation periods.",
+      "html": "Students’ possessions can only be stored during vacation periods.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q5:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q5:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q5:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q6:0",
+      "text": "The storage company will collect and deliver students’ property.",
+      "html": "The storage company will collect and deliver students’ property.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q6:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q6:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q6:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    }
+  ],
+  "bodyText": "‹ Book tests\nG Study Room\n/\nCambridge IELTS 15 · General Training\n/\nTest 2\n/\nReading\nReading\nWriting\nMock exam\nFinished\n▶\n↻\nHistory\nNew attempt\nQ1–6\nQ7–14\nQ15–20\nQ21–27\nQ28–33\nQ34–37\nQ38–40\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\nAll questions\nWrong answers\nUnanswered\nFlagged\nReading score · 0 / 40\nREADING PASSAGE\nHarvey's Storage\n\nHarvey's Storage is a well-established independent company. We are centrally located in the city and provide excellent facilities for all your storage requirements.\n\nWe provide safe and secure units for both long- and short-term storage dependent on your needs. Our rates are competitive and tailored to your specific requirements and your choice of storage unit. Heavy-duty locks and keys are provided to all of our customers and included in the prices listed. You can hire the unit with the storage capacity you need, for the period of time that the storage is required, in a sound and secure ",
+  "scripts": [
+    "",
+    "https://gstudyroom.space/assets/app/a5698ac89273658f/entries/exam.js"
+  ]
+}

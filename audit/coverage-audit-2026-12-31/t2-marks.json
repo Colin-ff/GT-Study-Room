@@ -1,0 +1,55 @@
+{
+  "test": 2,
+  "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-2.html?mode=reading",
+  "count": 3,
+  "results": [
+    {
+      "i": 0,
+      "color": "highlight-yellow",
+      "text": "Harvey's",
+      "key": "0:title",
+      "before": {
+        "sel": "Harvey's",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "Harvey's",
+        "translation": "Harvey's  暂未收录，可加入词汇表。",
+        "hidden": false
+      }
+    },
+    {
+      "i": 1,
+      "color": "highlight-green",
+      "text": "Harv",
+      "key": "0:0",
+      "before": {
+        "sel": "Harv",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "Harv",
+        "translation": "Harv  暂未收录，可加入词汇表。",
+        "hidden": false
+      }
+    },
+    {
+      "i": 2,
+      "color": "highlight-yellow",
+      "text": "The",
+      "key": "q:0:q1:0",
+      "before": {
+        "sel": "The",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "The",
+        "translation": "The  art.  该、这些\n本文义 · 特指上下文中的人或事物",
+        "hidden": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "release_commit": "22ea89a5e7e031c5a898e11ccb7cbd4751628b7a",
+  "rows": [
+    {
+      "term": "client",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "client",
+      "provider_result": "client  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "lorries",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "lorries",
+      "provider_result": "lorries  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "cluttering",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "cluttering",
+      "provider_result": "cluttering  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "decorated",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "decorated",
+      "provider_result": "decorated  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "nonsense",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "nonsense",
+      "provider_result": "nonsense  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "competitive",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "competitive",
+      "provider_result": "competitive  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "organising",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "organising",
+      "provider_result": "organising  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": true,
+        "reading-paraphrases.js.source.txt": true
+      }
+    },
+    {
+      "term": "van",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "van",
+      "provider_result": "van  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "vehicle",
+      "location": "question",
+      "dom_found": true,
+      "selected": "vehicle",
+      "provider_result": "vehicle  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "organising transport",
+      "location": "passage phrase control",
+      "dom_found": true,
+      "selected": "organising transport",
+      "provider_result": "organising transport  n.  安排运输、组织搬运\n本文义 · 客户负责把物品运到储物单元",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": true,
+        "reading-paraphrases.js.source.txt": true
+      }
+    },
+    {
+      "term": "heavy-duty locks and keys",
+      "location": "passage phrase control",
+      "dom_found": true,
+      "selected": "Heavy-duty locks and keys",
+      "provider_result": "Heavy-duty locks and keys  n.  重型锁和钥匙、坚固的锁具\n本文义 · 公司随储物单元提供的锁和钥匙",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": true,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": true
+      }
+    },
+    {
+      "term": "no-nonsense competitive pricing",
+      "location": "passage phrase control",
+      "dom_found": true,
+      "selected": "no-nonsense competitive pricing",
+      "provider_result": "no-nonsense competitive pricing  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    }
+  ]
+}

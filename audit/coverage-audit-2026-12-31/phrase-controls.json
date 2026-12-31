@@ -1,0 +1,53 @@
+{
+  "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-2.html?mode=reading",
+  "out": [
+    {
+      "term": "organising transport",
+      "setup": {
+        "found": true,
+        "text": "organising transport"
+      },
+      "before": {
+        "selected": "organising transport",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "selected": "organising transport",
+        "translation": "organising transport  n.  安排运输、组织搬运\n本文义 · 客户负责把物品运到储物单元"
+      }
+    },
+    {
+      "term": "heavy-duty locks and keys",
+      "setup": {
+        "found": true,
+        "text": "Heavy-duty locks and keys"
+      },
+      "before": {
+        "selected": "Heavy-duty locks and keys",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "selected": "Heavy-duty locks and keys",
+        "translation": "Heavy-duty locks and keys  n.  重型锁和钥匙、坚固的锁具\n本文义 · 公司随储物单元提供的锁和钥匙"
+      }
+    },
+    {
+      "term": "no-nonsense competitive pricing",
+      "setup": {
+        "found": true,
+        "text": "no-nonsense competitive pricing"
+      },
+      "before": {
+        "selected": "no-nonsense competitive pricing",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "selected": "no-nonsense competitive pricing",
+        "translation": "no-nonsense competitive pricing  暂未收录，可加入词汇表。"
+      }
+    }
+  ]
+}

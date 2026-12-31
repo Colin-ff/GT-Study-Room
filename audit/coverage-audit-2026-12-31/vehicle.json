@@ -1,0 +1,17 @@
+{
+  "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-2.html?mode=reading",
+  "term": "vehicle",
+  "setup": {
+    "found": true,
+    "parent": "<span data-highlight-key=\"q:0:q4:0\">You can drive your vehicle right next to your storage unit.</span>"
+  },
+  "before": {
+    "selected": "vehicle",
+    "hidden": false,
+    "disabled": false
+  },
+  "after": {
+    "selected": "vehicle",
+    "translation": "vehicle  暂未收录，可加入词汇表。"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-1?mode=reading",
+  "title": "G Study Room · Cambridge IELTS 15 · Test 1",
+  "ls": {
+    "g-study-room:vocabulary:v1:cambridge-15-gt/test-1": "[{\"passage\":0,\"title\":\"Consumer advice\",\"key\":\"consumer\",\"text\":\"Consumer\",\"note\":\"my handwritten note\",\"noteEdited\":true,\"translation\":{\"pos\":\"n.\",\"meanings\":[\"消费者\",\"用户\"],\"context\":\"购买商品的顾客\"},\"order\":[0,0]},{\"passage\":0,\"title\":\"Consumer advice\",\"key\":\"you\",\"text\":\"You\",\"note\":\"\",\"order\":[16,0],\"translation\":{\"pos\":\"pron.\",\"meanings\":[\"你\",\"你们\"],\"context\":\"指阅读建议的消费者\"}}]",
+    "g-study-room:synonyms:v1:cambridge-15-gt/test-2": "[{\"passage\":0,\"pair\":[null,\"manual source\",\"manual prompt\",\"\"]}]",
+    "cambridge-15-gt-test-1-v2": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{\"1\":\"TRUE\"},\"flags\":{\"1\":true},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]],\"0:0\":[[0,4,\"green\"]],\"q:0:q1:0\":[[0,3,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":1700000000000},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"old writing\",\"old essay\"],\"submittedAt\":null}},\"history\":[{\"module\":\"reading\",\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{\"1\":\"TRUE\"},\"flags\":{\"1\":true},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]],\"0:0\":[[0,4,\"green\"]],\"q:0:q1:0\":[[0,3,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":1700000000000}],\"readingTextRevision\":1}",
+    "g-study-room:synonyms:v1:cambridge-15-gt/test-1": "[{\"passage\":0,\"pair\":[null,\"manual source\",\"manual prompt\",\"\"]}]",
+    "cambridge-15-gt-test-2-v2": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{\"1\":\"TRUE\"},\"flags\":{\"1\":true},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]],\"0:0\":[[0,4,\"green\"]],\"q:0:q1:0\":[[0,3,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":1700000000000},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"old writing\",\"old essay\"],\"submittedAt\":null}},\"history\":[{\"module\":\"reading\",\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{\"1\":\"TRUE\"},\"flags\":{\"1\":true},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]],\"0:0\":[[0,4,\"green\"]],\"q:0:q1:0\":[[0,3,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":1700000000000}],\"readingTextRevision\":1}",
+    "g-study-room:vocabulary:v1:cambridge-15-gt/test-2": "[{\"passage\":0,\"title\":\"Harvey's Storage\",\"key\":\"harvey's\",\"text\":\"Harvey's\",\"note\":\"\",\"order\":[0,0]},{\"passage\":0,\"title\":\"Harvey's Storage\",\"key\":\"the\",\"text\":\"The\",\"note\":\"\",\"order\":[14,0],\"translation\":{\"pos\":\"art.\",\"meanings\":[\"该\",\"这些\"],\"context\":\"特指上下文中的人或事物\"}},{\"passage\":0,\"title\":\"Consumer advice\",\"key\":\"consumer\",\"text\":\"Consumer\",\"note\":\"my handwritten note\",\"noteEdited\":true,\"translation\":{\"pos\":\"n.\",\"meanings\":[\"消费者\",\"用户\"],\"context\":\"购买商品的顾客\"}}]"
+  },
+  "spans": [
+    {
+      "key": "0:title",
+      "text": "Consumer advice",
+      "html": "<mark class=\"highlight-yellow\">Consumer</mark> advice",
+      "marked": [
+        {
+          "tag": "MARK",
+          "cls": "highlight-yellow",
+          "text": "Consumer",
+          "html": "<mark class=\"highlight-yellow\">Consumer</mark>"
+        }
+      ]
+    },
+    {
+      "key": "0:0",
+      "block": "0",
+      "text": "What to do if something you ordered hasn’t arrived",
+      "html": "<mark class=\"highlight-green\">What</mark> to do if something you ordered hasn’t arrived",
+      "marked": [
+        {
+          "tag": "MARK",
+          "cls": "highlight-green",
+          "text": "What",
+          "html": "<mark class=\"highlight-green\">What</mark>"
+        }
+      ]
+    },
+    {
+      "key": "0:1",
+      "block": "1",
+      "text": "If something you’ve ordered hasn’t arrived, you should contact the seller to find out where it is. It’s their legal responsibility to make sure the item is delivered to you. They should chase the delivery company and let you know what’s happened to your item. If your item wasn’t delivered to the location you agreed (e.g. if it was left with your neighbour without your consent), it’s the seller’s legal responsibility to sort out the issue.",
+      "html": "If something you’ve ordered hasn’t arrived, you should contact the seller to find out where it is. It’s their legal responsibility to make sure the item is delivered to you. They should chase the delivery company and let you know what’s happened to your item. If your item wasn’t delivered to the location you agreed (e.g. if it was left with your neighbour without your consent), it’s the seller’s legal responsibility to sort out the issue.",
+      "marked": []
+    },
+    {
+      "key": "0:2",
+      "block": "2",
+      "text": "If the item doesn’t turn up, you’re legally entitled to a replacement or refund. You can ask for your money back if you don’t receive the item within 30 days of buying it. If the seller refuses, you should put your complaint in writing. If that doesn’t work, you could contact their trade association — look on their website for this information, or contact them to ask.",
+      "html": "If the item doesn’t turn up, you’re legally entitled to a replacement or refund. You can ask for your money back if you don’t receive the item within 30 days of buying it. If the seller refuses, you should put your complaint in writing. If that doesn’t work, you could contact their trade association — look on their website for this information, or contact them to ask.",
+      "marked": []
+    },
+    {
+      "key": "0:3",
+      "block": "3",
+      "text": "You might also be able to get your money back through your bank or payment provider — this depends on how you paid.",
+      "html": "You might also be able to get your money back through your bank or payment provider — this depends on how you paid.",
+      "marked": []
+    },
+    {
+      "key": "0:4",
+      "block": "4",
+      "text": "• If you paid by debit card, contact your bank and say you want to use the ‘chargeback’ scheme. If the bank agrees, they can ask the seller’s bank to refund the money to your account. Many bank staff don’t know about the scheme, so you might need to speak to a supervisor or manager. You should do this within 120 days of when you paid.",
+      "html": "• If you paid by debit card, contact your bank and say you want to use the ‘chargeback’ scheme. If the bank agrees, they can ask the seller’s bank to refund the money to your account. Many bank staff don’t know about the scheme, so you might need to speak to a supervisor or manager. You should do this within 120 days of when you paid.",
+      "marked": []
+    },
+    {
+      "key": "0:5",
+      "block": "5",
+      "text": "• If you paid by credit card and the item cost less than £100, you should contact your credit card company and say you want to use the ‘chargeback’ scheme. There’s no time limit for when you need to do this. If the item cost more than £100 but less than £30,000, contact your credit card company and say that you want to make a ‘section 75’ claim.",
+      "html": "• If you paid by credit card and the item cost less than £100, you should contact your credit card company and say you want to use the ‘chargeback’ scheme. There’s no time limit for when you need to do this. If the item cost more than £100 but less than £30,000, contact your credit card company and say that you want to make a ‘section 75’ claim.",
+      "marked": []
+    },
+    {
+      "key": "0:6",
+      "block": "6",
+      "text": "• If you paid using PayPal, use PayPal’s online resolution centre to report your dispute. You must do this within 180 days of paying.",
+      "html": "• If you paid using PayPal, use PayPal’s online resolution centre to report your dispute. You must do this within 180 days of paying.",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:0",
+      "text": "True / False / Not Given",
+      "html": "True / False / Not Given",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:1",
+      "text": "Do the statements agree with the information in the text?",
+      "html": "Do the statements agree with the information in the text?",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:2",
+      "text": "TRUE",
+      "html": "TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:3",
+      "text": " if the statement agrees with the information",
+      "html": " if the statement agrees with the information",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:4",
+      "text": "FALSE",
+      "html": "FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:5",
+      "text": " if it contradicts the information",
+      "html": " if it contradicts the information",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:6",
+      "text": "NOT GIVEN",
+      "html": "NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:instructions:7",
+      "text": " if there is no information on this",
+      "html": " if there is no information on this",
+      "marked": []
+    },
+    {
+      "key": "q:0:q1:0",
+      "text": "You will receive a card telling you if an item has been left with a neighbour.",
+      "html": "<mark class=\"highlight-yellow\">You</mark> will receive a card telling you if an item has been left with a neighbour.",
+      "marked": [
+        {
+          "tag": "MARK",
+          "cls": "highlight-yellow",
+          "text": "You",
+          "html": "<mark class=\"highlight-yellow\">You</mark>"
+        }
+      ]
+    },
+    {
+      "key": "q:0:q1:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q1:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q1:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q1:4",
+      "text": "Flagged",
+      "html": "Flagged",
+      "marked": []
+    },
+    {
+      "key": "q:0:q2:0",
+      "text": "It may be quicker to get a refund than a replacement for a non-delivered item.",
+      "html": "It may be quicker to get a refund than a replacement for a non-delivered item.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q2:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q2:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q2:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q3:0",
+      "text": "You are entitled to a refund if the item fails to arrive by a certain time.",
+      "html": "You are entitled to a refund if the item fails to arrive by a certain time.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q3:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q3:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q3:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q4:0",
+      "text": "There is a time limit when using the ‘chargeback’ scheme for a debit card payment.",
+      "html": "There is a time limit when using the ‘chargeback’ scheme for a debit card payment.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q4:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q4:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q4:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q5:0",
+      "text": "You can use the ‘chargeback’ scheme for a credit card payment of more than £100.",
+      "html": "You can use the ‘chargeback’ scheme for a credit card payment of more than £100.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q5:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q5:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q5:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    },
+    {
+      "key": "q:0:q6:0",
+      "text": "PayPal’s online resolution centre has a good reputation for efficiency.",
+      "html": "PayPal’s online resolution centre has a good reputation for efficiency.",
+      "marked": []
+    },
+    {
+      "key": "q:0:q6:1",
+      "text": " TRUE",
+      "html": " TRUE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q6:2",
+      "text": " FALSE",
+      "html": " FALSE",
+      "marked": []
+    },
+    {
+      "key": "q:0:q6:3",
+      "text": " NOT GIVEN",
+      "html": " NOT GIVEN",
+      "marked": []
+    }
+  ],
+  "bodyText": "‹ Book tests\nG Study Room\n/\nCambridge IELTS 15 · General Training\n/\nTest 1\n/\nReading\nReading\nWriting\nMock exam\nFinished\n▶\n↻\nHistory\nNew attempt\nQ1–6\nQ7–14\nQ15–22\nQ23–27\nQ28–31\nQ32–36\nQ37–40\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\nAll questions\nWrong answers\nUnanswered\nFlagged\nReading score · 0 / 40\nREADING PASSAGE\nConsumer advice\n\nWhat to do if something you ordered hasn’t arrived\n\nIf something you’ve ordered hasn’t arrived, you should contact the seller to find out where it is. It’s their legal responsibility to make sure the item is delivered to you. They should chase the delivery company and let you know what’s happened to your item. If your item wasn’t delivered to the location you agreed (e.g. if it was left with your neighbour without your consent), it’s the seller’s legal responsibility to sort out the issue.\n\nIf the item doesn’t turn up, you’re legally entitled to a replacement or refund. You can ask for you",
+  "scripts": [
+    "",
+    "https://gstudyroom.space/assets/app/a5698ac89273658f/entries/exam.js"
+  ]
+}

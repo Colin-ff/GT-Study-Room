@@ -1,0 +1,55 @@
+{
+  "test": 1,
+  "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-1.html?mode=reading",
+  "count": 3,
+  "results": [
+    {
+      "i": 0,
+      "color": "highlight-yellow",
+      "text": "Consumer",
+      "key": "0:title",
+      "before": {
+        "sel": "Consumer",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "Consumer",
+        "translation": "Consumer  n.  消费者、使用者\n本文义 · 购买商品的顾客",
+        "hidden": false
+      }
+    },
+    {
+      "i": 1,
+      "color": "highlight-green",
+      "text": "What",
+      "key": "0:0",
+      "before": {
+        "sel": "What",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "What",
+        "translation": "What  pron.  什么、所…的事\n本文义 · what to do 指应该采取什么措施",
+        "hidden": false
+      }
+    },
+    {
+      "i": 2,
+      "color": "highlight-yellow",
+      "text": "You",
+      "key": "q:0:q1:0",
+      "before": {
+        "sel": "You",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "You",
+        "translation": "You  pron.  你、你们\n本文义 · 指阅读建议的消费者",
+        "hidden": false
+      }
+    }
+  ]
+}
