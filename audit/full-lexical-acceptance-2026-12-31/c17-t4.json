@@ -1,0 +1,65 @@
+{
+  "320": {
+    "innerWidth": 320,
+    "innerHeight": 760,
+    "scrollWidth": 320,
+    "bodyScrollWidth": 320,
+    "overflow": false
+  },
+  "390": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "overflow": false
+  },
+  "1440": {
+    "innerWidth": 1440,
+    "innerHeight": 960,
+    "scrollWidth": 1425,
+    "bodyScrollWidth": 1425,
+    "overflow": false
+  },
+  "book": 17,
+  "test": 4,
+  "url": "http://localhost:4175/tests/cambridge-17-gt/test-4.html?mode=reading",
+  "seeded": {
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:2\":[[348,354,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+    "term": "animal",
+    "owner": "0:2"
+  },
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 17 · Test 4",
+    "localStorage": true,
+    "overflow": false
+  },
+  "translated": {
+    "term": "animal",
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rowText": "Forest\nn. 事物或概念、文中提到的对象或概念\n我的备注\n×\nanimal\nadj. 性质或特征、描述文中对象的性质\n我的备注\n×",
+    "rows": 2,
+    "contexts": [
+      "",
+      ""
+    ],
+    "historyLength": 0,
+    "historyButtons": [
+      "history-button",
+      "merge-history"
+    ],
+    "vocabulary": true
+  },
+  "switched": {
+    "before": "Outdoor activities for all the familyA Perry Forest Our walks cater for all ages",
+    "controls": 7
+  },
+  "afterSwitch": {
+    "passage": "Hinchingbrooke School Sixth FormHinchingbrooke School consists of the lower scho",
+    "overflow": false
+  },
+  "contextExpected": false,
+  "contextPresent": false,
+  "notRegistered": false,
+  "errors": [],
+  "networkErrors": []
+}

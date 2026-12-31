@@ -1,0 +1,162 @@
+{
+  "generatedAt": "2027-01-01",
+  "passed": true,
+  "pages": [
+    {
+      "book": 15,
+      "test": 1,
+      "rows": 6,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nleft with your neighbour → left with a neighbour\nParagraph A · Q1 · reviewed bank wording",
+        "Q2\ndoesn’t turn up → non-delivered item\nParagraph A · Q2 · reviewed bank wording",
+        "Q3\ndon’t receive the item → the item fails to arrive\nParagraph A · Q3 · reviewed bank wording"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 2,
+      "rows": 6,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nheavy-duty locks and keys → extra charge\nParagraph A · Q1 · reviewed bank wording",
+        "Q2\nstorage capacity → share a storage unit\nParagraph A · Q2 · reviewed bank wording",
+        "Q3\n24-hour access → night-time\nParagraph A · Q3 · reviewed bank wording"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 3,
+      "rows": 10,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\ndisplay → show\nParagraph A · Q1 · verified passage wording",
+        "Q1\ncopies → duplicates\nParagraph A · Q1 · verified passage wording",
+        "Q1\noriginal → first\nParagraph A · Q1 · verified passage wording"
+      ]
+    },
+    {
+      "book": 15,
+      "test": 4,
+      "rows": 10,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nenvironmental → ecological\nParagraph A · Q1 · verified passage wording",
+        "Q1\nload → weight\nParagraph A · Q1 · verified passage wording",
+        "Q1\nsuitable → appropriate\nParagraph A · Q1 · verified passage wording"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 1,
+      "rows": 10,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nextra → additional\nParagraph A · Q1 · verified passage wording",
+        "Q1\nhistory → past\nParagraph A · Q1 · verified passage wording",
+        "Q1\nquite → fairly\nParagraph A · Q1 · verified passage wording"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 2,
+      "rows": 10,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\ndisplay → show\nParagraph A · Q1 · verified passage wording",
+        "Q1\ndeliver → bring\nParagraph A · Q1 · verified passage wording",
+        "Q1\nclear → well-defined\nParagraph A · Q1 · verified passage wording"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 3,
+      "rows": 10,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\noriginal → first\nParagraph A · Q1 · verified passage wording",
+        "Q1\nland → ground\nParagraph A · Q1 · verified passage wording",
+        "Q1\nchoice → option\nParagraph A · Q1 · verified passage wording"
+      ]
+    },
+    {
+      "book": 16,
+      "test": 4,
+      "rows": 10,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nreview → check\nParagraph A · Q1 · verified passage wording",
+        "Q1\nsuitable → appropriate\nParagraph A · Q1 · verified passage wording",
+        "Q1\nproof → evidence\nParagraph A · Q1 · verified passage wording"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 1,
+      "rows": 6,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nclear → well-defined\nParagraph A · Q1 · verified passage wording",
+        "Q1\nend → finish\nParagraph A · Q1 · verified passage wording",
+        "Q1\nfind → discover\nParagraph A · Q1 · verified passage wording"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 2,
+      "rows": 10,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q4\nstaff → employees\nParagraph A · Q4 · wording pair",
+        "Q1\nland → ground\nParagraph A · Q1 · verified passage wording",
+        "Q1\nneighbour → next-door resident\nParagraph A · Q1 · verified passage wording"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 3,
+      "rows": 7,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\ngate → entrance\nParagraph A · Q1 · verified passage wording",
+        "Q1\nbench → seat\nParagraph A · Q1 · verified passage wording",
+        "Q1\nend → finish\nParagraph A · Q1 · verified passage wording"
+      ]
+    },
+    {
+      "book": 17,
+      "test": 4,
+      "rows": 10,
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nland → ground\nParagraph A · Q1 · verified passage wording",
+        "Q1\nsuitable → appropriate\nParagraph A · Q1 · verified passage wording",
+        "Q1\ncancelled → called off\nParagraph A · Q1 · verified passage wording"
+      ]
+    }
+  ]
+}

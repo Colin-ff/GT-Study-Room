@@ -1,0 +1,525 @@
+{
+  "generatedAt": "2026-12-31",
+  "pages": [
+    {
+      "320": {
+        "innerWidth": 320,
+        "innerHeight": 760,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflow": false
+      },
+      "390": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflow": false
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "innerHeight": 960,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425,
+        "overflow": false
+      },
+      "book": 15,
+      "test": 1,
+      "url": "http://localhost:4175/tests/cambridge-15-gt/test-1.html?mode=reading",
+      "seeded": {
+        "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+        "term": "Consumer",
+        "owner": "0:title"
+      },
+      "initial": {
+        "title": "G Study Room · Cambridge IELTS 15 · Test 1",
+        "localStorage": true,
+        "overflow": false
+      },
+      "translated": {
+        "term": "Consumer",
+        "progress": "已保存 1 词 · 已翻译 1/1",
+        "rowText": "Consumer\nn. 消费者、使用者\n本文义 · 购买商品的顾客\n我的备注\n×\nsomething\npron. 某物、某事\n本文义 · 你订购的商品\n我的备注\n×",
+        "rows": 2,
+        "contexts": [
+          "购买商品的顾客",
+          "你订购的商品"
+        ],
+        "historyLength": 0,
+        "historyButtons": [
+          "history-button",
+          "merge-history"
+        ],
+        "vocabulary": true
+      },
+      "switched": {
+        "before": "Consumer adviceWhat to do if something you ordered hasn’t arrivedIf something yo",
+        "controls": 7
+      },
+      "afterSwitch": {
+        "passage": "Rice cookersWhat's the best rice cooker for you?A Ezy Rice Cooker This has a 1.8",
+        "overflow": false
+      },
+      "contextExpected": true,
+      "contextPresent": true,
+      "notRegistered": false,
+      "errors": [],
+      "networkErrors": []
+    },
+    {
+      "320": {
+        "innerWidth": 320,
+        "innerHeight": 760,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflow": false
+      },
+      "390": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflow": false
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "innerHeight": 960,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425,
+        "overflow": false
+      },
+      "book": 15,
+      "test": 2,
+      "url": "http://localhost:4175/tests/cambridge-15-gt/test-2.html?mode=reading",
+      "seeded": {
+        "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:title\":[[9,16,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+        "term": "Storage",
+        "owner": "0:title"
+      },
+      "initial": {
+        "title": "G Study Room · Cambridge IELTS 15 · Test 2",
+        "localStorage": true,
+        "overflow": false
+      },
+      "translated": {
+        "term": "Storage",
+        "progress": "已保存 1 词 · 已翻译 1/1",
+        "rowText": "Storage\nn. 储存、仓储\n本文义 · Harvey's Storage 提供的自助仓储服务\n我的备注\n×\nHarvey\n我的备注\n×",
+        "rows": 2,
+        "contexts": [
+          "Harvey's Storage 提供的自助仓储服务",
+          ""
+        ],
+        "historyLength": 0,
+        "historyButtons": [
+          "history-button",
+          "merge-history"
+        ],
+        "vocabulary": true
+      },
+      "switched": {
+        "before": "Harvey's StorageHarvey's Storage is a well-established independent company. We a",
+        "controls": 7
+      },
+      "afterSwitch": {
+        "passage": "Local museumsA Whittlesey Museum The museum is located in the Old Town Hall, whi",
+        "overflow": false
+      },
+      "contextExpected": true,
+      "contextPresent": true,
+      "notRegistered": false,
+      "errors": [],
+      "networkErrors": []
+    },
+    {
+      "320": {
+        "innerWidth": 320,
+        "innerHeight": 760,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflow": false
+      },
+      "390": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflow": false
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "innerHeight": 960,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425,
+        "overflow": false
+      },
+      "book": 15,
+      "test": 3,
+      "url": "http://localhost:4175/tests/cambridge-15-gt/test-3.html?mode=reading",
+      "seeded": {
+        "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:1\":[[54,64,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+        "term": "coursework",
+        "owner": "0:1"
+      },
+      "initial": {
+        "title": "G Study Room · Cambridge IELTS 15 · Test 3",
+        "localStorage": true,
+        "overflow": false
+      },
+      "translated": {
+        "term": "coursework",
+        "progress": "已保存 1 词 · 已翻译 1/1",
+        "rowText": "Fashion\nn. 事物或概念、文中提到的对象或概念\n本文义 · 本文语境：Young Fashion Designer UK competition（本地生成词义）\n我的备注\n×\ncoursework\nn. 课程作业、课程作品。\n本文义 · 设计比赛主要接受现有课程作品。文章介绍提交材料、入围、展位布置、评审与奖项。区分允许的做法、强制要求和是否影响评奖。\n我的备注\n×",
+        "rows": 2,
+        "contexts": [
+          "本文语境：Young Fashion Designer UK competition（本地生成词义）",
+          "设计比赛主要接受现有课程作品。文章介绍提交材料、入围、展位布置、评审与奖项。区分允许的做法、强制要求和是否影响评奖。"
+        ],
+        "historyLength": 0,
+        "historyButtons": [
+          "history-button",
+          "merge-history"
+        ],
+        "vocabulary": true
+      },
+      "switched": {
+        "before": "Young Fashion Designer UK competitionYoung Fashion Designer UK is an exciting na",
+        "controls": 7
+      },
+      "afterSwitch": {
+        "passage": "Which keyboard should you buy?It's worth remembering that a bad keyboard can sig",
+        "overflow": false
+      },
+      "contextExpected": true,
+      "contextPresent": true,
+      "notRegistered": false,
+      "errors": [],
+      "networkErrors": []
+    },
+    {
+      "320": {
+        "innerWidth": 320,
+        "innerHeight": 760,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflow": false
+      },
+      "390": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflow": false
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "innerHeight": 960,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425,
+        "overflow": false
+      },
+      "book": 15,
+      "test": 4,
+      "url": "http://localhost:4175/tests/cambridge-15-gt/test-4.html?mode=reading",
+      "seeded": {
+        "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:title\":[[4,9,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+        "term": "cycle",
+        "owner": "0:title"
+      },
+      "initial": {
+        "title": "G Study Room · Cambridge IELTS 15 · Test 4",
+        "localStorage": true,
+        "overflow": false
+      },
+      "translated": {
+        "term": "cycle",
+        "progress": "已保存 1 词 · 已翻译 1/1",
+        "rowText": "cycle\nn. 事物或概念、文中提到的对象或概念\n本文义 · 本文语境：New cycle path to Marshbrook Country Park（本地生成词义）\n我的备注\n×\npurpose\n我的备注\n×",
+        "rows": 2,
+        "contexts": [
+          "本文语境：New cycle path to Marshbrook Country Park（本地生成词义）",
+          ""
+        ],
+        "historyLength": 0,
+        "historyButtons": [
+          "history-button",
+          "merge-history"
+        ],
+        "vocabulary": true
+      },
+      "switched": {
+        "before": "New cycle path to Marshbrook Country ParkA A new dual-purpose cycle and pedestri",
+        "controls": 7
+      },
+      "afterSwitch": {
+        "passage": "Study dramatic arts at ThornleyIf you are hoping for a career in the theatre, Th",
+        "overflow": false
+      },
+      "contextExpected": true,
+      "contextPresent": true,
+      "notRegistered": false,
+      "errors": [],
+      "networkErrors": []
+    },
+    {
+      "320": {
+        "innerWidth": 320,
+        "innerHeight": 760,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflow": false
+      },
+      "390": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflow": false
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "innerHeight": 960,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425,
+        "overflow": false
+      },
+      "book": 16,
+      "test": 1,
+      "url": "http://localhost:4175/tests/cambridge-16-gt/test-1.html?mode=reading",
+      "seeded": {
+        "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:2\":[[279,289,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+        "term": "diplomatic",
+        "owner": "0:2"
+      },
+      "initial": {
+        "title": "G Study Room · Cambridge IELTS 16 · Test 1",
+        "localStorage": true,
+        "overflow": false
+      },
+      "translated": {
+        "term": "diplomatic",
+        "progress": "已保存 1 词 · 已翻译 1/1",
+        "rowText": "Krishnan\nn.pr. 专名、名称\n我的备注\n×\ndiplomatic\nadj. 性质或特征、描述文中对象的性质\n我的备注\n×",
+        "rows": 2,
+        "contexts": [
+          "",
+          ""
+        ],
+        "historyLength": 0,
+        "historyButtons": [
+          "history-button",
+          "merge-history"
+        ],
+        "vocabulary": true
+      },
+      "switched": {
+        "before": "Helping pupils to choose optional subjects when they're aged 14-15: what some pu",
+        "controls": 7
+      },
+      "afterSwitch": {
+        "passage": "It's almost time for the next Ripton Festival!As usual, the festival will be hel",
+        "overflow": false
+      },
+      "contextExpected": false,
+      "contextPresent": false,
+      "notRegistered": false,
+      "errors": [],
+      "networkErrors": []
+    },
+    {
+      "320": {
+        "innerWidth": 320,
+        "innerHeight": 760,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflow": false
+      },
+      "390": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflow": false
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "innerHeight": 960,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425,
+        "overflow": false
+      },
+      "book": 16,
+      "test": 4,
+      "url": "http://localhost:4175/tests/cambridge-16-gt/test-4.html?mode=reading",
+      "seeded": {
+        "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:title\":[[9,15,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+        "term": "hiking",
+        "owner": "0:title"
+      },
+      "initial": {
+        "title": "G Study Room · Cambridge IELTS 16 · Test 4",
+        "localStorage": true,
+        "overflow": false
+      },
+      "translated": {
+        "term": "hiking",
+        "progress": "已保存 1 词 · 已翻译 1/1",
+        "rowText": "hiking\nv. 动作或状态、表示文中相关的动作或状态\n我的备注\n×\nWhether\nn. 是否、不确定是否不能改成已确认没有。\n我的备注\n×",
+        "rows": 2,
+        "contexts": [
+          "",
+          ""
+        ],
+        "historyLength": 0,
+        "historyButtons": [
+          "history-button",
+          "merge-history"
+        ],
+        "vocabulary": true
+      },
+      "switched": {
+        "before": "The best hiking bootsWhether you’re climbing a mountain or walking in the countr",
+        "controls": 7
+      },
+      "afterSwitch": {
+        "passage": "Beekeeping workshop at Elm FarmIf you've ever wanted to keep bees and have your ",
+        "overflow": false
+      },
+      "contextExpected": false,
+      "contextPresent": false,
+      "notRegistered": false,
+      "errors": [],
+      "networkErrors": []
+    },
+    {
+      "320": {
+        "innerWidth": 320,
+        "innerHeight": 760,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflow": false
+      },
+      "390": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflow": false
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "innerHeight": 960,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425,
+        "overflow": false
+      },
+      "book": 17,
+      "test": 1,
+      "url": "http://localhost:4175/tests/cambridge-17-gt/test-1.html?mode=reading",
+      "seeded": {
+        "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:0\":[[0,7,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+        "term": "Baggage",
+        "owner": "0:0"
+      },
+      "initial": {
+        "title": "G Study Room · Cambridge IELTS 17 · Test 1",
+        "localStorage": true,
+        "overflow": false
+      },
+      "translated": {
+        "term": "Baggage",
+        "progress": "已保存 1 词 · 已翻译 1/1",
+        "rowText": "Baggage\nn. 事物或概念、文中提到的对象或概念\n我的备注\n×",
+        "rows": 1,
+        "contexts": [
+          ""
+        ],
+        "historyLength": 0,
+        "historyButtons": [
+          "history-button",
+          "merge-history"
+        ],
+        "vocabulary": true
+      },
+      "switched": {
+        "before": "Arriving in Singapore by planeBaggage claimYou can refer to the flight informati",
+        "controls": 8
+      },
+      "afterSwitch": {
+        "passage": "Singapore AirportGoods and Services Tax (GST) reliefA 3% Goods and Services Tax ",
+        "overflow": false
+      },
+      "contextExpected": false,
+      "contextPresent": false,
+      "notRegistered": false,
+      "errors": [],
+      "networkErrors": []
+    },
+    {
+      "320": {
+        "innerWidth": 320,
+        "innerHeight": 760,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflow": false
+      },
+      "390": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflow": false
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "innerHeight": 960,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425,
+        "overflow": false
+      },
+      "book": 17,
+      "test": 4,
+      "url": "http://localhost:4175/tests/cambridge-17-gt/test-4.html?mode=reading",
+      "seeded": {
+        "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:2\":[[348,354,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+        "term": "animal",
+        "owner": "0:2"
+      },
+      "initial": {
+        "title": "G Study Room · Cambridge IELTS 17 · Test 4",
+        "localStorage": true,
+        "overflow": false
+      },
+      "translated": {
+        "term": "animal",
+        "progress": "已保存 1 词 · 已翻译 1/1",
+        "rowText": "Forest\nn. 事物或概念、文中提到的对象或概念\n我的备注\n×\nanimal\nadj. 性质或特征、描述文中对象的性质\n我的备注\n×",
+        "rows": 2,
+        "contexts": [
+          "",
+          ""
+        ],
+        "historyLength": 0,
+        "historyButtons": [
+          "history-button",
+          "merge-history"
+        ],
+        "vocabulary": true
+      },
+      "switched": {
+        "before": "Outdoor activities for all the familyA Perry Forest Our walks cater for all ages",
+        "controls": 7
+      },
+      "afterSwitch": {
+        "passage": "Hinchingbrooke School Sixth FormHinchingbrooke School consists of the lower scho",
+        "overflow": false
+      },
+      "contextExpected": false,
+      "contextPresent": false,
+      "notRegistered": false,
+      "errors": [],
+      "networkErrors": []
+    }
+  ],
+  "passed": true
+}

@@ -3,6 +3,7 @@ import { wordKey } from "../domain/notebook.js";
 import additionalCoverage from "./vocabulary-coverage.js";
 import test1Coverage from "./test1-coverage.js";
 import expandedVocabulary from "./expanded-vocabulary.js";
+import { lexicalVocabulary, lexicalCoverage } from "./lexical-vocabulary.js";
 
 // Curated examples by passage. Each row gives the part of speech, two
 // dictionary senses and the meaning in this particular article.
@@ -425,7 +426,8 @@ const providerKey = (value) => wordKey(value)
 function buildProviderIndex(tables) {
   const index = new Map();
   for (const table of tables) {
-    for (const [name, row] of Object.entries(table || {})) {
+    const entries = table instanceof Map ? table.entries() : Object.entries(table || {});
+    for (const [name, row] of entries) {
       const key = providerKey(name);
       if (key && !index.has(key)) index.set(key, row);
     }
@@ -451,27 +453,48 @@ const expandedIndexes = Object.fromEntries(Object.entries(expandedVocabulary).ma
     context: entry.context || "",
   })),
 ]));
+const lexicalIndexes = Object.fromEntries(Object.entries(lexicalVocabulary).map(([testKey, passages]) => [
+  testKey,
+  passages.map((entry) => ({
+    index: buildProviderIndex([entry.terms]),
+    context: entry.context || "",
+  })),
+]));
+const mergedIndexes = Object.fromEntries(Object.keys(lexicalIndexes).map((testKey) => [
+  testKey,
+  lexicalIndexes[testKey].map((lexical, passage) => {
+    const isTest2 = testKey === "cambridge-15-gt/test-2";
+    const expanded = expandedIndexes[testKey]?.[passage];
+    const base = (isTest2 ? test2Indexes : test1Indexes)[passage];
+    return {
+      index: buildProviderIndex([expanded?.index, base, lexical.index, common]),
+      context: expanded?.context || lexical.context || "",
+    };
+  }),
+]));
 
 export const sampleProvider = {
+  coverage: lexicalCoverage,
   supports: (testKey) => [
     "cambridge-15-gt/test-1", "cambridge-15-gt/test-2",
     ...Object.keys(expandedIndexes).filter((key) => !["cambridge-15-gt/test-1", "cambridge-15-gt/test-2"].includes(key)),
-  ].includes(testKey),
+  ].includes(testKey) || Object.hasOwn(lexicalIndexes, testKey),
   translate(text, { testKey, passage, block, source = "", start = 0 }) {
     const activeTestKey = testKey || "cambridge-15-gt/test-1";
     const key = providerKey(text);
     const isTest2 = activeTestKey === "cambridge-15-gt/test-2";
     const baseIndexes = (isTest2 ? test2Indexes : test1Indexes)[passage];
-    const expanded = !["cambridge-15-gt/test-1", "cambridge-15-gt/test-2"].includes(activeTestKey) ?
-      expandedIndexes[activeTestKey]?.[passage] : null;
-    const index = expanded?.index || baseIndexes;
+    const merged = mergedIndexes[activeTestKey]?.[passage];
+    const expanded = expandedIndexes[activeTestKey]?.[passage] || null;
+    const lexical = lexicalIndexes[activeTestKey]?.[passage] || null;
+    const index = merged?.index || expanded?.index || lexical?.index || baseIndexes;
     if (!index) return null;
     // A legacy saved highlight can end inside a proper name. Keep that
     // selection usable by resolving the known prefix to its canonical row.
     const aliases = isTest2 && passage === 0 ? { harv: "harvey's" } : {};
     const lookupKey = aliases[key] || key;
     let row = index.get(lookupKey) || commonIndex.get(lookupKey);
-    let expandedContext = expanded?.context || "";
+    let expandedContext = merged?.context || expanded?.context || lexical?.context || "";
     if (!row) return null;
     const after = source.slice(start + text.length);
     if (passage === 4 && key === "take" && block === "question")
@@ -499,10 +522,14 @@ export const sampleProvider = {
       row = ["v.", "退还", "偿付", "把货款退回到买家的账户"];
     if (passage === 3 && key === "claim" && ["16", "17"].includes(block))
       row = ["n.", "申请", "索赔", "生育津贴申请"];
+    const lexicalRow = lexical?.index.get(lookupKey);
+    const sourceTag = row[4] || (row === lexicalRow ? lexicalRow?.[4] : "verified-local");
     const [pos, first, second, context] = row;
     const resolvedContext = activeTestKey.startsWith("cambridge-15-gt/") ? (context || expandedContext) : "";
-    return resolvedContext ?
+    const result = resolvedContext ?
       { pos, meanings: [first, second], context: resolvedContext } :
       { pos, meanings: [first, second] };
+    if (sourceTag) result.source = sourceTag;
+    return result;
   },
 };

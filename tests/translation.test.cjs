@@ -259,7 +259,7 @@ test("review references are exact passage and question excerpts for all 40 quest
   assert.deepEqual(ids, Array.from({ length: 40 }, (_, i) => i + 1));
 });
 
-test("15T1 rendered vocabulary coverage lists only known gaps, without inventing senses", async (t) => {
+test("15T1 rendered vocabulary coverage resolves every lexical token locally", async (t) => {
   const x = await setup(t);
   const { sampleProvider } = await import("../frontend/data/sample-translations.js");
   const { validTranslation } = await import("../frontend/domain/translation.js");
@@ -273,15 +273,7 @@ test("15T1 rendered vocabulary coverage lists only known gaps, without inventing
         seen[group.passage].add(word);
     }
   }
-  const gaps = [
-    [],
-    ["ezy", "b", "c", "d", "vpn", "e"],
-    ["zealand"],
-    ["mai"],
-    ["sacramento", "james", "wilson", "marshall", "coloma", "john", "sutter", "marshall's",
-      "guadalupe", "hidalgo", "b", "san", "francisco", "sam", "brannan", "sutter's",
-      "c", "sandwich", "d", "e", "isaac", "humphrey", "f", "g"],
-  ];
+  const gaps = [[], [], [], [], []];
   for (const [passage, words] of seen.entries()) {
     const missing = [...words].filter(word =>
       !validTranslation(sampleProvider.translate(word, { passage })));

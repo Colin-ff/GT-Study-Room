@@ -1,0 +1,45 @@
+{
+  "book": 15,
+  "test": 1,
+  "url": "http://localhost:4175/tests/cambridge-15-gt/test-1.html?mode=reading",
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 15 · Test 1",
+    "hasOpen": true,
+    "overflow": false
+  },
+  "checks": {
+    "pairsTab": true,
+    "rows": [
+      "Q1\nleft with your neighbour → left with a neighbour\nParagraph A · Q1 · reviewed bank wording",
+      "Q2\ndoesn’t turn up → non-delivered item\nParagraph A · Q2 · reviewed bank wording",
+      "Q3\ndon’t receive the item → the item fails to arrive\nParagraph A · Q3 · reviewed bank wording",
+      "Q4\nwithin 120 days → a time limit\nParagraph A · Q4 · reviewed bank wording",
+      "Q5\npaid by credit card → a credit card payment\nParagraph A · Q5 · reviewed bank wording",
+      "Q6\nPayPal’s online resolution centre → PayPal’s online resolution centre\n原词定位，文中未评价效率或口碑"
+    ],
+    "text": "同义替换 · 原文 → 题目\nQ1\nleft with your neighbour → left with a neighbour\nParagraph A · Q1 · reviewed bank wording\nQ2\ndoesn’t turn up → non-delivered item\nParagraph A · Q2 · reviewed bank wording\nQ3\ndon’t receive the item → the item fails to arrive\nParagraph A · Q3 · reviewed bank wording\nQ4\nwithin 120 days → a time limit\nParagraph A · Q4 · reviewed bank wording\nQ5\npaid by credit card → a credit card payment\nParagraph A · Q5 · reviewed bank wording\nQ6\nPayPal’s online resolution centre → PayPal’s online resolution centre\n原词定位，文中未评价效率或口碑\n保存同义替换",
+    "overflow": false
+  },
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "networkErrors": []
+}

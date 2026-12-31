@@ -1,0 +1,65 @@
+{
+  "320": {
+    "innerWidth": 320,
+    "innerHeight": 760,
+    "scrollWidth": 320,
+    "bodyScrollWidth": 320,
+    "overflow": false
+  },
+  "390": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "overflow": false
+  },
+  "1440": {
+    "innerWidth": 1440,
+    "innerHeight": 960,
+    "scrollWidth": 1425,
+    "bodyScrollWidth": 1425,
+    "overflow": false
+  },
+  "book": 15,
+  "test": 1,
+  "url": "http://localhost:4175/tests/cambridge-15-gt/test-1.html?mode=reading",
+  "seeded": {
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:title\":[[0,8,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+    "term": "Consumer",
+    "owner": "0:title"
+  },
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 15 · Test 1",
+    "localStorage": true,
+    "overflow": false
+  },
+  "translated": {
+    "term": "Consumer",
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rowText": "Consumer\nn. 消费者、使用者\n本文义 · 购买商品的顾客\n我的备注\n×\nsomething\npron. 某物、某事\n本文义 · 你订购的商品\n我的备注\n×",
+    "rows": 2,
+    "contexts": [
+      "购买商品的顾客",
+      "你订购的商品"
+    ],
+    "historyLength": 0,
+    "historyButtons": [
+      "history-button",
+      "merge-history"
+    ],
+    "vocabulary": true
+  },
+  "switched": {
+    "before": "Consumer adviceWhat to do if something you ordered hasn’t arrivedIf something yo",
+    "controls": 7
+  },
+  "afterSwitch": {
+    "passage": "Rice cookersWhat's the best rice cooker for you?A Ezy Rice Cooker This has a 1.8",
+    "overflow": false
+  },
+  "contextExpected": true,
+  "contextPresent": true,
+  "notRegistered": false,
+  "errors": [],
+  "networkErrors": []
+}

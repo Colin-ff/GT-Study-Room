@@ -1,0 +1,65 @@
+{
+  "320": {
+    "innerWidth": 320,
+    "innerHeight": 760,
+    "scrollWidth": 320,
+    "bodyScrollWidth": 320,
+    "overflow": false
+  },
+  "390": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "overflow": false
+  },
+  "1440": {
+    "innerWidth": 1440,
+    "innerHeight": 960,
+    "scrollWidth": 1425,
+    "bodyScrollWidth": 1425,
+    "overflow": false
+  },
+  "book": 16,
+  "test": 4,
+  "url": "http://localhost:4175/tests/cambridge-16-gt/test-4.html?mode=reading",
+  "seeded": {
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:title\":[[9,15,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+    "term": "hiking",
+    "owner": "0:title"
+  },
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 16 · Test 4",
+    "localStorage": true,
+    "overflow": false
+  },
+  "translated": {
+    "term": "hiking",
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rowText": "hiking\nv. 动作或状态、表示文中相关的动作或状态\n我的备注\n×\nWhether\nn. 是否、不确定是否不能改成已确认没有。\n我的备注\n×",
+    "rows": 2,
+    "contexts": [
+      "",
+      ""
+    ],
+    "historyLength": 0,
+    "historyButtons": [
+      "history-button",
+      "merge-history"
+    ],
+    "vocabulary": true
+  },
+  "switched": {
+    "before": "The best hiking bootsWhether you’re climbing a mountain or walking in the countr",
+    "controls": 7
+  },
+  "afterSwitch": {
+    "passage": "Beekeeping workshop at Elm FarmIf you've ever wanted to keep bees and have your ",
+    "overflow": false
+  },
+  "contextExpected": false,
+  "contextPresent": false,
+  "notRegistered": false,
+  "errors": [],
+  "networkErrors": []
+}

@@ -99,6 +99,35 @@ test('Cambridge 15 T3/T4 and Cambridge 16/17 review terms use the local indexed 
   }
 });
 
+test('Cambridge 15 T1-T4, 16 and 17 expose bounded paraphrase coverage per article', async () => {
+  const { reviewPairs, paraphraseCoverage, isSynonymPhrase } = await import('../frontend/data/reading-paraphrases.js');
+  const expected = [
+    ['cambridge-15-gt/test-1', 5], ['cambridge-15-gt/test-2', 5],
+    ['cambridge-15-gt/test-3', 5], ['cambridge-15-gt/test-4', 5],
+    ['cambridge-16-gt/test-1', 5], ['cambridge-16-gt/test-2', 5],
+    ['cambridge-16-gt/test-3', 5], ['cambridge-16-gt/test-4', 5],
+    ['cambridge-17-gt/test-1', 6], ['cambridge-17-gt/test-2', 5],
+    ['cambridge-17-gt/test-3', 5], ['cambridge-17-gt/test-4', 5],
+  ];
+  for (const [testKey, passageCount] of expected) {
+    assert.ok(paraphraseCoverage[testKey], `${testKey} coverage`);
+    assert.deepEqual(paraphraseCoverage[testKey].gaps, [], `${testKey} gaps`);
+    for (let passage = 0; passage < passageCount; passage++) {
+      const rows = reviewPairs(testKey, passage);
+      assert.ok(rows.length >= 4, `${testKey} passage ${passage} has too few rows`);
+      for (const row of rows) {
+        const [number, source, prompt, note, location] = row;
+        assert.ok(number, `${testKey} passage ${passage} question id`);
+        assert.equal(isSynonymPhrase(source), true, source);
+        assert.equal(isSynonymPhrase(prompt), true, prompt);
+        assert.equal(typeof note, 'string');
+        assert.equal(location?.paragraph, passage);
+        assert.equal(location?.question, number);
+      }
+    }
+  }
+});
+
 test('expanded provider article switching remains indexed for 10,000 lookups', async () => {
   const { sampleProvider } = await import('../frontend/data/sample-translations.js');
   const { default: expanded } = await import('../frontend/data/expanded-vocabulary.js');
@@ -115,4 +144,28 @@ test('expanded provider article switching remains indexed for 10,000 lookups', a
     assert.ok(sampleProvider.translate(text, { testKey, passage }));
   }
   assert.ok(performance.now() - started < 1000, 'expanded provider lookup exceeded 1s');
+});
+
+test('full Cambridge 15-17 lexical inventory is registered with source markers', async () => {
+  const { sampleProvider, } = await import('../frontend/data/sample-translations.js');
+  const { lexicalVocabulary, lexicalCoverage } = await import('../frontend/data/lexical-vocabulary.js');
+  const { validTranslation } = await import('../frontend/domain/translation.js');
+  let count = 0;
+  for (const [testKey, passages] of Object.entries(lexicalVocabulary)) {
+    assert.equal(sampleProvider.supports(testKey), true, testKey);
+    for (const [passage, entry] of passages.entries()) {
+      for (const [text, row] of Object.entries(entry.terms)) {
+        count++;
+        const translation = sampleProvider.translate(text, { testKey, passage });
+        assert.ok(validTranslation(translation), `${testKey} p${passage} ${text}`);
+        assert.ok(['verified-local', 'local-generated'].includes(translation.source), `${testKey} ${text} source`);
+        if (testKey.startsWith('cambridge-15-gt/')) assert.ok(translation.context, `${testKey} ${text} context`);
+        else assert.equal(Object.hasOwn(translation, 'context'), false, `${testKey} ${text} context`);
+      }
+    }
+  }
+  assert.equal(count, lexicalCoverage.totalRecords);
+  assert.equal(lexicalCoverage.pendingMissing, 0);
+  assert.equal(lexicalCoverage.skipped, 0);
+  assert.equal(lexicalCoverage.coverage, 1);
 });
