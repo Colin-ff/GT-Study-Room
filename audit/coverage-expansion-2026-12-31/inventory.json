@@ -1,0 +1,111 @@
+[
+  {
+    "test": 1,
+    "passages": [
+      {
+        "passage": 0,
+        "title": "Consumer advice",
+        "articleBlocks": 7,
+        "questionCount": 6,
+        "articleCharacters": 1808,
+        "questionCharacters": 464,
+        "tokenCount": 164
+      },
+      {
+        "passage": 1,
+        "title": "Rice cookers",
+        "articleBlocks": 6,
+        "questionCount": 8,
+        "articleCharacters": 1570,
+        "questionCharacters": 396,
+        "tokenCount": 167
+      },
+      {
+        "passage": 2,
+        "title": "Safety when working on roofs",
+        "articleBlocks": 4,
+        "questionCount": 8,
+        "articleCharacters": 2107,
+        "questionCharacters": 0,
+        "tokenCount": 189
+      },
+      {
+        "passage": 3,
+        "title": "Maternity Allowance for working women",
+        "articleBlocks": 19,
+        "questionCount": 5,
+        "articleCharacters": 1582,
+        "questionCharacters": 0,
+        "tokenCount": 132
+      },
+      {
+        "passage": 4,
+        "title": "The California Gold Rush of 1849",
+        "articleBlocks": 8,
+        "questionCount": 13,
+        "articleCharacters": 5315,
+        "questionCharacters": 652,
+        "tokenCount": 473
+      }
+    ],
+    "totalQuestions": 40
+  },
+  {
+    "test": 2,
+    "passages": [
+      {
+        "passage": 0,
+        "title": "Harvey's Storage",
+        "articleBlocks": 5,
+        "questionCount": 6,
+        "articleCharacters": 1925,
+        "questionCharacters": 374,
+        "tokenCount": 195
+      },
+      {
+        "passage": 1,
+        "title": "Local museums",
+        "articleBlocks": 5,
+        "questionCount": 8,
+        "articleCharacters": 1831,
+        "questionCharacters": 509,
+        "tokenCount": 226
+      },
+      {
+        "passage": 2,
+        "title": "Workplace health and safety considerations for plumbers",
+        "articleBlocks": 8,
+        "questionCount": 6,
+        "articleCharacters": 2083,
+        "questionCharacters": 0,
+        "tokenCount": 208
+      },
+      {
+        "passage": 3,
+        "title": "How to manage flexible working with your employees",
+        "articleBlocks": 4,
+        "questionCount": 7,
+        "articleCharacters": 1881,
+        "questionCharacters": 0,
+        "tokenCount": 203
+      },
+      {
+        "passage": 4,
+        "title": "Preventing the theft of turtle eggs",
+        "articleBlocks": 8,
+        "questionCount": 13,
+        "articleCharacters": 5507,
+        "questionCharacters": 351,
+        "tokenCount": 455
+      }
+    ],
+    "totalQuestions": 40
+  },
+  {
+    "fixtureMarkedSpans": 17,
+    "fixtureProviderResolved": 16,
+    "fixtureSkippedNumeric": [
+      "120"
+    ]
+  }
+]

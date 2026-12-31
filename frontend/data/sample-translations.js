@@ -1,6 +1,7 @@
 import { common, supplements } from "./reading-terms.js";
 import { wordKey } from "../domain/notebook.js";
 import additionalCoverage from "./vocabulary-coverage.js";
+import test1Coverage from "./test1-coverage.js";
 
 // Curated examples by passage. Each row gives the part of speech, two
 // dictionary senses and the meaning in this particular article.
@@ -416,25 +417,41 @@ const test2Coverage = [
   },
 ];
 
+const providerKey = (value) => wordKey(value)
+  .replaceAll("â€™", "'")
+  .replace(/[‘’‚‛′]/g, "'");
+
+function buildProviderIndex(tables) {
+  const index = new Map();
+  for (const table of tables) {
+    for (const [name, row] of Object.entries(table || {})) {
+      const key = providerKey(name);
+      if (key && !index.has(key)) index.set(key, row);
+    }
+  }
+  return index;
+}
+
+const commonIndex = buildProviderIndex([common]);
+const test1Indexes = examples.map((table, passage) => buildProviderIndex([
+  supplements[passage], test1Coverage[passage], table, common,
+]));
+const test2Indexes = additionalCoverage.map((table, passage) => buildProviderIndex([
+  table, test2Polished[passage], test2Coverage[passage], common,
+]));
+
 export const sampleProvider = {
   supports: (testKey) => ["cambridge-15-gt/test-1", "cambridge-15-gt/test-2"].includes(testKey),
   translate(text, { testKey, passage, block, source = "", start = 0 }) {
-    const key = wordKey(text)
-      .replaceAll("â€™", "'")
-      .replace(/[‘’‚‛′]/g, "'");
+    const key = providerKey(text);
     const isTest2 = testKey === "cambridge-15-gt/test-2";
-    const table = isTest2 ? { ...(additionalCoverage[passage] || {}), ...(test2Polished[passage] || {}), ...(test2Coverage[passage] || {}) } : examples[passage];
-    if (!table) return null;
-    const rows = isTest2 ? [table, common] : [supplements[passage], table, common];
+    const index = (isTest2 ? test2Indexes : test1Indexes)[passage];
+    if (!index) return null;
     // A legacy saved highlight can end inside a proper name. Keep that
     // selection usable by resolving the known prefix to its canonical row.
     const aliases = isTest2 && passage === 0 ? { harv: "harvey's" } : {};
     const lookupKey = aliases[key] || key;
-    let row;
-    for (const candidate of rows) {
-      const match = Object.entries(candidate).find(([name]) => wordKey(name) === lookupKey);
-      if (match) { row = match[1]; break; }
-    }
+    let row = index.get(lookupKey) || commonIndex.get(lookupKey);
     if (!row) return null;
     const after = source.slice(start + text.length);
     if (passage === 4 && key === "take" && block === "question")

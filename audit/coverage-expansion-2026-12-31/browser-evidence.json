@@ -1,0 +1,352 @@
+[
+  {
+    "test": 1,
+    "passage": 0,
+    "phrase": "turn up",
+    "seeded": true,
+    "group": 0,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 2,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": 1,
+    "passage": 1,
+    "phrase": "tricky to grip",
+    "seeded": true,
+    "group": 1,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 1,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": 1,
+    "passage": 2,
+    "phrase": "before the work starts",
+    "seeded": true,
+    "group": 2,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 1,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": 1,
+    "passage": 3,
+    "phrase": "proof of your income",
+    "seeded": true,
+    "group": 3,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 1,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": 1,
+    "passage": 4,
+    "phrase": "set off a frenzy",
+    "seeded": true,
+    "group": 4,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 1,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": 2,
+    "passage": 0,
+    "phrase": "heavy-duty locks and keys",
+    "seeded": true,
+    "group": 0,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 2,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": 2,
+    "passage": 1,
+    "phrase": "traditional aspects",
+    "seeded": true,
+    "group": 1,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 1,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": 2,
+    "passage": 2,
+    "phrase": "Biohazard waste",
+    "seeded": true,
+    "group": 2,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 1,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": 2,
+    "passage": 3,
+    "phrase": "well-defined objectives",
+    "seeded": true,
+    "group": 3,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 1,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": 2,
+    "passage": 4,
+    "phrase": "eating sea turtle eggs",
+    "seeded": true,
+    "group": 4,
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": 1,
+    "menus": [
+      "黄色高亮",
+      "绿色高亮",
+      "全部高亮"
+    ],
+    "widths": [
+      {
+        "name": "1440",
+        "innerWidth": 1440,
+        "scrollWidth": 1425,
+        "bodyScrollWidth": 1425
+      },
+      {
+        "name": "390",
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      {
+        "name": "320",
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "bodyScrollWidth": 320
+      }
+    ],
+    "errors": []
+  }
+]
