@@ -1,0 +1,1613 @@
+{
+  "generatedAt": "2026-12-31",
+  "scope": "Local QA highlight fixtures and all Cambridge 15 T1/T2 review anchors. No online translation source was used.",
+  "markedSpans": [
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "0:1",
+      "color": "yellow",
+      "text": "chase",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "0:2",
+      "color": "yellow",
+      "text": "turn up",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "0:2",
+      "color": "yellow",
+      "text": "refuses",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "0:2",
+      "color": "yellow",
+      "text": "complaint",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "0:2",
+      "color": "yellow",
+      "text": "trade association",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "0:4",
+      "color": "green",
+      "text": "120",
+      "provider": false,
+      "status": "skipped-numeric"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "0:5",
+      "color": "green",
+      "text": "no time limit",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "0:6",
+      "color": "yellow",
+      "text": "dispute",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "q:0:q2:0",
+      "color": "yellow",
+      "text": "non-delivered item",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "q:0:q3:0",
+      "color": "yellow",
+      "text": "refund",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "q:0:q4:0",
+      "color": "yellow",
+      "text": "time limit",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "q:0:q4:0",
+      "color": "yellow",
+      "text": "chargeback",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "q:0:q5:0",
+      "color": "yellow",
+      "text": "more than £100",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "q:0:q6:0",
+      "color": "yellow",
+      "text": "reputation",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "block": "q:4:q28:2",
+      "color": "yellow",
+      "text": "expertise",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "block": "q:5:q36:0",
+      "color": "green",
+      "text": "shrinking revenue",
+      "provider": true,
+      "status": "provider"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "block": "q:6:instructions:7",
+      "color": "yellow",
+      "text": "laborious",
+      "provider": true,
+      "status": "provider"
+    }
+  ],
+  "reviewAnchors": [
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 1,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "left with your neighbour",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 1,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "left with a neighbour",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 2,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "doesn’t turn up",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 2,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "non-delivered item",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 3,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "don’t receive the item",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 3,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "the item fails to arrive",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 4,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "within 120 days",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 4,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "a time limit",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 5,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "paid by credit card",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 5,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "a credit card payment",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 6,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "PayPal’s online resolution centre",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "question": 6,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "PayPal’s online resolution centre",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 7,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "tricky to grip",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 7,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "hard to use",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 8,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "not spitting or boiling over",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 8,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "without making a mess",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 9,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "programmed to adjust the temperature",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 9,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "automatically switches setting",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 10,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "separate glass lid",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 10,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "removable top",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 11,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "range of ideas",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 11,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "selection of recipes",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 12,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "secure handle",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 12,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "handle at the top",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 13,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "exterior stays cool",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 13,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "outside of the cooker doesn’t get too hot",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 14,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "dishwasher safe",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 1,
+      "question": 14,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "put the pot in the dishwasher",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 15,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "more than 50 percent",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 15,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "over half",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 16,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "More injuries happen",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 16,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "the majority of falls occur",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 17,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "before the work starts",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 17,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "before the work begins",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 18,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "existing scaffolding",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 18,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "edge protection",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 19,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "minimise the likelihood",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 19,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "reduce the likelihood",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 20,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "short-duration",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 20,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "does not take a long time",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 21,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "trained and instructed",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 21,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "training should be provided",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 22,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "on a regular basis",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 2,
+      "question": 22,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "regular",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 23,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "a week",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 23,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "each week",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 24,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "qualify",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 24,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "be eligible",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 25,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "proof of your income",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 25,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "evidence of her income",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 26,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "proof of the baby’s due date",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 26,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "evidence of the due date",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 27,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "go back to work",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 3,
+      "question": 27,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "a return to work",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 28,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "into the ownership of the United States",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 28,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "under the control of the US",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 29,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "displaying a small bottle containing gold",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 29,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "physical evidence",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 30,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "shoulder different responsibilities",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 30,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "take on unexpected roles",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 31,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "trapping the smallest particles",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 31,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "design fault",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 32,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "seeking a Gold Rush fortune",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 32,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "ways of making money",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 33,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "average daily pay",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 33,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "poor compensation",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 34,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "set off a frenzy",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 34,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "convinced many",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 35,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "the population of the territory",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 35,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "pre-Gold Rush population",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 36,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "the total take declined gradually",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 36,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "shrinking revenue",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 37,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "swirl the mixture around",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 37,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "The pan was spun round",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 38,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "heavier",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 38,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "weighed more",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 39,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "big rocks were caught",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 39,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "Larger stones stuck",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 40,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "trap fine gold",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 4,
+      "question": 40,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "ensure no gold was washed out",
+      "provider": false
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 1,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "heavy-duty locks and keys",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 1,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "extra charge",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 2,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "storage capacity",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 2,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "share a storage unit",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 3,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "24-hour access",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 3,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "night-time",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 4,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "immediately outside",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 4,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "right next to",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 5,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "flexible hire periods",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 5,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "vacation periods",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 6,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "organising transport",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 0,
+      "question": 6,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "collect and deliver",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 7,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "traditional aspects",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 7,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "history of agriculture in the region",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 8,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "horse-drawn fire engines",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 8,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "putting out fires",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 9,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "railway boom",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 9,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "rise of one type of transport",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 10,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "explore the gardens",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 10,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "inside and outside",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 11,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "reproductions",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 11,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "copies",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 12,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "the manuscript",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 12,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "original work",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 13,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "conservation issues",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 13,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "environmental matters",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 14,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "bravery",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 1,
+      "question": 14,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "heroic achievement",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 15,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "Biohazard waste",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 15,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "mould",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 16,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "carbon-monoxide poisoning",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 16,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "carbon-monoxide",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 17,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "drowning",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 17,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "drowning",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 18,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "gloves",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 18,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "insulated gloves",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 19,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "tags",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 19,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "safety labels",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 20,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "disconnected",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 2,
+      "question": 20,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "switched off",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 21,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "well-defined objectives",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 21,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "clear objectives",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 22,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "end-of-the-day review",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 22,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "review of progress",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 23,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "shared calendar access",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 23,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "calendar",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 24,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "forms of collaboration",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 24,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "different types of collaboration",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 25,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "distraction",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 25,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "distraction",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 26,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "foster creativity",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 26,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "creativity",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 27,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "staff retention",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 3,
+      "question": 27,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "employee retention",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 28,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "eating sea turtle eggs",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 28,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "sea turtle eggs",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 29,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "millions of sea turtle eggs",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 29,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "poaching",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 30,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "armed guards",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 30,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "catching the poachers",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 31,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "high-tech sea turtle eggs",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 31,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "true to life",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 32,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "collection of eggs",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 32,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "collection of eggs",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 33,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "short but intensive investigation",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 33,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "longer-term follow-up",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 34,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "data deficient",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 34,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "flatback turtle",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 35,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "poaching of sea turtle nests",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 35,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "sea turtle eggs in Nicaragua",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 36,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "drop an egg in the dark",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 36,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "fake-egg drop",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 37,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "massive deployment",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 37,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "large number of fake eggs",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 38,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "quite flexible",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 38,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "flexible",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 39,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "land turtle eggs",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 39,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "California land turtles",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 40,
+      "kind": "review-anchor",
+      "side": "source",
+      "text": "a plastic ball",
+      "provider": true
+    },
+    {
+      "testKey": "cambridge-15-gt/test-2",
+      "passage": 4,
+      "question": 40,
+      "kind": "review-anchor",
+      "side": "paraphrase",
+      "text": "GPS ball",
+      "provider": true
+    }
+  ],
+  "unregistered": [],
+  "numericSkipped": [
+    {
+      "testKey": "cambridge-15-gt/test-1",
+      "passage": 0,
+      "block": "0:4",
+      "color": "green",
+      "text": "120",
+      "provider": false,
+      "status": "skipped-numeric"
+    }
+  ]
+}

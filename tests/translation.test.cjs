@@ -288,3 +288,27 @@ test("15T1 rendered vocabulary coverage lists only known gaps, without inventing
     assert.deepEqual(missing, gaps[passage]);
   }
 });
+
+test("15T2 highlighted words and phrases resolve through the local provider", async () => {
+  const { sampleProvider } = await import("../frontend/data/sample-translations.js");
+  const { validTranslation } = await import("../frontend/domain/translation.js");
+  const article = require("../bank/cambridge-15-gt/test-2.json").passages[0];
+  const terms = [
+    [0, "Harvey's"], [0, "Harv"], [0, "client"], [0, "clients"],
+    [0, "lorries"], [0, "de-cluttering"], [0, "cluttering"],
+    [0, "decorated"], [0, "no-nonsense"], [0, "nonsense"],
+    [0, "competitive"], [0, "no-nonsense competitive pricing"],
+    [0, "organising"], [0, "organising transport"], [0, "van"],
+    [0, "vehicle"], [1, "horse-drawn fire engines"],
+    [2, "carbon-monoxide poisoning"], [3, "flexible working"],
+    [4, "sea turtle eggs"],
+  ];
+  const missing = terms.filter(([passage, text]) => !validTranslation(sampleProvider.translate(
+    text,
+    { testKey: "cambridge-15-gt/test-2", passage, block: "0", source: article.blocks[0] },
+  )));
+  assert.deepEqual(missing, []);
+  assert.equal(sampleProvider.translate("Harv", {
+    testKey: "cambridge-15-gt/test-2", passage: 0, block: "0", source: article.title,
+  }).context, "文章标题中的仓储公司名称");
+});

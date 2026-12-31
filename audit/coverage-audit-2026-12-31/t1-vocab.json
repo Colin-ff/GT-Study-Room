@@ -1,0 +1,42 @@
+{
+  "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-1?mode=reading",
+  "panel": true,
+  "panelText": "Vocabulary\n一键翻译 ▾\nClose\n\nVocabulary · Consumer advice\n\n单词与短语\n同义替换\n+ 加词\n\n2 entries\n\nConsumer\nn. 消费者、用户\n本文义 · 购买商品的顾客\n我的备注\n×\nYou\npron. 你、你们\n本文义 · 指阅读建议的消费者\n我的备注\n×",
+  "rows": [
+    {
+      "i": 0,
+      "text": "Consumern.  消费者、用户\n本文义 · 购买商品的顾客我的备注×",
+      "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">Consumer</div><div class=\"vocab-definition\">n.  消费者、用户\n本文义 · 购买商品的顾客</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for Consumer\" style=\"height: 58px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove Consumer\">×</button></article>"
+    },
+    {
+      "i": 1,
+      "text": "Youpron.  你、你们\n本文义 · 指阅读建议的消费者我的备注×",
+      "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">You</div><div class=\"vocab-definition\">pron.  你、你们\n本文义 · 指阅读建议的消费者</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for You\" style=\"height: 58px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove You\">×</button></article>"
+    }
+  ],
+  "pairs": [
+    "Q1left with your neighbour → left with a neighbour",
+    "Q2doesn’t turn up → non-delivered item",
+    "Q3don’t receive the item → the item fails to arrive",
+    "Q4within 120 days → a time limit",
+    "Q5paid by credit card → a credit card payment",
+    "Q6PayPal’s online resolution centre → PayPal’s online resolution centre原词定位，文中未评价效率或口碑",
+    "自定义manual source → manual prompt"
+  ],
+  "buttons": [
+    {
+      "text": "黄色高亮",
+      "disabled": false
+    },
+    {
+      "text": "绿色高亮",
+      "disabled": false
+    },
+    {
+      "text": "全部高亮",
+      "disabled": false
+    }
+  ],
+  "scrollWidth": 731,
+  "innerWidth": 746
+}

@@ -1,0 +1,47 @@
+{
+  "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-2?mode=reading",
+  "panel": true,
+  "panelText": "Vocabulary\n一键翻译 ▾\nClose\n\nVocabulary · Harvey's Storage\n\n单词与短语\n同义替换\n+ 加词\n\n3 entries\n\nHarvey's\n我的备注\n×\nThe\nart. 该、这些\n本文义 · 特指上下文中的人或事物\n我的备注\n×\nConsumer\nn. 消费者、用户\n本文义 · 购买商品的顾客\n我的备注\n×",
+  "rows": [
+    {
+      "i": 0,
+      "text": "Harvey's我的备注×",
+      "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">Harvey's</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for Harvey's\" style=\"height: 58px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove Harvey's\">×</button></article>"
+    },
+    {
+      "i": 1,
+      "text": "Theart.  该、这些\n本文义 · 特指上下文中的人或事物我的备注×",
+      "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">The</div><div class=\"vocab-definition\">art.  该、这些\n本文义 · 特指上下文中的人或事物</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for The\" style=\"height: 71px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove The\">×</button></article>"
+    },
+    {
+      "i": 2,
+      "text": "Consumern.  消费者、用户\n本文义 · 购买商品的顾客我的备注×",
+      "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">Consumer</div><div class=\"vocab-definition\">n.  消费者、用户\n本文义 · 购买商品的顾客</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for Consumer\" style=\"height: 58px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove Consumer\">×</button></article>"
+    }
+  ],
+  "pairs": [
+    "Q1heavy-duty locks and keys → extra charge",
+    "Q2storage capacity → share a storage unit",
+    "Q324-hour access → night-time",
+    "Q4immediately outside → right next to",
+    "Q5flexible hire periods → vacation periods",
+    "Q6organising transport → collect and deliver",
+    "自定义manual source → manual prompt"
+  ],
+  "buttons": [
+    {
+      "text": "黄色高亮",
+      "disabled": false
+    },
+    {
+      "text": "绿色高亮",
+      "disabled": false
+    },
+    {
+      "text": "全部高亮",
+      "disabled": false
+    }
+  ],
+  "scrollWidth": 731,
+  "innerWidth": 746
+}

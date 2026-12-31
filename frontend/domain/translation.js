@@ -39,7 +39,8 @@ export function markedTerms(sources, highlights, color, skipped = []) {
 
 export function validTranslation(value) {
   const nonempty = (s) => typeof s === "string" && s.trim().length > 0;
-  return Boolean(value && nonempty(value.pos) && nonempty(value.context) &&
+  return Boolean(value && nonempty(value.pos) &&
     Array.isArray(value.meanings) && [2, 3].includes(value.meanings.length) &&
-    value.meanings.every(nonempty));
+    value.meanings.every(nonempty) &&
+    (value.context == null || nonempty(value.context)));
 }

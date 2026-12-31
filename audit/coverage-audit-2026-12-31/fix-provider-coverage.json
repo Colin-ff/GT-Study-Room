@@ -1,0 +1,26 @@
+﻿{
+  "scope": "Cambridge 15 GT Test 1 and Test 2 local provider fix",
+  "testKey": "cambridge-15-gt/test-2",
+  "anchors": [
+    {"text":"Harvey's","passage":0,"status":"resolved"},
+    {"text":"Harv","passage":0,"status":"resolved via alias Harvey's"},
+    {"text":"client","passage":0,"status":"resolved"},
+    {"text":"clients","passage":0,"status":"resolved"},
+    {"text":"lorries","passage":0,"status":"resolved"},
+    {"text":"de-cluttering","passage":0,"status":"resolved"},
+    {"text":"cluttering","passage":0,"status":"resolved as hyphen-substring"},
+    {"text":"decorated","passage":0,"status":"resolved"},
+    {"text":"no-nonsense","passage":0,"status":"resolved"},
+    {"text":"nonsense","passage":0,"status":"resolved as hyphen-substring"},
+    {"text":"competitive","passage":0,"status":"resolved"},
+    {"text":"no-nonsense competitive pricing","passage":0,"status":"resolved"},
+    {"text":"organising","passage":0,"status":"resolved"},
+    {"text":"organising transport","passage":0,"status":"resolved"},
+    {"text":"van","passage":0,"status":"resolved"},
+    {"text":"vehicle","passage":0,"status":"resolved in Q4"}
+  ],
+  "resolved": 16,
+  "unregistered": [],
+  "skipped": [],
+  "notes": "The existing live v35 audit remains historical evidence for release 22ea89a5. This fix is local and has not been merged or published."
+}

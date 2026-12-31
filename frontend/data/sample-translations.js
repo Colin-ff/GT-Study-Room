@@ -1,6 +1,8 @@
 import { common, supplements } from "./reading-terms.js";
 import { wordKey } from "../domain/notebook.js";
 import additionalCoverage from "./vocabulary-coverage.js";
+import test1Coverage from "./test1-coverage.js";
+import expandedVocabulary from "./expanded-vocabulary.js";
 
 // Curated examples by passage. Each row gives the part of speech, two
 // dictionary senses and the meaning in this particular article.
@@ -348,6 +350,20 @@ const test2Polished = [
 const test2Coverage = [
   {
     "harvey's storage":["n.","公司","Harvey 的仓储服务","文章标题中的仓储公司名称"],
+    "harvey's":["n.","哈维的","属于哈维的","文章标题中的仓储公司名称"],
+    "client":["n.","客户","委托人","使用储物服务的客户"],
+    "clients":["n.","客户们","顾客","正在整理或装修房产的储物服务客户"],
+    "lorries":["n.","卡车","货车","停在储物单元外的货车"],
+    "de-cluttering":["v.","整理杂物","清理杂乱","客户整理家中物品而使用储物服务"],
+    "cluttering":["v.","使杂乱","堆满杂物","de-cluttering 中表示清理杂物"],
+    "decorated":["adj.","装饰的","装修的","客户房产正在装修"],
+    "no-nonsense":["adj.","直截了当的","不含糊的","定价简单透明且没有隐藏费用"],
+    "nonsense":["n.","胡说","无意义的话","no-nonsense pricing 中表示不含糊的定价"],
+    "competitive":["adj.","有竞争力的","价格合理的","储物单元费率具有竞争力"],
+    "no-nonsense competitive pricing":["n.","透明且有竞争力的定价","实惠的定价","学生储物服务没有隐藏费用的定价"],
+    "organising":["v.","组织","安排","客户负责安排运输"],
+    van:["n.","厢式货车","面包车","可推荐的当地货车和司机租赁公司"],
+    vehicle:["n.","车辆","交通工具","题目中开车到储物单元旁的车辆"],
     "heavy-duty locks and keys":["n.","重型锁和钥匙","坚固的锁具","公司随储物单元提供的锁和钥匙"],
     "share a storage unit":["v.","共享储物单元","共用仓位","题目中关于与他人共用仓位的说法"],
     customer:["n.","\u5ba2\u6237","\u6d88\u8d39\u8005","\u4f7f\u7528\u4ed3\u50a8\u670d\u52a1\u7684\u4eba"],
@@ -402,19 +418,60 @@ const test2Coverage = [
   },
 ];
 
-export const sampleProvider = {
-  supports: (testKey) => ["cambridge-15-gt/test-1", "cambridge-15-gt/test-2"].includes(testKey),
-  translate(text, { testKey, passage, block, source = "", start = 0 }) {
-    const key = wordKey(text).replaceAll("’", "'");
-    const isTest2 = testKey === "cambridge-15-gt/test-2";
-    const table = isTest2 ? { ...(additionalCoverage[passage] || {}), ...(test2Polished[passage] || {}), ...(test2Coverage[passage] || {}) } : examples[passage];
-    if (!table) return null;
-    const rows = isTest2 ? [table, common] : [supplements[passage], table, common];
-    let row;
-    for (const candidate of rows) {
-      const match = Object.entries(candidate).find(([name]) => wordKey(name) === key);
-      if (match) { row = match[1]; break; }
+const providerKey = (value) => wordKey(value)
+  .replaceAll("â€™", "'")
+  .replace(/[‘’‚‛′]/g, "'");
+
+function buildProviderIndex(tables) {
+  const index = new Map();
+  for (const table of tables) {
+    for (const [name, row] of Object.entries(table || {})) {
+      const key = providerKey(name);
+      if (key && !index.has(key)) index.set(key, row);
     }
+  }
+  return index;
+}
+
+const commonIndex = buildProviderIndex([common]);
+const test1Indexes = examples.map((table, passage) => buildProviderIndex([
+  supplements[passage], test1Coverage[passage], table, common,
+]));
+const test2Indexes = additionalCoverage.map((table, passage) => buildProviderIndex([
+  table, test2Polished[passage], test2Coverage[passage], common,
+]));
+
+// The later Cambridge books are sourced from the local review JSON archive.
+// Keep one precompiled index per test/passage so lookup does not scan the
+// complete bank on every selection. Context is attached only for Cambridge 15.
+const expandedIndexes = Object.fromEntries(Object.entries(expandedVocabulary).map(([testKey, passages]) => [
+  testKey,
+  passages.map((entry) => ({
+    index: buildProviderIndex([entry.terms, common]),
+    context: entry.context || "",
+  })),
+]));
+
+export const sampleProvider = {
+  supports: (testKey) => [
+    "cambridge-15-gt/test-1", "cambridge-15-gt/test-2",
+    ...Object.keys(expandedIndexes).filter((key) => !["cambridge-15-gt/test-1", "cambridge-15-gt/test-2"].includes(key)),
+  ].includes(testKey),
+  translate(text, { testKey, passage, block, source = "", start = 0 }) {
+    const activeTestKey = testKey || "cambridge-15-gt/test-1";
+    const key = providerKey(text);
+    const isTest2 = activeTestKey === "cambridge-15-gt/test-2";
+    const baseIndexes = (isTest2 ? test2Indexes : test1Indexes)[passage];
+    const expanded = !["cambridge-15-gt/test-1", "cambridge-15-gt/test-2"].includes(activeTestKey) ?
+      expandedIndexes[activeTestKey]?.[passage] : null;
+    const index = expanded?.index || baseIndexes;
+    if (!index) return null;
+    // A legacy saved highlight can end inside a proper name. Keep that
+    // selection usable by resolving the known prefix to its canonical row.
+    const aliases = isTest2 && passage === 0 ? { harv: "harvey's" } : {};
+    const lookupKey = aliases[key] || key;
+    let row = index.get(lookupKey) || commonIndex.get(lookupKey);
+    let expandedContext = expanded?.context || "";
     if (!row) return null;
     const after = source.slice(start + text.length);
     if (passage === 4 && key === "take" && block === "question")
@@ -443,6 +500,9 @@ export const sampleProvider = {
     if (passage === 3 && key === "claim" && ["16", "17"].includes(block))
       row = ["n.", "申请", "索赔", "生育津贴申请"];
     const [pos, first, second, context] = row;
-    return { pos, meanings: [first, second], context };
+    const resolvedContext = activeTestKey.startsWith("cambridge-15-gt/") ? (context || expandedContext) : "";
+    return resolvedContext ?
+      { pos, meanings: [first, second], context: resolvedContext } :
+      { pos, meanings: [first, second] };
   },
 };
