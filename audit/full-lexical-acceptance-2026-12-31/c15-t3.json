@@ -1,0 +1,65 @@
+{
+  "320": {
+    "innerWidth": 320,
+    "innerHeight": 760,
+    "scrollWidth": 320,
+    "bodyScrollWidth": 320,
+    "overflow": false
+  },
+  "390": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "overflow": false
+  },
+  "1440": {
+    "innerWidth": 1440,
+    "innerHeight": 960,
+    "scrollWidth": 1425,
+    "bodyScrollWidth": 1425,
+    "overflow": false
+  },
+  "book": 15,
+  "test": 3,
+  "url": "http://localhost:4175/tests/cambridge-15-gt/test-3.html?mode=reading",
+  "seeded": {
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:1\":[[54,64,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+    "term": "coursework",
+    "owner": "0:1"
+  },
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 15 · Test 3",
+    "localStorage": true,
+    "overflow": false
+  },
+  "translated": {
+    "term": "coursework",
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rowText": "Fashion\nn. 事物或概念、文中提到的对象或概念\n本文义 · 本文语境：Young Fashion Designer UK competition（本地生成词义）\n我的备注\n×\ncoursework\nn. 课程作业、课程作品。\n本文义 · 设计比赛主要接受现有课程作品。文章介绍提交材料、入围、展位布置、评审与奖项。区分允许的做法、强制要求和是否影响评奖。\n我的备注\n×",
+    "rows": 2,
+    "contexts": [
+      "本文语境：Young Fashion Designer UK competition（本地生成词义）",
+      "设计比赛主要接受现有课程作品。文章介绍提交材料、入围、展位布置、评审与奖项。区分允许的做法、强制要求和是否影响评奖。"
+    ],
+    "historyLength": 0,
+    "historyButtons": [
+      "history-button",
+      "merge-history"
+    ],
+    "vocabulary": true
+  },
+  "switched": {
+    "before": "Young Fashion Designer UK competitionYoung Fashion Designer UK is an exciting na",
+    "controls": 7
+  },
+  "afterSwitch": {
+    "passage": "Which keyboard should you buy?It's worth remembering that a bad keyboard can sig",
+    "overflow": false
+  },
+  "contextExpected": true,
+  "contextPresent": true,
+  "notRegistered": false,
+  "errors": [],
+  "networkErrors": []
+}
