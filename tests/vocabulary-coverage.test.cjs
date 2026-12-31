@@ -99,6 +99,35 @@ test('Cambridge 15 T3/T4 and Cambridge 16/17 review terms use the local indexed 
   }
 });
 
+test('Cambridge 15 T1-T4, 16 and 17 expose bounded paraphrase coverage per article', async () => {
+  const { reviewPairs, paraphraseCoverage, isSynonymPhrase } = await import('../frontend/data/reading-paraphrases.js');
+  const expected = [
+    ['cambridge-15-gt/test-1', 5], ['cambridge-15-gt/test-2', 5],
+    ['cambridge-15-gt/test-3', 5], ['cambridge-15-gt/test-4', 5],
+    ['cambridge-16-gt/test-1', 5], ['cambridge-16-gt/test-2', 5],
+    ['cambridge-16-gt/test-3', 5], ['cambridge-16-gt/test-4', 5],
+    ['cambridge-17-gt/test-1', 6], ['cambridge-17-gt/test-2', 5],
+    ['cambridge-17-gt/test-3', 5], ['cambridge-17-gt/test-4', 5],
+  ];
+  for (const [testKey, passageCount] of expected) {
+    assert.ok(paraphraseCoverage[testKey], `${testKey} coverage`);
+    assert.deepEqual(paraphraseCoverage[testKey].gaps, [], `${testKey} gaps`);
+    for (let passage = 0; passage < passageCount; passage++) {
+      const rows = reviewPairs(testKey, passage);
+      assert.ok(rows.length >= 4, `${testKey} passage ${passage} has too few rows`);
+      for (const row of rows) {
+        const [number, source, prompt, note, location] = row;
+        assert.ok(number, `${testKey} passage ${passage} question id`);
+        assert.equal(isSynonymPhrase(source), true, source);
+        assert.equal(isSynonymPhrase(prompt), true, prompt);
+        assert.equal(typeof note, 'string');
+        assert.equal(location?.paragraph, passage);
+        assert.equal(location?.question, number);
+      }
+    }
+  }
+});
+
 test('expanded provider article switching remains indexed for 10,000 lookups', async () => {
   const { sampleProvider } = await import('../frontend/data/sample-translations.js');
   const { default: expanded } = await import('../frontend/data/expanded-vocabulary.js');
