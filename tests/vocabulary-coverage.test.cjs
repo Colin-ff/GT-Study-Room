@@ -75,3 +75,44 @@ test('indexed provider lookup stays bounded after loading both Cambridge books',
   }
   assert.ok(performance.now() - started < 1000, 'provider lookup exceeded 1s for 10,000 indexed calls');
 });
+
+test('Cambridge 15 T3/T4 and Cambridge 16/17 review terms use the local indexed provider', async () => {
+  const { sampleProvider } = await import('../frontend/data/sample-translations.js');
+  const { validTranslation } = await import('../frontend/domain/translation.js');
+  const { default: expanded } = await import('../frontend/data/expanded-vocabulary.js');
+  for (const [book, tests] of [[15, [3, 4]], [16, [1, 2, 3, 4]], [17, [1, 2, 3, 4]]]) {
+    for (const testNumber of tests) {
+      const testKey = `cambridge-${book}-gt/test-${testNumber}`;
+      assert.equal(sampleProvider.supports(testKey), true, testKey);
+      assert.equal(expanded[testKey].length, book === 17 && testNumber === 1 ? 6 : 5);
+      for (const [passage, entry] of expanded[testKey].entries()) {
+        const terms = Object.entries(entry.terms);
+        assert.ok(terms.length > 0, `${testKey} passage ${passage} has no review terms`);
+        for (const [text] of terms) {
+          const translation = sampleProvider.translate(text, { testKey, passage });
+          assert.ok(validTranslation(translation), `${testKey} p${passage} ${text}`);
+          if (book === 15) assert.ok(translation.context, `${testKey} p${passage} ${text} context`);
+          else assert.equal(Object.hasOwn(translation, 'context'), false, `${testKey} ${text} context should be omitted`);
+        }
+      }
+    }
+  }
+});
+
+test('expanded provider article switching remains indexed for 10,000 lookups', async () => {
+  const { sampleProvider } = await import('../frontend/data/sample-translations.js');
+  const { default: expanded } = await import('../frontend/data/expanded-vocabulary.js');
+  const terms = [];
+  for (const [testKey, passages] of Object.entries(expanded)) {
+    for (const [passage, entry] of passages.entries()) {
+      const text = Object.keys(entry.terms)[0];
+      if (text) terms.push([testKey, passage, text]);
+    }
+  }
+  const started = performance.now();
+  for (let i = 0; i < 10000; i++) {
+    const [testKey, passage, text] = terms[i % terms.length];
+    assert.ok(sampleProvider.translate(text, { testKey, passage }));
+  }
+  assert.ok(performance.now() - started < 1000, 'expanded provider lookup exceeded 1s');
+});

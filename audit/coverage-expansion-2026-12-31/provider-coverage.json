@@ -1,0 +1,669 @@
+{
+  "generatedAt": "2026-12-31",
+  "source": "bank/reviews Cambridge 15-17",
+  "tests": [
+    {
+      "testKey": "cambridge-15-gt/test-3",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": true,
+          "termCount": 4,
+          "terms": [
+            "count towards",
+            "coursework",
+            "merits",
+            "shortlist"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": true,
+          "termCount": 5,
+          "terms": [
+            "ergonomic",
+            "familiarise yourself with",
+            "integrated stand",
+            "portable",
+            "spill-resistant"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": true,
+          "termCount": 5,
+          "terms": [
+            "abilities",
+            "flexible",
+            "potential",
+            "promotion",
+            "stimulating"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": true,
+          "termCount": 4,
+          "terms": [
+            "core activity",
+            "have a high opinion of yourself",
+            "induction programme",
+            "practice run"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": true,
+          "termCount": 8,
+          "terms": [
+            "barnacle goose",
+            "cues",
+            "efficient",
+            "endurance",
+            "hibernation",
+            "muscle mass",
+            "subjected to",
+            "whether"
+          ]
+        }
+      ],
+      "termCount": 26,
+      "status": "review-terms-resolved"
+    },
+    {
+      "testKey": "cambridge-15-gt/test-4",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": true,
+          "termCount": 4,
+          "terms": [
+            "ahead of schedule",
+            "crowdfunding",
+            "extension",
+            "under budget"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": true,
+          "termCount": 4,
+          "terms": [
+            "complement",
+            "cost-free",
+            "premises",
+            "staff members"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": true,
+          "termCount": 5,
+          "terms": [
+            "dehydrated",
+            "gossip",
+            "mobile",
+            "productivity",
+            "snacks"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": true,
+          "termCount": 5,
+          "terms": [
+            "added value",
+            "commitment",
+            "panel",
+            "potential",
+            "raise your profile"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": true,
+          "termCount": 8,
+          "terms": [
+            "biting",
+            "extraordinary",
+            "fairness",
+            "forgiveness",
+            "from scratch",
+            "moral compass",
+            "peer",
+            "submissive"
+          ]
+        }
+      ],
+      "termCount": 26,
+      "status": "review-terms-resolved"
+    },
+    {
+      "testKey": "cambridge-16-gt/test-1",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "diplomatic service",
+            "high spot",
+            "optional subject",
+            "push someone"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "amateur",
+            "barbecue",
+            "bench",
+            "craft fair"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "awkward posture",
+            "handling aids",
+            "load",
+            "repetitive bending"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "discreet",
+            "proactive",
+            "pros and cons",
+            "rudeness"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "conspicuous consumption",
+            "debt",
+            "refillable",
+            "seed money",
+            "stake"
+          ]
+        }
+      ],
+      "termCount": 21,
+      "status": "review-terms-resolved"
+    },
+    {
+      "testKey": "cambridge-16-gt/test-2",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "comply with",
+            "display home",
+            "licence",
+            "withdraw"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "bird’s eye view",
+            "bruise",
+            "choppy waters",
+            "harness"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "accounting",
+            "budget",
+            "diversity",
+            "partnership"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "contractor",
+            "inadequate",
+            "leaflet",
+            "responsibility"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "appreciative",
+            "apprenticeship",
+            "overseer",
+            "quarry",
+            "scribe"
+          ]
+        }
+      ],
+      "termCount": 21,
+      "status": "review-terms-resolved"
+    },
+    {
+      "testKey": "cambridge-16-gt/test-3",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "architecture",
+            "shore",
+            "take shelter",
+            "uneven"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "scarecrow",
+            "spectator",
+            "straw",
+            "venue"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "barista",
+            "bitter",
+            "clientele",
+            "extraction",
+            "filter"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "agenda",
+            "conflict",
+            "tension",
+            "volunteer"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": false,
+          "termCount": 6,
+          "terms": [
+            "accessory",
+            "aestheticise",
+            "exotic",
+            "feather",
+            "indispensable",
+            "methodology"
+          ]
+        }
+      ],
+      "termCount": 23,
+      "status": "review-terms-resolved"
+    },
+    {
+      "testKey": "cambridge-16-gt/test-4",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "ankle support",
+            "quick-drying",
+            "style conscious",
+            "waterproof",
+            "wear off"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "harvest honey",
+            "hive",
+            "non-refundable",
+            "queen"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "authentic",
+            "CV",
+            "highlight",
+            "insight",
+            "questionnaire"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "conversation starter",
+            "dress code",
+            "open mind",
+            "routine"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": false,
+          "termCount": 6,
+          "terms": [
+            "alias",
+            "aptitude",
+            "gate receipts",
+            "morale",
+            "prejudice",
+            "referee"
+          ]
+        }
+      ],
+      "termCount": 24,
+      "status": "review-terms-resolved"
+    },
+    {
+      "testKey": "cambridge-17-gt/test-1",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "baggage claim belt",
+            "in doubt",
+            "porter",
+            "transit hotel"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "deduct",
+            "handling fee",
+            "refund",
+            "relief"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "cemetery",
+            "landmark",
+            "retain",
+            "terminal"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "cliché",
+            "dull",
+            "personality",
+            "viewpoint"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "label",
+            "prioritise",
+            "retrieval",
+            "stationery"
+          ]
+        },
+        {
+          "passage": 5,
+          "contextIncluded": false,
+          "termCount": 6,
+          "terms": [
+            "firedamp",
+            "manpower",
+            "mesh screen",
+            "recognition",
+            "shaft",
+            "ventilation"
+          ]
+        }
+      ],
+      "termCount": 26,
+      "status": "review-terms-resolved"
+    },
+    {
+      "testKey": "cambridge-17-gt/test-2",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "letting",
+            "liaison officer",
+            "reference",
+            "tenant"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "legal requirement",
+            "obscured",
+            "rear",
+            "reflector",
+            "visibility"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "glare",
+            "humidity",
+            "partition",
+            "workload"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "cone",
+            "joint",
+            "portable ladder",
+            "tie",
+            "wedge"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": false,
+          "termCount": 6,
+          "terms": [
+            "caption",
+            "cushion",
+            "retain",
+            "scissors",
+            "trial and error",
+            "unorthodox"
+          ]
+        }
+      ],
+      "termCount": 24,
+      "status": "review-terms-resolved"
+    },
+    {
+      "testKey": "cambridge-17-gt/test-3",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "lead",
+            "shade",
+            "undergrowth",
+            "viewing platform"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "approachable",
+            "deposit",
+            "ex-tenant",
+            "hoover"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "appeal",
+            "grievance",
+            "mediation",
+            "senior"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "numeracy",
+            "operator",
+            "roadworthy",
+            "self-employed"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "cream of the crop",
+            "crown",
+            "dormancy",
+            "forced rhubarb",
+            "labour-intensive"
+          ]
+        }
+      ],
+      "termCount": 21,
+      "status": "review-terms-resolved"
+    },
+    {
+      "testKey": "cambridge-17-gt/test-4",
+      "passages": [
+        {
+          "passage": 0,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "animal tracks",
+            "astronomy",
+            "petting zoo",
+            "young"
+          ]
+        },
+        {
+          "passage": 1,
+          "contextIncluded": false,
+          "termCount": 4,
+          "terms": [
+            "external applicant",
+            "fortnight",
+            "sixth form",
+            "tutor"
+          ]
+        },
+        {
+          "passage": 2,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "anchor point",
+            "pedestrian",
+            "pulley",
+            "rope",
+            "wood chippings"
+          ]
+        },
+        {
+          "passage": 3,
+          "contextIncluded": false,
+          "termCount": 5,
+          "terms": [
+            "cost-effective",
+            "inconvenience",
+            "plumber",
+            "reinforcing steel",
+            "tradespeople"
+          ]
+        },
+        {
+          "passage": 4,
+          "contextIncluded": false,
+          "termCount": 6,
+          "terms": [
+            "biodiversity",
+            "compensation",
+            "coppicing",
+            "dormouse",
+            "hibernation",
+            "livestock"
+          ]
+        }
+      ],
+      "termCount": 24,
+      "status": "review-terms-resolved"
+    }
+  ]
+}

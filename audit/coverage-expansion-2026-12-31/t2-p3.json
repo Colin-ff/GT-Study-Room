@@ -1,11 +1,12 @@
 {
+  "book": 16,
   "test": 2,
   "passage": 3,
-  "phrase": "well-defined objectives",
+  "phrase": "contractor",
   "seeded": true,
   "group": 3,
   "progress": "已保存 1 词 · 已翻译 1/1",
-  "rows": 1,
+  "rows": 2,
   "menus": [
     "黄色高亮",
     "绿色高亮",

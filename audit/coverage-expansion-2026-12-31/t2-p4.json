@@ -1,10 +1,11 @@
 {
+  "book": 16,
   "test": 2,
   "passage": 4,
-  "phrase": "eating sea turtle eggs",
-  "seeded": true,
+  "phrase": "appreciative",
+  "seeded": false,
   "group": 4,
-  "progress": "已保存 1 词 · 已翻译 1/1",
+  "progress": "请先在本文或题目中标注相应颜色的文字。",
   "rows": 1,
   "menus": [
     "黄色高亮",
