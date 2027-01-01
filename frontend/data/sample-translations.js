@@ -478,7 +478,8 @@ export const sampleProvider = {
   supports: (testKey) => [
     "cambridge-15-gt/test-1", "cambridge-15-gt/test-2",
     ...Object.keys(expandedIndexes).filter((key) => !["cambridge-15-gt/test-1", "cambridge-15-gt/test-2"].includes(key)),
-  ].includes(testKey) || Object.hasOwn(lexicalIndexes, testKey),
+  ].includes(testKey) || Object.hasOwn(lexicalIndexes, testKey) ||
+    /^cambridge-(18|19|20)-gt\/test-[1-4]$/.test(testKey),
   translate(text, { testKey, passage, block, source = "", start = 0 }) {
     const activeTestKey = testKey || "cambridge-15-gt/test-1";
     const key = providerKey(text);

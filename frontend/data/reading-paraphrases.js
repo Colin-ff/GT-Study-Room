@@ -5511,7 +5511,14 @@ const expandedPairs = {
 };
 
 import { isSynonymPhrase } from "../domain/synonyms.js";
+import { generatedPairs } from "./generated-paraphrases-18-20.js";
+import { groundedPairs } from "./grounded-paraphrases.js";
 export { isSynonymPhrase };
+
+Object.assign(expandedPairs, generatedPairs);
+Object.assign(expandedPairs, Object.fromEntries(
+  Object.entries(groundedPairs).map(([key, passages]) => [key, passages.flat()]),
+));
 
 export function reviewPairs(testKey, passage) {
   if (testKey === "cambridge-15-gt/test-2")

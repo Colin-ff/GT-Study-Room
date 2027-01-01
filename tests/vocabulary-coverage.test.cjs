@@ -169,3 +169,58 @@ test('full Cambridge 15-17 lexical inventory is registered with source markers',
   assert.equal(lexicalCoverage.skipped, 0);
   assert.equal(lexicalCoverage.coverage, 1);
 });
+
+test('Cambridge 18-20 lexical inventory and synonym rows are complete', async () => {
+  const { sampleProvider } = await import('../frontend/data/sample-translations.js');
+  const { lexicalVocabulary, lexicalCoverage } = await import('../frontend/data/lexical-vocabulary.js');
+  const { reviewPairs, paraphraseCoverage, isSynonymPhrase } = await import('../frontend/data/reading-paraphrases.js');
+  const { validTranslation } = await import('../frontend/domain/translation.js');
+  let count = 0;
+  for (const book of [18, 19, 20]) for (let testNumber = 1; testNumber <= 4; testNumber++) {
+    const testKey = `cambridge-${book}-gt/test-${testNumber}`;
+    assert.equal(sampleProvider.supports(testKey), true, testKey);
+    assert.equal(lexicalVocabulary[testKey].length, 5, `${testKey} passages`);
+    assert.deepEqual(paraphraseCoverage[testKey].gaps, []);
+    for (let passage = 0; passage < 5; passage++) {
+      const pairs = reviewPairs(testKey, passage);
+      assert.ok(pairs.length >= 4, `${testKey} p${passage} synonym rows`);
+      for (const [number, source, prompt, note, location] of pairs) {
+        assert.ok(number);
+        assert.equal(isSynonymPhrase(source), true, source);
+        assert.equal(isSynonymPhrase(prompt), true, prompt);
+        assert.equal(location.paragraph, passage);
+        assert.equal(typeof note, 'string');
+        for (const text of [source, prompt]) {
+          const translation = sampleProvider.translate(text, { testKey, passage });
+          assert.ok(validTranslation(translation), `${testKey} p${passage} ${text}`);
+        }
+      }
+      for (const text of Object.keys(lexicalVocabulary[testKey][passage].terms)) {
+        count++;
+        assert.ok(validTranslation(sampleProvider.translate(text, { testKey, passage })), `${testKey} p${passage} ${text}`);
+      }
+    }
+  }
+  // sourceImage base64 payloads are deliberately excluded from the lexical
+  // inventory, so the clean bank/OCR token count is substantially smaller.
+  assert.ok(count > 20000, `expected full 18-20 inventory, got ${count}`);
+  assert.equal(lexicalCoverage.pendingMissing, 0);
+  assert.equal(lexicalCoverage.skipped, 0);
+  assert.equal(lexicalCoverage.coverage, 1);
+});
+
+test('Cambridge 18-20 provider remains indexed for 10,000 article switches', async () => {
+  const { sampleProvider } = await import('../frontend/data/sample-translations.js');
+  const { lexicalVocabulary } = await import('../frontend/data/lexical-vocabulary.js');
+  const terms = [];
+  for (const [testKey, passages] of Object.entries(lexicalVocabulary)) {
+    if (!/^cambridge-(18|19|20)-gt\//.test(testKey)) continue;
+    for (const [passage, entry] of passages.entries()) terms.push([testKey, passage, Object.keys(entry.terms)[0]]);
+  }
+  const started = performance.now();
+  for (let i = 0; i < 10000; i++) {
+    const [testKey, passage, text] = terms[i % terms.length];
+    assert.ok(sampleProvider.translate(text, { testKey, passage }));
+  }
+  assert.ok(performance.now() - started < 1000, '18-20 provider lookup exceeded 1s');
+});

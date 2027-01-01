@@ -4,9 +4,10 @@ import { fileURLToPath } from "node:url";
 import { common } from "../frontend/data/reading-terms.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const target = JSON.parse(fs.readFileSync(path.join(root, "audit/coverage-expansion-2026-12-31/target-missing-terms.json"), "utf8"));
+const targetPath = path.join(root, "audit/coverage-expansion-2026-12-31/target-missing-terms.json");
+const target = fs.existsSync(targetPath) ? JSON.parse(fs.readFileSync(targetPath, "utf8")) : { items: [] };
 const keys = [];
-for (const book of [15, 16, 17]) for (let test = 1; test <= 4; test++) keys.push(`cambridge-${book}-gt/test-${test}`);
+for (const book of [15, 16, 17, 18, 19, 20]) for (let test = 1; test <= 4; test++) keys.push(`cambridge-${book}-gt/test-${test}`);
 const books = Object.fromEntries(keys.map((key) => [key, JSON.parse(fs.readFileSync(path.join(root, "bank", `${key}.json`), "utf8"))]));
 const words = /(?:[A-Za-z]\.)+|[A-Za-z]+(?:[’'][A-Za-z]+|-[A-Za-z]+)*/g;
 const functionWords = new Set("a an the and or but if as of in on at to for with without from by about into over under between through during before after while than that which who what where when how all any some each every both few more most other such this these those it its they their he she we you your i me my is are was were be been being do does did can could will would shall should may might must not no nor very also only just because so too quite there here then now up down out off again once still already even own same new old".split(" "));
@@ -28,23 +29,64 @@ for (const item of target.items) add(`cambridge-${item.book}-gt/test-${item.test
 const collectStrings = (value, out = []) => {
   if (typeof value === "string") out.push(value);
   else if (Array.isArray(value)) value.forEach((item) => collectStrings(item, out));
-  else if (value && typeof value === "object") Object.values(value).forEach((item) => collectStrings(item, out));
+  else if (value && typeof value === "object") {
+    // sourceImage is a base64 payload used only as a rendering fallback. It
+    // is not user-facing question text and must never become lexical entries.
+    for (const [key, item] of Object.entries(value)) {
+      if (key === "sourceImage") continue;
+      collectStrings(item, out);
+    }
+  }
   return out;
 };
 for (const key of keys) {
   const bank = books[key];
   for (const [passage, article] of bank.passages.entries()) {
-    const texts = [article.title, ...article.blocks];
-    for (const group of bank.groups.filter((item) => item.passage === passage)) texts.push(...collectStrings(group));
-    for (const text of texts) for (const match of text.matchAll(words)) add(key, passage, match[0]);
+    const articleTexts = [article.title, ...article.blocks];
+    for (const text of articleTexts) {
+      const tokens = [...text.matchAll(words)].map((match) => match[0]);
+      for (const token of tokens) add(key, passage, token);
+    }
+    for (const group of bank.groups.filter((item) => item.passage === passage)) for (const text of collectStrings(group)) {
+      const tokens = [...text.matchAll(words)].map((match) => match[0]);
+      for (const token of tokens) add(key, passage, token);
+    }
+    // Question and answer phrases are first-class entries. Keep the phrase
+    // inventory bounded to user-facing question text rather than every prose
+    // n-gram in the article.
+    for (const group of bank.groups.filter((item) => item.passage === passage)) {
+      for (const question of group.questions || []) {
+        for (const text of [question.text, question.answer, ...(question.accepted || []), ...Object.values(question.options || {})]) {
+          const tokens = [...String(text || "").matchAll(words)].map((match) => match[0]);
+          for (let width = 2; width <= 3; width++) {
+            for (let i = 0; i + width <= tokens.length; i++) {
+              const phrase = tokens.slice(i, i + width).join(" ");
+              if (phrase.length <= 72) add(key, passage, phrase);
+            }
+          }
+        }
+      }
+    }
   }
 }
 const expanded = (await import("../frontend/data/expanded-vocabulary.js")).default;
+const generatedPairs = (await import("../frontend/data/generated-paraphrases-18-20.js")).generatedPairs;
+const groundedPairs = (await import("../frontend/data/grounded-paraphrases.js")).groundedPairs;
 const verifiedRows = new Map(Object.entries(common).map(([term, row]) => [term.toLowerCase(), row]));
 for (const passages of Object.values(expanded)) for (const entry of passages) {
   for (const [term, row] of Object.entries(entry.terms)) verifiedRows.set(term.toLowerCase(), row);
 }
 for (const [key, passages] of Object.entries(expanded)) for (const [passage, entry] of passages.entries()) for (const term of Object.keys(entry.terms)) add(key, passage, term);
+for (const [key, rows] of Object.entries(generatedPairs)) for (const [, source, prompt, , location] of rows) {
+  add(key, location.paragraph, source);
+  add(key, location.paragraph, prompt);
+}
+for (const [key, passages] of Object.entries(groundedPairs)) for (const [passage, rows] of passages.entries()) {
+  for (const [, source, prompt] of rows) {
+    add(key, passage, source);
+    add(key, passage, prompt);
+  }
+}
 const output = {};
 let total = 0;
 let verified = 0;
