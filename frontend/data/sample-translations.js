@@ -3,7 +3,7 @@ import { wordKey } from "../domain/notebook.js";
 import additionalCoverage from "./vocabulary-coverage.js";
 import test1Coverage from "./test1-coverage.js";
 import expandedVocabulary from "./expanded-vocabulary.js";
-import { lexicalVocabulary, lexicalCoverage } from "./lexical-vocabulary.js";
+import { lexicalVocabulary, lexicalCoverage, lexicalProperNames } from "./lexical-vocabulary.js";
 
 // Curated examples by passage. Each row gives the part of speech, two
 // dictionary senses and the meaning in this particular article.
@@ -482,7 +482,10 @@ export const sampleProvider = {
     /^cambridge-(18|19|20)-gt\/test-[1-4]$/.test(testKey),
   translate(text, { testKey, passage, block, source = "", start = 0 }) {
     const activeTestKey = testKey || "cambridge-15-gt/test-1";
-    const key = providerKey(text);
+    const rawText = String(text || "").trim();
+    if (!/^[A-Za-z]+(?:['\u2019-][A-Za-z]+)*$/.test(rawText)) return null;
+    const key = providerKey(rawText);
+    if (lexicalProperNames.has(key)) return null;
     const isTest2 = activeTestKey === "cambridge-15-gt/test-2";
     const baseIndexes = (isTest2 ? test2Indexes : test1Indexes)[passage];
     const merged = mergedIndexes[activeTestKey]?.[passage];
@@ -490,14 +493,12 @@ export const sampleProvider = {
     const lexical = lexicalIndexes[activeTestKey]?.[passage] || null;
     const index = merged?.index || expanded?.index || lexical?.index || baseIndexes;
     if (!index) return null;
-    // A legacy saved highlight can end inside a proper name. Keep that
-    // selection usable by resolving the known prefix to its canonical row.
-    const aliases = isTest2 && passage === 0 ? { harv: "harvey's" } : {};
-    const lookupKey = aliases[key] || key;
+    // Proper names are excluded from the local lexical provider.
+    const lookupKey = key;
     let row = index.get(lookupKey) || commonIndex.get(lookupKey);
     let expandedContext = merged?.context || expanded?.context || lexical?.context || "";
-    if (!row) return null;
-    const after = source.slice(start + text.length);
+    if (!row || row[4] === "local-generated") return null;
+    const after = source.slice(start + rawText.length);
     if (passage === 4 && key === "take" && block === "question")
       row = ["v.", "拿取", "承担", "与 on 连用指承担新的职责"];
     if (passage === 4 && key === "process" && block === "5")

@@ -1,0 +1,41 @@
+{
+  "book": 18,
+  "test": 4,
+  "url": "http://localhost:4177/tests/cambridge-18-gt/test-4.html?mode=reading",
+  "seeded": {
+    "term": "basic",
+    "passage": 0,
+    "owner": "0:4",
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:4\":[[25,30,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}"
+  },
+  "translated": {
+    "term": "basic",
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": [
+      "basic\nadj. 基本的、初级的\n我的备注\n×"
+    ],
+    "overflow": false
+  },
+  "errors": [],
+  "networkErrors": [],
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  }
+}

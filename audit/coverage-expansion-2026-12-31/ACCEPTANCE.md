@@ -1,16 +1,27 @@
-# Cambridge 15-17 lexical coverage acceptance
+# Cambridge 15-20 single-word vocabulary acceptance
 
-Date: 2026-12-31
+Date: 2027-01-02
 
-`target-missing-terms.json` remains the historical 13,315-record inventory for Cambridge 15 Test 3/Test 4 and Cambridge 16-17 Tests 1-4. `lexical-coverage.json` records the expanded index for all twelve tests. It contains 24,406 article and question lexical records, 11,610 normalized unique entries, 5,421 verified-local rows and 18,985 deterministic local-generated rows. Pending and skipped entries are both zero.
+The lexical generator now accepts one English token at a time. Whitespace phrases are excluded, proper names are excluded using corpus-wide lower-case evidence, and ordinary title-case words are normalised to the same lower-case key. Only local verified rows are emitted. Unknown words remain explicit unregistered records instead of receiving placeholder meanings.
 
-`frontend/data/lexical-vocabulary.js` preserves original spelling, including proper names, plurals, possessives, hyphenated words, phrases and question terms. Every row has a part of speech, two Chinese meanings and a source marker. Cambridge 15 rows include article context. Cambridge 16-17 rows omit context. `verified-local` marks rows resolved from local review or vocabulary data. `local-generated` marks deterministic local fallback senses for tokens without an existing row.
+## Coverage
 
-`frontend/data/sample-translations.js` builds precompiled per-test/per-passage Maps. Lookup does not scan the complete lexical inventory on each selection. `tests/vocabulary-coverage.test.cjs` checks all lexical rows, source markers, context policy, article switching and 10,000 indexed lookups.
+- Candidate single-word occurrences: 32,803
+- Verified local rows: 14,358
+- Unregistered occurrences: 18,445
+- Registered occurrence rate: 43.77%
+- Unique candidate keys: 7,358
+- Unique verified keys: 860
+- Proper-name exclusions: 831
+- Generated placeholder rows: 0
+
+The four reported QA words use local rows. `area` means 地区 / 范围, `district` means 地区 / 行政区, `ceramics` means 陶瓷 / 陶艺, and `Children` shares the case-insensitive `children` row with 儿童 / 孩子们.
 
 ## Validation
 
+- `node scripts/build_lexical_vocabulary.mjs` passed.
 - `py -3 build.py` passed.
-- `node --test tests/vocabulary-coverage.test.cjs` passed, including full lexical coverage and performance assertions.
-- Existing `tests/translation.test.cjs` keeps one unrelated unsupported-book assertion failure at line 175. The prior test expected no translation controls for `{ number: 2 }` while its setup defaults to Cambridge 15, where Test 2 is supported.
-- No merge or deployment was performed.
+- Node tests passed 71/72. The remaining failure is the existing jsdom empty-selection assertion at `tests/translation.test.cjs:178`, where the fixture returns an `HTMLButtonElement` while the assertion expects `null`.
+- Independent Chromium acceptance passed all 24 Cambridge 15-20 pages at 1440, 390 and 320 pixels. Each page translated a local verified single word with no placeholder meaning, no console or network errors, and no horizontal overflow. Evidence is in `audit/single-word-acceptance-2027-01-02/summary.json` and the per-page screenshots.
+
+The public Site was not redeployed. Online v38 remains the rollback/current version until this change is reviewed and explicitly released.
