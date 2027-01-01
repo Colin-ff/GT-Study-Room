@@ -1,0 +1,41 @@
+{
+  "book": 16,
+  "test": 1,
+  "url": "http://localhost:4177/tests/cambridge-16-gt/test-1.html?mode=reading",
+  "seeded": {
+    "term": "about",
+    "passage": 0,
+    "owner": "0:2",
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:2\":[[86,91,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}"
+  },
+  "translated": {
+    "term": "about",
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rows": [
+      "about\nprep./adv. 关于、大约\n我的备注\n×"
+    ],
+    "overflow": false
+  },
+  "errors": [],
+  "networkErrors": [],
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  }
+}

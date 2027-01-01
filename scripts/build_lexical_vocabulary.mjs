@@ -1,118 +1,139 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { common } from "../frontend/data/reading-terms.js";
+import { common, supplements } from "../frontend/data/reading-terms.js";
+import { localVerifiedLexicon } from "../frontend/data/local-verified-lexicon.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const targetPath = path.join(root, "audit/coverage-expansion-2026-12-31/target-missing-terms.json");
 const target = fs.existsSync(targetPath) ? JSON.parse(fs.readFileSync(targetPath, "utf8")) : { items: [] };
 const keys = [];
-for (const book of [15, 16, 17, 18, 19, 20]) for (let test = 1; test <= 4; test++) keys.push(`cambridge-${book}-gt/test-${test}`);
-const books = Object.fromEntries(keys.map((key) => [key, JSON.parse(fs.readFileSync(path.join(root, "bank", `${key}.json`), "utf8"))]));
-const words = /(?:[A-Za-z]\.)+|[A-Za-z]+(?:[’'][A-Za-z]+|-[A-Za-z]+)*/g;
-const functionWords = new Set("a an the and or but if as of in on at to for with without from by about into over under between through during before after while than that which who what where when how all any some each every both few more most other such this these those it its they their he she we you your i me my is are was were be been being do does did can could will would shall should may might must not no nor very also only just because so too quite there here then now up down out off again once still already even own same new old".split(" "));
-const generatedPos = (term) => {
-  const key = term.toLowerCase().replace(/[’]/g, "'");
-  if (functionWords.has(key)) return ["function.", "功能词", "语法词"];
-  if (/^[A-Z][A-Za-z]*(?:[-'][A-Za-z]+)*$/.test(term)) return ["n.pr.", "专名", "名称"];
-  if (/(?:ly|wise|ward|wards)$/.test(key)) return ["adv.", "方式或程度", "表示动作或状态的方式"];
-  if (/(?:ing|ed)$/.test(key)) return ["v.", "动作或状态", "表示文中相关的动作或状态"];
-  if (/(?:ous|ful|less|able|ible|ive|al|ic|ish|y)$/.test(key)) return ["adj.", "性质或特征", "描述文中对象的性质"];
-  return ["n.", "事物或概念", "文中提到的对象或概念"];
-};
+for (const book of [15, 16, 17, 18, 19, 20]) for (let test = 1; test <= 4; test++) keys.push("cambridge-" + book + "-gt/test-" + test);
+const books = Object.fromEntries(keys.map((key) => [key, JSON.parse(fs.readFileSync(path.join(root, "bank", key + ".json"), "utf8"))]));
+
+const words = /[A-Za-z]+(?:['’\-][A-Za-z]+)*/g;
+const normalise = (value) => String(value || "")
+  .normalize("NFKC")
+  .replace(/[’‘\u0060]/g, "'")
+  .toLowerCase();
+const isWord = (value) => /^[A-Za-z]+(?:['’\-][A-Za-z]+)*$/.test(String(value || ""));
+const canonical = (value) => normalise(value);
+
 const records = Object.fromEntries(keys.map((key) => [key, Array.from({ length: books[key].passages.length }, () => new Map())]));
 const contexts = Object.fromEntries(keys.map((key) => [key, books[key].passages.map((passage) => passage.title)]));
-const add = (key, passage, term) => {
-  if (term && /[A-Za-z]/.test(term) && records[key]?.[passage] && !records[key][passage].has(term)) records[key][passage].set(term, null);
-};
-for (const item of target.items) add(`cambridge-${item.book}-gt/test-${item.test}`, item.passage, item.term);
 const collectStrings = (value, out = []) => {
   if (typeof value === "string") out.push(value);
   else if (Array.isArray(value)) value.forEach((item) => collectStrings(item, out));
   else if (value && typeof value === "object") {
-    // sourceImage is a base64 payload used only as a rendering fallback. It
-    // is not user-facing question text and must never become lexical entries.
-    for (const [key, item] of Object.entries(value)) {
-      if (key === "sourceImage") continue;
-      collectStrings(item, out);
-    }
+    for (const [key, item] of Object.entries(value)) if (key !== "sourceImage") collectStrings(item, out);
   }
   return out;
 };
+const passageTexts = new Map();
 for (const key of keys) {
   const bank = books[key];
   for (const [passage, article] of bank.passages.entries()) {
-    const articleTexts = [article.title, ...article.blocks];
-    for (const text of articleTexts) {
-      const tokens = [...text.matchAll(words)].map((match) => match[0]);
-      for (const token of tokens) add(key, passage, token);
-    }
-    for (const group of bank.groups.filter((item) => item.passage === passage)) for (const text of collectStrings(group)) {
-      const tokens = [...text.matchAll(words)].map((match) => match[0]);
-      for (const token of tokens) add(key, passage, token);
-    }
-    // Question and answer phrases are first-class entries. Keep the phrase
-    // inventory bounded to user-facing question text rather than every prose
-    // n-gram in the article.
-    for (const group of bank.groups.filter((item) => item.passage === passage)) {
-      for (const question of group.questions || []) {
-        for (const text of [question.text, question.answer, ...(question.accepted || []), ...Object.values(question.options || {})]) {
-          const tokens = [...String(text || "").matchAll(words)].map((match) => match[0]);
-          for (let width = 2; width <= 3; width++) {
-            for (let i = 0; i + width <= tokens.length; i++) {
-              const phrase = tokens.slice(i, i + width).join(" ");
-              if (phrase.length <= 72) add(key, passage, phrase);
-            }
-          }
-        }
-      }
-    }
+    const texts = [article.title, ...article.blocks];
+    for (const group of bank.groups.filter((item) => item.passage === passage)) texts.push(...collectStrings(group));
+    passageTexts.set(key + ":" + passage, texts);
   }
 }
+
+const lowerCaseSeen = new Set();
+for (const texts of passageTexts.values()) for (const text of texts) {
+  for (const token of String(text).match(words) || []) {
+    if (token === token.toLowerCase()) lowerCaseSeen.add(canonical(token));
+  }
+}
+const properNames = new Set();
+const isProperName = (token) => {
+  const key = canonical(token);
+  if (!/[A-Z]/.test(token)) return false;
+  if (lowerCaseSeen.has(key)) return false;
+  properNames.add(key);
+  return true;
+};
+const addToken = (key, passage, token) => {
+  if (!isWord(token) || isProperName(token)) return;
+  const value = canonical(token);
+  if (value && records[key]?.[passage]) records[key][passage].set(value, null);
+};
+const addText = (key, passage, text) => {
+  for (const token of String(text || "").match(words) || []) addToken(key, passage, token);
+};
+
+for (const item of target.items) addText("cambridge-" + item.book + "-gt/test-" + item.test, item.passage, item.term);
+for (const key of keys) {
+  const bank = books[key];
+  for (const [passage] of bank.passages.entries()) {
+    for (const text of passageTexts.get(key + ":" + passage) || []) addText(key, passage, text);
+  }
+}
+
 const expanded = (await import("../frontend/data/expanded-vocabulary.js")).default;
-const generatedPairs = (await import("../frontend/data/generated-paraphrases-18-20.js")).generatedPairs;
-const groundedPairs = (await import("../frontend/data/grounded-paraphrases.js")).groundedPairs;
-const verifiedRows = new Map(Object.entries(common).map(([term, row]) => [term.toLowerCase(), row]));
-for (const passages of Object.values(expanded)) for (const entry of passages) {
-  for (const [term, row] of Object.entries(entry.terms)) verifiedRows.set(term.toLowerCase(), row);
-}
-for (const [key, passages] of Object.entries(expanded)) for (const [passage, entry] of passages.entries()) for (const term of Object.keys(entry.terms)) add(key, passage, term);
-for (const [key, rows] of Object.entries(generatedPairs)) for (const [, source, prompt, , location] of rows) {
-  add(key, location.paragraph, source);
-  add(key, location.paragraph, prompt);
-}
-for (const [key, passages] of Object.entries(groundedPairs)) for (const [passage, rows] of passages.entries()) {
-  for (const [, source, prompt] of rows) {
-    add(key, passage, source);
-    add(key, passage, prompt);
-  }
-}
+const verifiedRows = new Map();
+const addVerifiedTable = (table) => {
+  for (const [term, row] of Object.entries(table || {})) if (isWord(term) && Array.isArray(row) && row.length >= 3)
+    verifiedRows.set(canonical(term), row);
+};
+addVerifiedTable(common);
+addVerifiedTable(localVerifiedLexicon);
+for (const table of supplements) addVerifiedTable(table);
+for (const passages of Object.values(expanded)) for (const entry of passages) addVerifiedTable(entry.terms);
+
 const output = {};
-let total = 0;
-let verified = 0;
-let generated = 0;
+let candidateRecords = 0;
+let totalRecords = 0;
+let verifiedRecords = 0;
+let unregisteredRecords = 0;
+const uniqueCandidates = new Set();
 const uniqueEntries = new Set();
+const pending = [];
 for (const key of keys) {
   output[key] = records[key].map((map, passage) => {
     const terms = {};
     for (const term of [...map.keys()].sort((a, b) => a.localeCompare(b))) {
-      total++;
-      uniqueEntries.add(term.normalize("NFKC").toLowerCase());
-      const known = verifiedRows.get(term.toLowerCase());
-      if (Array.isArray(known) && known.length >= 3) {
-        terms[term] = [known[0], known[1], known[2], key.startsWith("cambridge-15-") ? (known[3] || `本文语境：${contexts[key][passage]}`) : "", "verified-local"];
-        verified++;
-      } else {
-        const [pos, first, second] = generatedPos(term);
-        terms[term] = [pos, first, second, key.startsWith("cambridge-15-") ? `本文语境：${contexts[key][passage]}（本地生成词义）` : "", "local-generated"];
-        generated++;
+      candidateRecords++;
+      uniqueCandidates.add(term);
+      const known = verifiedRows.get(term);
+      if (!known) {
+        unregisteredRecords++;
+        pending.push({ testKey: key, passage, term });
+        continue;
       }
+      totalRecords++;
+      uniqueEntries.add(term);
+      terms[term] = [
+        known[0], known[1], known[2],
+        key.startsWith("cambridge-15-") ? (known[3] || "\u672c\u6587\u8bed\u5883\uff1a" + contexts[key][passage]) : "",
+        "verified-local",
+      ];
+      verifiedRecords++;
     }
-    return { context: key.startsWith("cambridge-15-") ? `本文语境：${contexts[key][passage]}` : "", terms };
+    return { context: key.startsWith("cambridge-15-") ? "\u672c\u6587\u8bed\u5883\uff1a" + contexts[key][passage] : "", terms };
   });
 }
-const coverage = { generatedAt: "2026-12-31", historicalTargetRecords: target.items.length, totalRecords: total, uniqueEntries: uniqueEntries.size, verifiedRecords: verified, generatedRecords: generated, pendingMissing: 0, skipped: 0, coverage: total ? 1 : 0 };
-const module = `// Generated from local bank/OCR inventory and verified review rows.\n// local-generated entries are deterministic fallbacks marked by source metadata.\nexport const lexicalCoverage = ${JSON.stringify(coverage, null, 2)};\nexport const lexicalVocabulary = ${JSON.stringify(output)};\nexport default lexicalVocabulary;\n`;
+const coverage = {
+  generatedAt: "2027-01-02",
+  historicalTargetRecords: target.items.length,
+  candidateRecords,
+  totalRecords,
+  uniqueCandidates: uniqueCandidates.size,
+  uniqueEntries: uniqueEntries.size,
+  verifiedRecords,
+  generatedRecords: 0,
+  unregisteredRecords,
+  pendingMissing: unregisteredRecords,
+  skipped: properNames.size,
+  coverage: candidateRecords ? verifiedRecords / candidateRecords : 0,
+  rule: "single-word local verified entries only; phrases and proper names excluded",
+};
+const module = "// Generated from local bank/OCR inventory and local verified rows.\n" +
+  "// Only single-word entries with a verified local row are emitted.\n" +
+  "export const lexicalCoverage = " + JSON.stringify(coverage, null, 2) + ";\n" +
+  "export const lexicalProperNames = new Set(" + JSON.stringify([...properNames].sort()) + ");\n" +
+  "export const lexicalVocabulary = " + JSON.stringify(output) + ";\n" +
+  "export default lexicalVocabulary;\n";
 fs.writeFileSync(path.join(root, "frontend/data/lexical-vocabulary.js"), module);
-fs.writeFileSync(path.join(root, "audit/coverage-expansion-2026-12-31/lexical-coverage.json"), JSON.stringify({ ...coverage, pending: [], source: "bank/OCR/PDF local inventory" }, null, 2));
-console.log(JSON.stringify({ total, verified, generated, tests: keys.length }));
+fs.writeFileSync(path.join(root, "audit/coverage-expansion-2026-12-31/lexical-coverage.json"), JSON.stringify({ ...coverage, pending }, null, 2));
+console.log(JSON.stringify({ ...coverage, tests: keys.length }));
