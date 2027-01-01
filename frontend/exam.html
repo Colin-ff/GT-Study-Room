@@ -10,9 +10,14 @@
     <header>
       <div class="tabs">
         <a class="home-link" href="__BOOK_URL__">‹ Book tests</a>
-        <div class="brand">
-          <span class="eyebrow">G Study Room · __BOOK_LABEL__</span
-          ><strong id="exam-title">__TEST_LABEL__</strong>
+        <div class="brand" aria-label="Study context">
+          <span class="brand-name">G Study Room</span>
+          <span class="brand-divider" aria-hidden="true">/</span>
+          <span class="brand-book">__BOOK_LABEL__</span>
+          <span class="brand-divider" aria-hidden="true">/</span>
+          <strong id="exam-title">__TEST_LABEL__</strong>
+          <span class="brand-divider" aria-hidden="true">/</span>
+          <span id="module-label">Reading</span>
         </div>
       </div>
       <nav class="tabs" aria-label="Module">

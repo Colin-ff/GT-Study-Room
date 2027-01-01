@@ -1,0 +1,398 @@
+{
+  "cambridge-14-gt/test-1": {
+    "replace": [
+      ["p4.3", "grass like plant", "grass-like plant"],
+      ["p4.4", "Caesar ’s", "Caesar’s"]
+    ]
+  },
+  "cambridge-14-gt/test-2": {
+    "replace": [
+      ["p4.9", "The next day President", "The next day, President"]
+    ]
+  },
+  "cambridge-14-gt/test-3": {
+    "replace": [
+      ["p0.0", "1. 52 m", "1.52 m"],
+      ["p0.0", "New Year ’s", "New Year’s"],
+      ["p0.1", "video - displays", "video displays"],
+      ["p0.1", "simulator take charge", "simulator – take charge"],
+      ["p0.3", "£1. 00", "£1.00"],
+      ["p1.5", "thedosocofoundation org.", "thedosocofoundation.org"],
+      ["p3.1", "www. cic. gc.ca/ctc-vac/ cometocanada. asp", "www.cic.gc.ca/ctc-vac/cometocanada.asp"],
+      ["p4.5", "Ghana -1 don’t", "Ghana – I don’t"],
+      ["p4.5", "DNA fingerprinting’", "DNA ‘fingerprinting’"]
+    ],
+    "details": [
+      [4, 5, ["* aphids:", "Together with Cambridge", "‘Aphids are", "‘We found", "What’s more, the virus", "Another researcher", "‘This is a major", "The parasite that", "For Manful", "‘Agriculture faces"]]
+    ]
+  },
+  "cambridge-14-gt/test-4": {
+    "replace": [
+      ["p0.1", "zip- around", "zip-around"],
+      ["p0.4", "navy -blue", "navy-blue"],
+      ["p0.5", "'tickets '", "‘tickets’"],
+      ["p0.6", "slip- in", "slip-in"],
+      ["p3.3", ", LLP’, ‘public limited company ’ or ‘pic’", ", ‘LLP’, ‘public limited company’ or ‘plc’"],
+      ["p3.8", "it ’s", "it’s"],
+      ["g4.questions.4.options.A", "bus 's", "bus's"]
+    ]
+  },
+  "cambridge-15-gt/test-1": {
+    "replace": [
+      ["p0.0", "it’something", "if something"],
+      ["g1.questions.4.text", "Aselection", "A selection"]
+    ],
+    "join": [
+      [2, "equipment, appropriate precautions", "and systems of work are provided a"],
+      [2, "ering stage. If the possibility of", "a fall cannot be eliminated, some "]
+    ]
+  },
+  "cambridge-15-gt/test-2": {
+    "replace": [
+      ["g0.questions.1.text", "Itis possible", "It is possible"],
+      ["g1.questions.5.text", "Oncertain", "On certain"],
+      ["p4.6", "it’strangers", "if strangers"],
+      ["p4.7", "awareness- building", "awareness-building"]
+    ],
+    "join": [
+      [0, "locks and keys are provided to all", "of our customers and included in t"],
+      [0, "pace with affordable self-storage.", "We have three different business s"],
+      [2, " ‘plumbing’s hidden killer’. Metal", "pipes are often conductive and so "],
+      [3, "osed to the time they spend on the", "job. It can be a big step to imple"],
+      [3, "access for everyone so that people", "can see where their colleagues are"],
+      [3, "uctive working at home as they can", "work the exact hours they want and"]
+    ],
+    "details": [
+      [4, 4, ["*IUCN:"]]
+    ]
+  },
+  "cambridge-15-gt/test-3": {
+    "replace": [
+      ["p0.3", "aclose-up", "a close-up"],
+      ["p4.10", "Instead, gratory 8g getting pressures", "Instead, pressures"]
+    ],
+    "join": [
+      [0, "ardboard display panels. Feel free", "to add as much creativity to your "],
+      [2, "force means it’s likely to be easy", "to become part of it. It won’t be "],
+      [4, "to an environmental change such as", "temperature, which helps their bod"],
+      [4, "hing different. Chris Guglielmo, a", "physiological ecologist, has studi"],
+      [4, "bjecting migratory songbirds known", "as yellow-rumped warblers to chang"]
+    ],
+    "details": [
+      [0, 3, ["- initial ideas", "— a close-up", "2) Please", "3) Print", "4) Post"]]
+    ]
+  },
+  "cambridge-15-gt/test-4": {
+    "replace": [
+      ["p4.0", "hard- wired", "hard-wired"],
+      ["g0.questions.1.text", "_ the original", "the original"],
+      ["g0.questions.2.text", "areason", "a reason"],
+      ["g0.questions.4.text", "_ the route", "the route"],
+      ["g0.questions.5.text", "_ the length", "the length"]
+    ],
+    "join": [
+      [1, "ty, as well as to our students. As", "a result, part of the space in the"]
+    ]
+  },
+  "cambridge-16-gt/test-1": {
+    "replace": [
+      ["p0.4", "her； rd like", "her; I’d like"],
+      ["p1.0", "last years festival", "last year’s festival"],
+      ["p1.0", "this years the", "this year’s the"],
+      ["p1.0", "theres also", "there’s also"],
+      ["p1.0", "thats up-to-date", "that’s up-to-date"],
+      ["p1.1", "Youll", "You’ll"],
+      ["p1.2", "Palmers Field", "Palmer’s Field"],
+      ["p1.2", "theres rain", "there’s rain"],
+      ["p1.3", "Sunday were delighted", "Sunday we’re delighted"],
+      ["p3.1", "dont pressure", "don’t pressure"],
+      ["p3.2", "example: were expecting", "example: ‘we’re expecting"],
+      ["p3.2", "on Tuesday.", "on Tuesday’."],
+      ["p3.3", "shelf dont", "shelf, don’t"],
+      ["p3.4", "customers credit", "customer’s credit"],
+      ["p3.4", "doesnt", "doesn’t"],
+      ["p3.4", "its unlikely", "it’s unlikely"],
+      ["p3.4", "theyll", "they’ll"],
+      ["p3.6", "youll", "you’ll"],
+      ["p4.0", "Under,,", "Under',"],
+      ["p4.0", "and lifting up'", "and 'lifting up'"],
+      ["p4.2", "Ifs a complete", "It’s a complete"],
+      ["p4.2", "thafs", "that’s"],
+      ["p4.6", "responsibility, (CSR)", "responsibility' (CSR)"],
+      ["p4.6", "who *. provided", "who provided"],
+      ["p4.6", "'donations If", "'donations'. If"],
+      ["g4.choiceLabels.ii", "Fernando's", "Ferrando's"]
+    ]
+  },
+  "cambridge-16-gt/test-2": {
+    "replace": [
+      ["p3.2", "doesnt", "doesn’t"],
+      ["p4.1", "Egypts", "Egypt’s"],
+      ["p4.1", "Ydu needed", "You needed"],
+      ["p4.4", "ones special", "one’s special"],
+      ["p4.4", "kings monumental", "king’s monumental"],
+      ["p4.6", "annually workmen", "annually, workmen"],
+      ["p4.7", "of maat (", "of ma’at ("],
+      ["g6.worksheet.1", "[[38]] Here,", "[[38]]. Here,"]
+    ]
+  },
+  "cambridge-16-gt/test-3": {
+    "replace": [
+      ["p0.0", "under- sixes", "under-sixes"],
+      ["p1.1", "Maplehamptons", "Maplehampton’s"],
+      ["p1.3", "childrens", "children’s"],
+      ["p1.3", "adult teams scarecrow", "adult team’s scarecrow"],
+      ["p1.4", "creators gardens", "creators’ gardens"],
+      ["p1.4", "didnt", "didn’t"],
+      ["p2.4", "theyYe", "they’re"],
+      ["p3.1", "ifs a good", "it’s a good"],
+      ["p4.0", "Thafs", "That’s"],
+      ["p4.2", "'the featherless, and", "'the featherless' and"],
+      ["p4.3", "'very beautifur black", "'very beautiful' black"],
+      ["p4.4", "<bird-craze,,", "'bird-craze',"],
+      ["p4.4", "continents largest", "continent’s largest"],
+      ["p4.5", "Wiirttemberg", "Württemberg"],
+      ["p4.5", "suggests: The message", "suggests: 'The message"],
+      ["p4.5", "territorial/", "territorial.'"],
+      ["p4.8", "warfaring,5", "warfaring,'"],
+      ["g2.worksheet.15", "customers, [[21]]", "customers’ [[21]]"],
+      ["g2.worksheet.7", "一 ", "– "],
+      ["g2.worksheet.8", "一 ", "– "],
+      ["g2.worksheet.11", "一 ", "– "],
+      ["g2.worksheet.12", "一 ", "– "],
+      ["g2.worksheet.15", "一 ", "– "],
+      ["g2.worksheet.16", "一 ", "– "],
+      ["g1.questions.8.text", " ->|O P- 1261 63", ""]
+    ]
+  },
+  "cambridge-16-gt/test-4": {
+    "replace": [
+      ["p0.5", "Wezve", "We’ve"],
+      ["p1.1", "you Ye", "you’re"],
+      ["p1.2", "Youll", "You’ll"],
+      ["p1.3", "Then ifs", "Then it’s"],
+      ["p1.3", "Well teach", "We’ll teach"],
+      ["p1.3", "theyYe", "they’re"],
+      ["p1.4", "Whafs", "What’s"],
+      ["p1.5", "Well provide", "We’ll provide"],
+      ["p1.5", "Youll", "You’ll"],
+      ["p2.1", "whafs", "what’s"],
+      ["p2.5", "Youll", "You’ll"],
+      ["p2.5", "ifs being", "it’s being"],
+      ["p3.2", "youll", "you’ll"],
+      ["p3.2", "ifs best", "it’s best"],
+      ["p3.4", "youll", "you’ll"],
+      ["p3.5", "youll", "you’ll"],
+      ["p3.6", "Ifs important", "It’s important"],
+      ["p3.6", "youYe", "you’re"],
+      ["p4.0", "18th- century", "18th-century"],
+      ["g3.worksheet.8", "-it will", "– it will"],
+      ["g3.worksheet.3", "一 ", "– "],
+      ["g3.worksheet.5", "一 ", "– "],
+      ["g3.worksheet.10", "一 ", "– "]
+    ],
+    "join": [
+      [4, "he motives behind the contest were", "not purely sporting. Some accounts"],
+      [4, " ‘when the novelty has worn off, I", "do not think women’s football will"],
+      [4, "interest. In a country where women", "were not yet allowed to vote, it w"],
+      [4, "nkland spotted their talent and he", "set about forming a team. Under Fr"],
+      [4, "war ended in 1918 the Dick, Kerr's", "side and other women’s teams conti"],
+      [4, "petite and a fierce left foot. She", "is credited with 43 goals during h"],
+      [4, "h 43 goals during her first season", "playing for Dick, Kerr’s Ladies an"],
+      [4, "ck, Kerr’s Ladies and around 1,000", "in total."],
+      [4, " for females’. The FA also forbade", "its members from acting as referee"],
+      [4, "from acting as referees at women’s", "games. To all intents and purposes"],
+      [4, "pean Football Associations (UEFA),", "to finally force the FA to end res"]
+    ],
+    "worksheet": [
+      [3, "– it may be wise to prepare some [[24]] to help the", "interaction flow."],
+      [3, "– it will provide information on their [[23]] and the way", "they operate."],
+      [3, "– make sure your chosen outfit conforms to the company's", "[[22]]"],
+      [3, "– try out a different morning [[21]] that will create", "a sense of well-being."]
+    ]
+  },
+  "cambridge-17-gt/test-1": {
+    "replace": [
+      ["p0.5", "a $10.00", "a S$10.00"],
+      ["p1.3", "e shop at", "• shop at"],
+      ["p1.3", "logo e spend", "logo • spend"],
+      ["p1.3", "S$$300", "S$300"],
+      ["p1.3", "total e obtain", "total • obtain"],
+      ["p4.5", "e Frustration", "• Frustration"],
+      ["p4.5", "youre", "you’re"]
+    ],
+    "join": [
+      [2, "ace. So with roof tiles brought in", "from his hometown in the Swatow ci"],
+      [2, "ops and restaurants, there is also", "a Singapore Airlines Service Centr"]
+    ],
+    "details": [
+      [1, 3, ["• spend", "• obtain"]]
+    ]
+  },
+  "cambridge-17-gt/test-2": {
+    "replace": [
+      ["p4.1", "“| ", "“I "],
+      ["p4.2", "“| ", "“I "],
+      ["p4.4", "“| ", "“I "]
+    ],
+    "join": [
+      [1, "start 30 minutes after the former,", "end 30 minutes before the latter a"],
+      [1, "irement for cyclists when there is", "seriously reduced visibility durin"],
+      [2, "nough to allow the user to arrange", "the screen, keyboard and documents"]
+    ]
+  },
+  "cambridge-17-gt/test-3": {
+    "replace": [
+      ["p3.4", "it’self-employed", "if self-employed"],
+      ["p4.5", "labour- intensive", "labour-intensive"],
+      ["g1.questions.4.text", "_Lillee", "Lillee"],
+      ["g5.questions.1.options.A", "ltis cheap", "It is cheap"]
+    ],
+    "join": [
+      [1, " the right property for me because", "of the convenient location, and a "],
+      [3, " a taxi driver you might be booked", "in advance, wait on a taxi rank or"],
+      [3, "g which could include the Advanced", "Driving Test offered by the Instit"]
+    ],
+    "details": [
+      [3, 1, ["* take job", "* help to load"]],
+      [3, 3, ["* keep the vehicle", "* keep accounts"]]
+    ]
+  },
+  "cambridge-17-gt/test-4": {
+    "replace": [
+      ["p0.3", "C Marston Hall,", "Marston Hall,"],
+      ["p0.4", "they‘re", "they’re"],
+      ["p4.4", "well- managed", "well-managed"],
+      ["p4.28", "white- tailed", "white-tailed"],
+      ["g0.questions.5.text", "anevent", "an event"]
+    ],
+    "join": [
+      [0, "ts do for the environment, come to", "Marston Hall, where our rangers wi"],
+      [2, " to remove a tree when no-one else", "is around. As supervisor, I first "],
+      [2, "her side of the perimeter fence is", "a wide grass verge and then a foot"],
+      [3, "sidential plumbers, but often have", "to install equipment that is more "],
+      [4, "mice were recently reintroduced as", "part of a national scheme to rever"],
+      [4, "mmals. This reintroduction, led by", "the People’s Trust for Endangered "],
+      [4, "rvation groups, is the 22nd in the", "last 23 years. Dormice depend on w"],
+      [4, "ll opening was made, allowing them", "the freedom to explore, while reta"],
+      [4, "reedom to explore, while retaining", "the security of the cage. Everythi"],
+      [4, "d preparing to go into hibernation", "for the winter."],
+      [4, "agement could all ruin the chances", "of success of such schemes. Howeve"],
+      [4, "ugh regularly cutting back certain", "trees to ground level to stimulate"],
+      [4, "and provide firewood or timber for", "local residents. This system was k"],
+      [4, "l residents. This system was known", "as coppicing, and as an added bonu"],
+      [4, "ds. England also had more than 50%", "of its hedgerows dug up between 19"],
+      [4, " its hedgerows dug up between 1946", "and 1993 as small fields were comb"],
+      [4, "because they are a good species to", "get people involved with conservat"],
+      [4, "hey are a fascinating species that", "is rare but you can still see. The"],
+      [4, " Britain. The Devon Beaver project", "cites improvements in biodiversity"],
+      [4, "after the reintroduction of a pair", "near Okehampton in 2011. Scotland’"],
+      [4, " Britain in the 1700s, the wolf is", "the most controversial species pro"],
+      [4, "rides island of Mull. Proposals to", "bring it back to the east of Engla"],
+      [4, "peared in the 13th century because", "of hunting. They increase biodiver"]
+    ]
+  },
+  "cambridge-18-gt/test-1": {
+    "replace": [
+      ["p4.4", "hard- pressed", "hard-pressed"],
+      ["p4.5", "well- trained", "well-trained"],
+      ["g0.questions.1.text", "__ If", "If"],
+      ["g0.questions.4.text", "_ If", "If"],
+      ["g0.questions.6.text", "_ If", "If"],
+      ["g1.questions.1.text", "Itisn’t", "It isn’t"],
+      ["g4.choiceLabels.i", "Anenterprise", "An enterprise"],
+      ["g4.choiceLabels.vi", "Asign of", "A sign of"]
+    ]
+  },
+  "cambridge-18-gt/test-2": {
+    "replace": [
+      ["p3.6", "Inthe", "In the"],
+      ["p3.14", "e¢ Flammable", "• Flammable"],
+      ["p4.5", "mass- producing", "mass-producing"]
+    ],
+    "details": [
+      [3, 14, ["• Flammable"]]
+    ]
+  },
+  "cambridge-18-gt/test-3": {
+    "replace": [
+      ["p2.2", "re- allocated", "re-allocated"],
+      ["p4.4", "—- often", "— often"],
+      ["g4.questions.2.text", "adescription", "a description"],
+      ["g5.questions.3.text", "What common use of a milestone is mentioned in Section E? indicating to travellers the total length of the road highlighting areas of the road that needed repair 0aNOWPY noting details regarding the maintenance of the road marking rest places along the road for travellers and their animals", "What common use of a milestone is mentioned in Section E?"]
+    ]
+  },
+  "cambridge-18-gt/test-4": {
+    "replace": [
+      ["g4.choiceLabels.vi", "Aseason", "A season"],
+      ["g4.choiceLabels.viii", "Aless", "A less"]
+    ],
+    "details": [
+      [3, 3, ["1. Surfaces"]],
+      [3, 5, ["2. Obstacles"]]
+    ]
+  },
+  "cambridge-19-gt/test-1": {
+    "replace": [
+      ["p4.7", "face- to-face", "face-to-face"],
+      ["g6.questions.2.options.B", "Howcan", "How can"],
+      ["g5.worksheet.0", "face with tears of joy", "‘face with tears of joy’"],
+      ["g5.worksheet.1", "face with tears of joy", "‘face with tears of joy’"]
+    ]
+  },
+  "cambridge-19-gt/test-2": {
+    "replace": [
+      ["p4.7", "‘Il know", "‘I know"],
+      ["g0.questions.1.text", "Itis in", "It is in"],
+      ["g7.questions.0.options.A", "Alook", "A look"],
+      ["g6.worksheet.0", "Henry", "‘Henry’"],
+      ["g6.worksheet.1", "Henry", "‘Henry’"],
+      ["g6.worksheet.2", "Henry", "‘Henry’"]
+    ]
+  },
+  "cambridge-19-gt/test-3": {
+    "replace": [
+      ["p1.5", "high- speed", "high-speed"],
+      ["p4.2", "micro- charcoal", "micro-charcoal"],
+      ["g4.questions.0.options.A", "|t confirmed", "It confirmed"]
+    ]
+  },
+  "cambridge-19-gt/test-4": {
+    "replace": [
+      ["p2.7", "Anon-refundable", "A non-refundable"],
+      ["g6.questions.0.options.D", "land wild. go", "land go wild."],
+      ["g6.questions.2.options.C", "washes productive soil. away", "washes away productive soil."],
+      ["g6.questions.3.options.A", "large of countryside. expanses", "large expanses of countryside."]
+    ]
+  },
+  "cambridge-20-gt/test-1": {
+    "replace": [
+      ["p2.6", "person‘s", "person’s"]
+    ]
+  },
+  "cambridge-20-gt/test-2": {
+    "replace": [
+      ["p1.2", "they‘re", "they’re"],
+      ["p1.2", "suCCeSS", "success"],
+      ["p4.5", "ina circus", "in a circus"],
+      ["g6.worksheet.0", "nursery without toys", "‘nursery without toys’"],
+      ["g4.questions.2.text", "How did the children feel about getting their toys back? They were impatient to get them back. They had not expected to get them back. UANDWDY They had lost interest in getting them back. They had mixed feelings about getting them back.", "How did the children feel about getting their toys back?"]
+    ]
+  },
+  "cambridge-20-gt/test-3": {
+    "replace": [
+      ["p4.8", "wind- powered", "wind-powered"],
+      ["g4.questions.4.text", "aclaim", "a claim"]
+    ]
+  },
+  "cambridge-20-gt/test-4": {
+    "replace": [
+      ["p4.0", "300 km?", "300 km²"],
+      ["p4.5", "TuShan’‘s", "TuShan’s"],
+      ["g4.choiceLabels.ii", "© Why", "Why"],
+      ["g4.choiceLabels.v", "Animportant", "An important"],
+      ["g6.questions.2.options.A", "Itis clear", "It is clear"],
+      ["g6.questions.2.options.D", "Itis likely", "It is likely"]
+    ]
+  }
+}

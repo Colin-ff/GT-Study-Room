@@ -1,0 +1,49 @@
+{
+  "book": 16,
+  "test": 1,
+  "url": "http://localhost:4175/tests/cambridge-16-gt/test-1.html?mode=reading",
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 16 · Test 1",
+    "hasOpen": true,
+    "overflow": false
+  },
+  "checks": {
+    "pairsTab": true,
+    "rows": [
+      "Q1\nextra → additional\nParagraph A · Q1 · verified passage wording",
+      "Q1\nhistory → past\nParagraph A · Q1 · verified passage wording",
+      "Q1\nquite → fairly\nParagraph A · Q1 · verified passage wording",
+      "Q1\ndiplomatic → foreign\nParagraph A · Q1 · verified passage wording",
+      "Q1\nhigh spot → highlight\nParagraph A · Q1 · verified passage wording",
+      "Q1\noptional → elective\nParagraph A · Q1 · verified passage wording",
+      "Q1\npush → urge\nParagraph A · Q1 · verified passage wording",
+      "Q1\nwork → employment\nParagraph A · Q1 · verified passage wording",
+      "Q1\nstart → begin\nParagraph A · Q1 · verified passage wording",
+      "Q1\nend → finish\nParagraph A · Q1 · verified passage wording"
+    ],
+    "text": "同义替换 · 原文 → 题目\nQ1\nextra → additional\nParagraph A · Q1 · verified passage wording\nQ1\nhistory → past\nParagraph A · Q1 · verified passage wording\nQ1\nquite → fairly\nParagraph A · Q1 · verified passage wording\nQ1\ndiplomatic → foreign\nParagraph A · Q1 · verified passage wording\nQ1\nhigh spot → highlight\nParagraph A · Q1 · verified passage wording\nQ1\noptional → elective\nParagraph A · Q1 · verified passage wording\nQ1\npush → urge\nParagraph A · Q1 · verified passage wording\nQ1\nwork → employment\nParagraph A · Q1 · verified passage wording\nQ1\nstart → begin\nParagraph A · Q1 · verified passage wording\nQ1\nend → finish\nParagraph A · Q1 · verified passage wording\n保存同义替换",
+    "overflow": false
+  },
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "networkErrors": []
+}

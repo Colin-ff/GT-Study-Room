@@ -1,0 +1,93 @@
+{
+  "book": 19,
+  "test": 1,
+  "url": "http://localhost:4176/tests/cambridge-19-gt/test-1.html?mode=reading",
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 19 · Test 1",
+    "hasOpen": true,
+    "overflow": false
+  },
+  "checks": {
+    "tabEnabled": true,
+    "pairsPanel": true,
+    "rows": [
+      "Q4\nprice → cost\nPassage 1 Â· Q4 Â· bank/OCR aligned wording",
+      "Q6\nextra → additional\nPassage 1 Â· Q6 Â· bank/OCR aligned wording",
+      "Q6\nevent → festivals\nPassage 1 Â· Q6 Â· bank/OCR aligned wording",
+      "Q6\nevent → festival\nPassage 1 Â· Q6 Â· bank/OCR aligned wording",
+      "Q7\nquestion → ask\nPassage 1 Â· Q7 Â· bank/OCR aligned wording",
+      "Q1\ntram → trams\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\noperates → operating\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nbus → buses\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nTrams → trams\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q2\ntrams → tram\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor"
+    ],
+    "overflow": false
+  },
+  "switches": [
+    {
+      "passage": "0",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+    },
+    {
+      "passage": "1",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+    },
+    {
+      "passage": "2",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+    },
+    {
+      "passage": "3",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+    },
+    {
+      "passage": "4",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+    },
+    {
+      "passage": "5",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+    },
+    {
+      "passage": "6",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+    }
+  ],
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "networkErrors": []
+}

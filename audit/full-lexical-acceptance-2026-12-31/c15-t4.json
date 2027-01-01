@@ -1,0 +1,65 @@
+{
+  "320": {
+    "innerWidth": 320,
+    "innerHeight": 760,
+    "scrollWidth": 320,
+    "bodyScrollWidth": 320,
+    "overflow": false
+  },
+  "390": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "overflow": false
+  },
+  "1440": {
+    "innerWidth": 1440,
+    "innerHeight": 960,
+    "scrollWidth": 1425,
+    "bodyScrollWidth": 1425,
+    "overflow": false
+  },
+  "book": 15,
+  "test": 4,
+  "url": "http://localhost:4175/tests/cambridge-15-gt/test-4.html?mode=reading",
+  "seeded": {
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:title\":[[4,9,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+    "term": "cycle",
+    "owner": "0:title"
+  },
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 15 · Test 4",
+    "localStorage": true,
+    "overflow": false
+  },
+  "translated": {
+    "term": "cycle",
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rowText": "cycle\nn. 事物或概念、文中提到的对象或概念\n本文义 · 本文语境：New cycle path to Marshbrook Country Park（本地生成词义）\n我的备注\n×\npurpose\n我的备注\n×",
+    "rows": 2,
+    "contexts": [
+      "本文语境：New cycle path to Marshbrook Country Park（本地生成词义）",
+      ""
+    ],
+    "historyLength": 0,
+    "historyButtons": [
+      "history-button",
+      "merge-history"
+    ],
+    "vocabulary": true
+  },
+  "switched": {
+    "before": "New cycle path to Marshbrook Country ParkA A new dual-purpose cycle and pedestri",
+    "controls": 7
+  },
+  "afterSwitch": {
+    "passage": "Study dramatic arts at ThornleyIf you are hoping for a career in the theatre, Th",
+    "overflow": false
+  },
+  "contextExpected": true,
+  "contextPresent": true,
+  "notRegistered": false,
+  "errors": [],
+  "networkErrors": []
+}

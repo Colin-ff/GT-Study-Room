@@ -1,0 +1,99 @@
+{
+  "book": 20,
+  "test": 1,
+  "url": "http://localhost:4176/tests/cambridge-20-gt/test-1.html?mode=reading",
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 20 · Test 1",
+    "hasOpen": true,
+    "overflow": false
+  },
+  "checks": {
+    "tabEnabled": true,
+    "pairsPanel": true,
+    "rows": [
+      "Q1\ntents → tent\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q2\nthere → There\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor",
+      "Q3\nthere → There\nPassage 1 Â· Q3 Â· bank/OCR lexical anchor",
+      "Q1\ncampsite → Campsite\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\ntent → Tent\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nTop → You\nPassage 1 Â· Q1 Â· bank/OCR article-question anchor",
+      "Q1\nTop → can\nPassage 1 Â· Q1 Â· bank/OCR article-question anchor",
+      "Q1\nTop → pay\nPassage 1 Â· Q1 Â· bank/OCR article-question anchor",
+      "Q1\nTop → to\nPassage 1 Â· Q1 Â· bank/OCR article-question anchor",
+      "Q1\nTop → hire\nPassage 1 Â· Q1 Â· bank/OCR article-question anchor"
+    ],
+    "overflow": false
+  },
+  "switches": [
+    {
+      "passage": "0",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Top campsites to visit"
+    },
+    {
+      "passage": "1",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Top campsites to visit"
+    },
+    {
+      "passage": "2",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Top campsites to visit"
+    },
+    {
+      "passage": "3",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Top campsites to visit"
+    },
+    {
+      "passage": "4",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Top campsites to visit"
+    },
+    {
+      "passage": "5",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Top campsites to visit"
+    },
+    {
+      "passage": "6",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Top campsites to visit"
+    },
+    {
+      "passage": "7",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Top campsites to visit"
+    }
+  ],
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "networkErrors": []
+}

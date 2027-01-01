@@ -1,0 +1,87 @@
+{
+  "book": 18,
+  "test": 4,
+  "url": "http://localhost:4176/tests/cambridge-18-gt/test-4.html?mode=reading",
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 18 · Test 4",
+    "hasOpen": true,
+    "overflow": false
+  },
+  "checks": {
+    "tabEnabled": true,
+    "pairsPanel": true,
+    "rows": [
+      "Q3\nset → fixed\nPassage 1 Â· Q3 Â· bank/OCR aligned wording",
+      "Q1\nIce → ice\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nCream → cream\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nMaker → making\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nSome → some\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q2\nsofter → soft\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor",
+      "Q2\nIce → ice\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor",
+      "Q2\nCream → cream\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor",
+      "Q3\nmaking → maker\nPassage 1 Â· Q3 Â· bank/OCR lexical anchor",
+      "Q3\nIce → ice\nPassage 1 Â· Q3 Â· bank/OCR lexical anchor"
+    ],
+    "overflow": false
+  },
+  "switches": [
+    {
+      "passage": "0",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best ice cream makers"
+    },
+    {
+      "passage": "1",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best ice cream makers"
+    },
+    {
+      "passage": "2",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best ice cream makers"
+    },
+    {
+      "passage": "3",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best ice cream makers"
+    },
+    {
+      "passage": "4",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best ice cream makers"
+    },
+    {
+      "passage": "5",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best ice cream makers"
+    }
+  ],
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "networkErrors": []
+}

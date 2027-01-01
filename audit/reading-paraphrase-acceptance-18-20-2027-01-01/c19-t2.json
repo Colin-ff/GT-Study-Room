@@ -1,0 +1,99 @@
+{
+  "book": 19,
+  "test": 2,
+  "url": "http://localhost:4176/tests/cambridge-19-gt/test-2.html?mode=reading",
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 19 · Test 2",
+    "hasOpen": true,
+    "overflow": false
+  },
+  "checks": {
+    "tabEnabled": true,
+    "pairsPanel": true,
+    "rows": [
+      "Q3\ncamping → camp\nPassage 1 Â· Q3 Â· bank/OCR lexical anchor",
+      "Q4\ncampers → Campers\nPassage 1 Â· Q4 Â· bank/OCR lexical anchor",
+      "Q6\nfew → Few\nPassage 1 Â· Q6 Â· bank/OCR lexical anchor",
+      "Q7\narea → areas\nPassage 1 Â· Q7 Â· bank/OCR lexical anchor",
+      "Q7\nsome → Some\nPassage 1 Â· Q7 Â· bank/OCR lexical anchor",
+      "Q1\nsite → Site\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nget → Get\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nLocal → The\nPassage 1 Â· Q1 Â· bank/OCR article-question anchor",
+      "Q1\nLocal → site\nPassage 1 Â· Q1 Â· bank/OCR article-question anchor",
+      "Q1\nLocal → is\nPassage 1 Â· Q1 Â· bank/OCR article-question anchor"
+    ],
+    "overflow": false
+  },
+  "switches": [
+    {
+      "passage": "0",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Local campsites"
+    },
+    {
+      "passage": "1",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Local campsites"
+    },
+    {
+      "passage": "2",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Local campsites"
+    },
+    {
+      "passage": "3",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Local campsites"
+    },
+    {
+      "passage": "4",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Local campsites"
+    },
+    {
+      "passage": "5",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Local campsites"
+    },
+    {
+      "passage": "6",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Local campsites"
+    },
+    {
+      "passage": "7",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · Local campsites"
+    }
+  ],
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "networkErrors": []
+}

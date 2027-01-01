@@ -44,6 +44,8 @@ export function createNavigationFeature(context) {
     $(".timer-controls").hidden = session.isMock;
     $("#reading-tab").setAttribute("aria-pressed", session.mode === "reading");
     $("#writing-tab").setAttribute("aria-pressed", session.mode === "writing");
+    const moduleLabel = $("#module-label");
+    if (moduleLabel) moduleLabel.textContent = (session.mode === "reading" ? "Reading" : "Writing") + (session.isMock ? " · Mock" : "");
     $("#submit").textContent = session.review
       ? "Back to current"
       : actions.attempt().submittedAt

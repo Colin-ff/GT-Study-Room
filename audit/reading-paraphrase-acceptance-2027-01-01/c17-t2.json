@@ -1,0 +1,49 @@
+{
+  "book": 17,
+  "test": 2,
+  "url": "http://localhost:4175/tests/cambridge-17-gt/test-2.html?mode=reading",
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 17 · Test 2",
+    "hasOpen": true,
+    "overflow": false
+  },
+  "checks": {
+    "pairsTab": true,
+    "rows": [
+      "Q4\nstaff → employees\nParagraph A · Q4 · wording pair",
+      "Q1\nland → ground\nParagraph A · Q1 · verified passage wording",
+      "Q1\nneighbour → next-door resident\nParagraph A · Q1 · verified passage wording",
+      "Q1\nwork → employment\nParagraph A · Q1 · verified passage wording",
+      "Q1\nend → finish\nParagraph A · Q1 · verified passage wording",
+      "Q1\nfind → discover\nParagraph A · Q1 · verified passage wording",
+      "Q1\nmake → create\nParagraph A · Q1 · verified passage wording",
+      "Q1\nuse → employ\nParagraph A · Q1 · verified passage wording",
+      "Q1\nget → obtain\nParagraph A · Q1 · verified passage wording",
+      "Q1\nlook → appear\nParagraph A · Q1 · verified passage wording"
+    ],
+    "text": "同义替换 · 原文 → 题目\nQ4\nstaff → employees\nParagraph A · Q4 · wording pair\nQ1\nland → ground\nParagraph A · Q1 · verified passage wording\nQ1\nneighbour → next-door resident\nParagraph A · Q1 · verified passage wording\nQ1\nwork → employment\nParagraph A · Q1 · verified passage wording\nQ1\nend → finish\nParagraph A · Q1 · verified passage wording\nQ1\nfind → discover\nParagraph A · Q1 · verified passage wording\nQ1\nmake → create\nParagraph A · Q1 · verified passage wording\nQ1\nuse → employ\nParagraph A · Q1 · verified passage wording\nQ1\nget → obtain\nParagraph A · Q1 · verified passage wording\nQ1\nlook → appear\nParagraph A · Q1 · verified passage wording\n保存同义替换",
+    "overflow": false
+  },
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "networkErrors": []
+}

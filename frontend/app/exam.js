@@ -9,6 +9,8 @@ import { createQuestionsFeature } from "../features/questions.js";
 import { createReadingFeature } from "../features/reading.js";
 import { createWritingFeature } from "../features/writing.js";
 import { createAnnotationsFeature } from "../features/annotations.js";
+import { createTranslationFeature } from "../features/translation.js";
+import { sampleProvider } from "../data/sample-translations.js";
 import { createHistoryFeature } from "../features/history.js";
 import { createTimerFeature } from "../features/timer.js";
 import { createNavigationFeature } from "../features/navigation.js";
@@ -48,6 +50,7 @@ export function startExam(window, options = {}) {
       storage: options.storage || window.localStorage,
       ...examStorageKeys(window, data, isMock),
       highlightMoves: data.highlightMoves,
+      readingTextMoves: data.readingTextMoves,
       onError: onStorageError,
     });
   const record = repository.load();
@@ -82,6 +85,7 @@ export function startExam(window, options = {}) {
   };
   const services = {
     now,
+    translationProvider: options.translationProvider ?? sampleProvider,
     grade: (answers) =>
       grade(
         data.groups.flatMap((group) => group.questions),
@@ -115,14 +119,13 @@ export function startExam(window, options = {}) {
   Object.assign(actions, createReadingFeature(context));
   Object.assign(actions, createWritingFeature(context));
   Object.assign(actions, createAnnotationsFeature(context));
+  Object.assign(actions, createTranslationFeature(context));
   Object.assign(actions, createHistoryFeature(context));
   Object.assign(actions, createTimerFeature(context));
   Object.assign(actions, createNavigationFeature(context));
   bindExamEvents(context);
   document.body.classList.toggle("mock-exam", isMock);
   if (isMock) {
-    const title = document.querySelector("#exam-title");
-    title.textContent = title.textContent.replace(/ Practice$/, " Mock");
     document.querySelector("#study-layout").after(document.querySelector("#numbers"));
   }
   if (parameters.has("passage") && !isMock) {
@@ -137,6 +140,7 @@ export function startExam(window, options = {}) {
   const interval = window.setInterval(actions.tick, 500);
   return {
     destroy() {
+      actions.stopTranslations();
       window.clearInterval(interval);
       cleanup.forEach((dispose) => dispose());
       vocabulary.closeReading();

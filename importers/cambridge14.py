@@ -7,6 +7,7 @@ import re
 import subprocess
 import sys
 import tempfile
+from reading_repairs import repair_reading
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("pdf", type=Path)
@@ -333,5 +334,6 @@ for test, writing_first in [(1, 31), (2, 52), (3, 75), (4, 97)]:
         data = {"passages": [passage_data(spec) for spec in PASSAGES[test]],
                 "groups": [make_group(spec, answers) for spec in GROUPS[test]],
                 "writing": writing_data(test, writing_first)}
+    repair_reading(data, 14, test)
     output.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 

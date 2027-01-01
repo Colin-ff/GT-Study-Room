@@ -1,0 +1,64 @@
+{
+  "320": {
+    "innerWidth": 320,
+    "innerHeight": 760,
+    "scrollWidth": 320,
+    "bodyScrollWidth": 320,
+    "overflow": false
+  },
+  "390": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "overflow": false
+  },
+  "1440": {
+    "innerWidth": 1440,
+    "innerHeight": 960,
+    "scrollWidth": 1425,
+    "bodyScrollWidth": 1425,
+    "overflow": false
+  },
+  "book": 17,
+  "test": 1,
+  "url": "http://localhost:4175/tests/cambridge-17-gt/test-1.html?mode=reading",
+  "seeded": {
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:0\":[[0,7,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+    "term": "Baggage",
+    "owner": "0:0"
+  },
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 17 · Test 1",
+    "localStorage": true,
+    "overflow": false
+  },
+  "translated": {
+    "term": "Baggage",
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rowText": "Baggage\nn. 事物或概念、文中提到的对象或概念\n我的备注\n×",
+    "rows": 1,
+    "contexts": [
+      ""
+    ],
+    "historyLength": 0,
+    "historyButtons": [
+      "history-button",
+      "merge-history"
+    ],
+    "vocabulary": true
+  },
+  "switched": {
+    "before": "Arriving in Singapore by planeBaggage claimYou can refer to the flight informati",
+    "controls": 8
+  },
+  "afterSwitch": {
+    "passage": "Singapore AirportGoods and Services Tax (GST) reliefA 3% Goods and Services Tax ",
+    "overflow": false
+  },
+  "contextExpected": false,
+  "contextPresent": false,
+  "notRegistered": false,
+  "errors": [],
+  "networkErrors": []
+}

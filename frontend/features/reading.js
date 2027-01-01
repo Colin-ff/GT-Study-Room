@@ -136,11 +136,18 @@ export function createReadingFeature(context) {
     actions.updateSelectionTools();
   }
 
+  function questionContent(group, active, all = false) {
+    return `<h2>${group.kind}</h2><p class="muted">${escapeHtml(group.instruction)}</p>
+        ${group.kind === "True / False / Not Given" ? '<p class="muted"><strong>TRUE</strong> if the statement agrees with the information<br><strong>FALSE</strong> if it contradicts the information<br><strong>NOT GIVEN</strong> if there is no information on this</p>' : ""}
+        ${actions.groupQuestions(group, active, all)}`;
+  }
+
   function renderReading() {
     vocabulary.closeWriting();
     session.selection = [];
     const active = actions.attempt();
     const group = data.groups[session.groupIndex];
+    const translate = actions.translationAvailable();
     actions.renderReviewFilters();
     $("#sections").innerHTML = data.groups
       .map(
@@ -151,7 +158,7 @@ export function createReadingFeature(context) {
     actions.renderNumbers();
     $("#workspace").innerHTML = `
       <section class="panel"><div class="panel-bar"><span class="eyebrow">Reading passage</span>
-        <div class="panel-tools">
+        <div class="panel-tools legacy-annotation-tools">
           <button id="highlight" class="highlight-split" title="Left half yellow · Right half green · Arrow keys choose a colour" aria-label="Highlight selection" disabled>Highlight selection</button>
           <div class="clear-tools">
             <button id="clear-highlights" class="clear-toggle" aria-haspopup="menu" aria-expanded="false" aria-controls="clear-menu" disabled>Clear<svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -161,18 +168,28 @@ export function createReadingFeature(context) {
             </div>
           </div>
         </div>
-        <button type="button" id="open-vocabulary" class="vocabulary-link" ${session.isMock && !active.submittedAt ? "hidden" : ""}>Vocabulary</button>
+        <button type="button" id="open-vocabulary" class="vocabulary-link legacy-vocabulary-link" ${session.isMock && !active.submittedAt ? "hidden" : ""}>Vocabulary</button>
+        ${translate ? `<div class="translate-tools legacy-translate-tools" lang="zh">
+          <button type="button" id="translate-menu-toggle" aria-haspopup="menu"
+            aria-expanded="false" aria-controls="translate-menu">一键翻译 ▾</button>
+          <div class="clear-menu" id="translate-menu" role="menu" aria-label="一键翻译" hidden>
+            <button id="translate-yellow" role="menuitem" data-translate="yellow">翻译黄色标注</button>
+            <button id="translate-green" role="menuitem" data-translate="green">翻译绿色标注</button>
+            <button id="translate-all" role="menuitem" data-translate="all">翻译全部标注</button>
+          </div>
+        </div><span id="translation-progress" lang="zh" role="status"></span>` : ""}
         <span id="vocab-selection-status" role="status"></span>
       </div><article class="scroll passage" id="passage"></article></section>
       <div id="selection-tools" role="group" aria-label="Selected text actions" hidden>
         <button type="button" data-highlight-color="yellow" aria-label="Highlight yellow" title="Highlight yellow"></button>
         <button type="button" data-highlight-color="green" aria-label="Highlight green" title="Highlight green"></button>
-        <button type="button" id="save-vocabulary" aria-label="Add to vocabulary">+ Vocabulary</button>
+        <button type="button" id="selection-clear" class="selection-clear-action" aria-label="清除所选高亮" title="清除所选高亮" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5 2 9 9-3 3-9-9zM2 13l2-1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        ${translate ? '<button type="button" id="translate-word" lang="zh" hidden>翻译</button>' : ""}
+        <button type="button" id="save-vocabulary" aria-label="Add to vocabulary">+ 收词</button>
+        ${translate ? '<div id="word-translation" lang="zh" role="status"></div>' : ""}
       </div>
       <section class="panel"><div class="panel-bar"><span class="eyebrow">Questions ${group.first}–${group.last}</span><span class="muted" id="reading-progress"></span></div>
-        <div class="scroll" id="questions"><h2>${group.kind}</h2><p class="muted">${escapeHtml(group.instruction)}</p>
-        ${group.kind === "True / False / Not Given" ? '<p class="muted"><strong>TRUE</strong> if the statement agrees with the information<br><strong>FALSE</strong> if it contradicts the information<br><strong>NOT GIVEN</strong> if there is no information on this</p>' : ""}
-        ${actions.groupQuestions(group, active)}</div>
+        <div class="scroll" id="questions">${actions.questionContent(group, active)}</div>
         ${
           actions.hasReview()
             ? `<aside id="review-chat" class="review-chat" lang="zh" aria-labelledby="review-chat-title" hidden>
@@ -188,7 +205,10 @@ export function createReadingFeature(context) {
     actions.renderPassage();
     actions.renderChat();
     actions.updateProgress();
-    if (vocabulary.isOpen()) actions.openPassageVocabulary(undefined, false);
+    if (!actions.vocabularyAvailable()) vocabulary.closeReading();
+    else if (vocabulary.isOpen() || (translate && active.submittedAt && session.vocabularyReview !== active))
+      actions.openPassageVocabulary(undefined, false);
+    session.vocabularyReview = active.submittedAt ? active : null;
   }
 
   function updateProgress() {
@@ -199,6 +219,7 @@ export function createReadingFeature(context) {
   }
 
   return {
+    questionContent,
     renderNumbers,
     renderSummary,
     renderPassage,

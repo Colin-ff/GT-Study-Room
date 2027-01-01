@@ -1,0 +1,33 @@
+{
+    "generatedAt":  "2026-12-31",
+    "lexical":  {
+                    "generatedAt":  "2026-12-31",
+                    "historicalTargetRecords":  13315,
+                    "totalRecords":  24406,
+                    "uniqueEntries":  11610,
+                    "verifiedRecords":  5421,
+                    "generatedRecords":  18985,
+                    "pendingMissing":  0,
+                    "skipped":  0,
+                    "coverage":  1,
+                    "pending":  [
+
+                                ],
+                    "source":  "bank/OCR/PDF local inventory"
+                },
+    "browserPassed":  true,
+    "browserPages":  8,
+    "contextChecks":  [
+                          {
+                              "value":  "True",
+                              "count":  4
+                          },
+                          {
+                              "value":  "False",
+                              "count":  4
+                          }
+                      ],
+    "noRegistered":  0,
+    "consoleErrors":  0,
+    "overflowPages":  0
+}

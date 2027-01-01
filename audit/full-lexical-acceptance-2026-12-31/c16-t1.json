@@ -1,0 +1,65 @@
+{
+  "320": {
+    "innerWidth": 320,
+    "innerHeight": 760,
+    "scrollWidth": 320,
+    "bodyScrollWidth": 320,
+    "overflow": false
+  },
+  "390": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "overflow": false
+  },
+  "1440": {
+    "innerWidth": 1440,
+    "innerHeight": 960,
+    "scrollWidth": 1425,
+    "bodyScrollWidth": 1425,
+    "overflow": false
+  },
+  "book": 16,
+  "test": 1,
+  "url": "http://localhost:4175/tests/cambridge-16-gt/test-1.html?mode=reading",
+  "seeded": {
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:2\":[[279,289,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}",
+    "term": "diplomatic",
+    "owner": "0:2"
+  },
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 16 · Test 1",
+    "localStorage": true,
+    "overflow": false
+  },
+  "translated": {
+    "term": "diplomatic",
+    "progress": "已保存 1 词 · 已翻译 1/1",
+    "rowText": "Krishnan\nn.pr. 专名、名称\n我的备注\n×\ndiplomatic\nadj. 性质或特征、描述文中对象的性质\n我的备注\n×",
+    "rows": 2,
+    "contexts": [
+      "",
+      ""
+    ],
+    "historyLength": 0,
+    "historyButtons": [
+      "history-button",
+      "merge-history"
+    ],
+    "vocabulary": true
+  },
+  "switched": {
+    "before": "Helping pupils to choose optional subjects when they're aged 14-15: what some pu",
+    "controls": 7
+  },
+  "afterSwitch": {
+    "passage": "It's almost time for the next Ripton Festival!As usual, the festival will be hel",
+    "overflow": false
+  },
+  "contextExpected": false,
+  "contextPresent": false,
+  "notRegistered": false,
+  "errors": [],
+  "networkErrors": []
+}

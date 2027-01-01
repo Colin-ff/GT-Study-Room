@@ -1,0 +1,1211 @@
+﻿testKey,book,test,passage,category,term,block,phraseType,substituteFor,providerSupported,found,valid,contextPresent,contextRulePass,pass,fallbackLeak,pos,meanings,context,source
+cambridge-15-gt/test-1,15,1,0,possessive,PayPal’s,6,,,true,true,true,true,true,true,false,专有名词所有格,"[""贝宝的"",""PayPal 平台的""]",指平台设置的在线纠纷处理中心,verified-local
+cambridge-15-gt/test-1,15,1,0,hyphenated,non-delivered,question,,,true,true,true,true,true,true,false,adj.,"[""未送达的"",""未交付的""]",买家还没有收到的,verified-local
+cambridge-15-gt/test-1,15,1,0,plural,days,2,,,true,true,true,true,true,true,false,n.,"[""天数"",""日子""]",计算维权期限的天数,verified-local
+cambridge-15-gt/test-1,15,1,0,plural,agrees,4,,,true,true,true,true,true,true,false,v.,"[""同意"",""一致""]",银行同意处理撤款申请,verified-local
+cambridge-15-gt/test-1,15,1,0,ordinary,company,1,,,true,true,true,true,true,true,false,n.,"[""公司"",""陪伴""]",提供配送或信用卡服务的公司,verified-local
+cambridge-15-gt/test-1,15,1,0,ordinary,ask,2,,,true,true,true,true,true,true,false,v.,"[""询问"",""要求""]",向卖家要求退款或询问信息,verified-local
+cambridge-15-gt/test-1,15,1,0,phrase,left with a neighbour,,curated,,true,true,true,true,true,true,false,phr.,"[""留给邻居"",""由邻居代收""]",包裹被留在邻居处,verified-local
+cambridge-15-gt/test-1,15,1,0,phrase,item cost,5,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-1,15,1,0,question-stem,agree,question,,,true,true,true,true,true,true,false,v.,"[""同意"",""一致""]",指陈述与原文相符,verified-local
+cambridge-15-gt/test-1,15,1,0,question-stem,chargeback,question,,,true,true,true,true,true,true,false,n.,"[""拒付"",""交易撤款""]",通过银行追回已付货款的机制,verified-local
+cambridge-15-gt/test-1,15,1,1,ordinary,best,0,,possessive,true,true,true,true,true,true,false,adj.,"[""最好的"",""最合适的""]",最适合读者需求的,verified-local
+cambridge-15-gt/test-1,15,1,1,hyphenated,flip-top,2,,,true,true,true,true,true,true,false,adj.,"[""翻盖式的"",""可掀开的""]",可以翻开的锅盖,verified-local
+cambridge-15-gt/test-1,15,1,1,plural,traps,1,,,true,true,true,true,true,true,false,n.,"[""陷阱"",""收集器""]",容易积垢的缝隙,verified-local
+cambridge-15-gt/test-1,15,1,1,plural,cookers,title,,,true,true,true,true,true,true,false,n.,"[""炊具"",""炉灶""]",不同型号的电饭锅,verified-local
+cambridge-15-gt/test-1,15,1,1,ordinary,made,3,,,true,true,true,true,true,true,false,v.,"[""制成"",""取得""]",指已经做成或取得,verified-local
+cambridge-15-gt/test-1,15,1,1,ordinary,stainless,1,,,true,true,true,true,true,true,false,adj.,"[""不锈的"",""无污点的""]",stainless steel 指不锈钢,verified-local
+cambridge-15-gt/test-1,15,1,1,phrase,outside of the,,curated,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Rice cookers（本地生成词义）,local-generated
+cambridge-15-gt/test-1,15,1,1,phrase,exterior stays,5,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-1,15,1,1,question-stem,cooked,question,,,true,true,true,true,true,true,false,v.,"[""烹煮"",""做饭""]",用电饭锅煮饭,verified-local
+cambridge-15-gt/test-1,15,1,1,question-stem,keep,question,,,true,true,true,true,true,true,false,v.,"[""保持"",""保留""]",让米饭保持温热,verified-local
+cambridge-15-gt/test-1,15,1,2,ordinary,protection,2,,possessive,true,true,true,true,true,true,false,n.,"[""保护"",""防护""]",屋顶边缘的防护,verified-local
+cambridge-15-gt/test-1,15,1,2,hyphenated,short-duration,3,,,true,true,true,true,true,true,false,adj.,"[""短时的"",""短期的""]",所需时间短的维修,verified-local
+cambridge-15-gt/test-1,15,1,2,plural,workers,2,,,true,true,true,true,true,true,false,n.,"[""工人"",""劳动者""]",屋顶作业人员,verified-local
+cambridge-15-gt/test-1,15,1,2,plural,hazards,1,,,true,true,true,true,true,true,false,n.,"[""危险"",""隐患""]",开工前需识别的危险因素,verified-local
+cambridge-15-gt/test-1,15,1,2,ordinary,minimise,2,,,true,true,true,true,true,true,false,v.,"[""使最小化"",""淡化""]",尽量降低受伤概率,verified-local
+cambridge-15-gt/test-1,15,1,2,ordinary,construction,0,,,true,true,true,true,true,true,false,n.,"[""建筑"",""构造""]",建筑施工行业,verified-local
+cambridge-15-gt/test-1,15,1,2,phrase,before the work starts,,curated,,true,true,true,true,true,true,false,phr.,"[""工作开始前"",""开工之前""]",施工前应完成安全准备,verified-local
+cambridge-15-gt/test-1,15,1,2,phrase,residential building,0,natural,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Safety when working on roofs（本地生成词义）,local-generated
+cambridge-15-gt/test-1,15,1,2,question-stem,planning,question,,,true,true,true,true,true,true,false,n.,"[""规划"",""筹划""]",施工前的规划,verified-local
+cambridge-15-gt/test-1,15,1,2,question-stem,NO,question,,,true,true,true,true,true,true,false,det.,"[""没有"",""无""]",表示否定或上限,verified-local
+cambridge-15-gt/test-1,15,1,3,possessive,doctor's,16,,,true,true,true,true,true,true,false,n.,"[""医生的"",""博士的""]",医生出具的,verified-local
+cambridge-15-gt/test-1,15,1,3,hyphenated,self-employed,7,,,true,true,true,true,true,true,false,adj.,"[""自雇的"",""个体经营的""]",为自己经营业务的,verified-local
+cambridge-15-gt/test-1,15,1,3,plural,weeks,0,,,true,true,true,true,true,true,false,n.,"[""周"",""星期""]",计算怀孕或领取津贴的时间单位,verified-local
+cambridge-15-gt/test-1,15,1,3,plural,women,title,,,true,true,true,true,true,true,false,n.,"[""女性"",""妇女""]",可申请生育津贴的女性,verified-local
+cambridge-15-gt/test-1,15,1,3,ordinary,payslip,16,,,true,true,true,true,true,true,false,n.,"[""工资单"",""薪资明细""]",用于证明收入的工资单,verified-local
+cambridge-15-gt/test-1,15,1,3,ordinary,due,0,,,true,true,true,true,true,true,false,adj.,"[""预期的"",""到期的""]",指宝宝预计出生的时间,verified-local
+cambridge-15-gt/test-1,15,1,3,phrase,evidence of her income,,curated,,true,true,true,true,true,true,false,phr.,"[""她的收入证据"",""她的收入证明""]",材料用于证明申请人的收入,verified-local
+cambridge-15-gt/test-1,15,1,3,phrase,get either,1,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-1,15,1,3,question-stem,necessarily,question,,,true,true,true,true,true,true,false,adv.,"[""必然地"",""必定地""]",与否定词连用表示未必,verified-local
+cambridge-15-gt/test-1,15,1,3,question-stem,Being,question,,,true,true,true,true,true,true,false,v.,"[""是"",""处于""]",表示状态或构成被动语态,verified-local
+cambridge-15-gt/test-1,15,1,4,possessive,state’s,7,,,true,true,true,true,true,true,false,n.,"[""州的"",""国家的""]",指加利福尼亚州的,verified-local
+cambridge-15-gt/test-1,15,1,4,hyphenated,would-be,4,,,true,true,true,true,true,true,false,adj.,"[""想成为的"",""未来的""]",想要淘金致富的,verified-local
+cambridge-15-gt/test-1,15,1,4,plural,responsibilities,3,,,true,true,true,true,true,true,false,n.,"[""责任"",""职责""]",家人接过的经营任务,verified-local
+cambridge-15-gt/test-1,15,1,4,plural,people,1,,,true,true,true,true,true,true,false,n.,"[""人"",""人们""]",指所谈到的人群,verified-local
+cambridge-15-gt/test-1,15,1,4,ordinary,called,5,,,true,true,true,true,true,true,false,v.,"[""称为"",""叫作""]",引出工具或金粉的名称,verified-local
+cambridge-15-gt/test-1,15,1,4,ordinary,Periodically,5,,,true,true,true,true,true,true,false,adv.,"[""定期地"",""间或""]",每隔一段时间取出水银,verified-local
+cambridge-15-gt/test-1,15,1,4,phrase,say about using,,curated,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：The California Gold Rush of 1849（本地生成词义）,local-generated
+cambridge-15-gt/test-1,15,1,4,phrase,brought enormous,6,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-1,15,1,4,question-stem,rockers,question,,,true,true,true,true,true,true,false,n.,"[""摇椅"",""摇动装置""]",摇动式淘金槽,verified-local
+cambridge-15-gt/test-1,15,1,4,question-stem,miner,question,,,true,true,true,true,true,true,false,n.,"[""矿工"",""采矿者""]",淘金的人,verified-local
+cambridge-15-gt/test-2,15,2,0,possessive,Harvey's,title,,,true,true,true,true,true,true,false,n.,"[""哈维的"",""属于哈维的""]",文章标题中的仓储公司名称,verified-local
+cambridge-15-gt/test-2,15,2,0,hyphenated,de-cluttering,2,,,true,true,true,true,true,true,false,v.,"[""整理杂物"",""清理杂乱""]",客户整理家中物品而使用储物服务,verified-local
+cambridge-15-gt/test-2,15,2,0,plural,needs,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Harvey's Storage（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,0,plural,clients,2,,,true,true,true,true,true,true,false,n.,"[""客户们"",""顾客""]",正在整理或装修房产的储物服务客户,verified-local
+cambridge-15-gt/test-2,15,2,0,ordinary,located,0,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Harvey's Storage（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,0,ordinary,need,1,,,true,true,true,true,true,true,false,v.,"[""需要"",""必须""]",表示有必要,verified-local
+cambridge-15-gt/test-2,15,2,0,phrase,your vehicle right,,curated,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Harvey's Storage（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,0,phrase,secure units,1,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-2,15,2,0,question-stem,locks,question,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Harvey's Storage（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,0,question-stem,right,question,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Harvey's Storage（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,1,possessive,town’s,2,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Local museums（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,1,hyphenated,touch-screen,2,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Local museums（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,1,plural,gardens,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Local museums（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,1,plural,aspects,2,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Local museums（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,1,ordinary,fire,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Local museums（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,1,ordinary,eight,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Local museums（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,1,phrase,to the history,,curated,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：Local museums（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,1,phrase,holds collections,4,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-2,15,2,1,question-stem,environmental,question,,,true,true,true,true,true,true,false,adj.,"[""环境的"",""环境保护的""]",与自然保护有关的议题,verified-local
+cambridge-15-gt/test-2,15,2,1,question-stem,kept,question,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Local museums（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,2,possessive,plumber’s,7,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Workplace health and safety considerations for plumbers（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,2,hyphenated,work-related,2,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Workplace health and safety considerations for plumbers（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,2,plural,conductors,7,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Workplace health and safety considerations for plumbers（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,2,plural,contaminants,4,,,true,true,true,true,true,true,false,n.,"[""污染物"",""有害物质""]",空气中可能造成伤害的物质,verified-local
+cambridge-15-gt/test-2,15,2,2,ordinary,estimated,2,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Workplace health and safety considerations for plumbers（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,2,ordinary,equipment,2,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Workplace health and safety considerations for plumbers（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,2,phrase,carbon-monoxide poisoning,,curated,,true,true,true,true,true,true,false,n.,"[""一氧化碳中毒"",""一氧化碳造成的中毒""]",管道工员工接触一氧化碳后的伤害,verified-local
+cambridge-15-gt/test-2,15,2,2,phrase,high concentrations,4,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-2,15,2,2,question-stem,table,question,,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：Workplace health and safety considerations for plumbers（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,2,question-stem,Confined,question,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Workplace health and safety considerations for plumbers（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,3,ordinary,addition,3,,possessive,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to manage flexible working with your employees（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,3,hyphenated,work-life,3,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to manage flexible working with your employees（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,3,plural,members,2,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to manage flexible working with your employees（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,3,plural,appears,3,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to manage flexible working with your employees（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,3,ordinary,assessed,1,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：How to manage flexible working with your employees（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,3,ordinary,need,2,,,true,true,true,true,true,true,false,v.,"[""需要"",""必须""]",表示有必要,verified-local
+cambridge-15-gt/test-2,15,2,3,phrase,shared calendar access,,curated,,true,true,true,true,true,true,false,n.,"[""共享日历访问权"",""共享日程权限""]",同事查看彼此位置的共享日历,verified-local
+cambridge-15-gt/test-2,15,2,3,phrase,feel like,2,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-2,15,2,3,question-stem,for,question,,,true,true,true,true,true,true,false,prep.,"[""为了"",""持续""]",指用途、对象或持续时间,verified-local
+cambridge-15-gt/test-2,15,2,3,question-stem,output,question,,,true,true,true,true,true,true,false,n.,"[""产出"",""工作成果""]",用来评估员工表现的结果,verified-local
+cambridge-15-gt/test-2,15,2,4,possessive,world’s,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Preventing the theft of turtle eggs（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,4,hyphenated,follow-up,question,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Preventing the theft of turtle eggs（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,4,plural,meters,2,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Preventing the theft of turtle eggs（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,4,plural,thousands,2,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Preventing the theft of turtle eggs（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,4,ordinary,back,6,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Preventing the theft of turtle eggs（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,4,ordinary,eventually,6,,,true,true,true,true,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",本文语境：Preventing the theft of turtle eggs（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,4,phrase,by the use,,curated,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Preventing the theft of turtle eggs（本地生成词义）,local-generated
+cambridge-15-gt/test-2,15,2,4,phrase,come near,6,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-2,15,2,4,question-stem,that,question,,,true,true,true,true,true,true,false,pron./conj.,"[""那"",""那些""]",指代前文对象或引出从句,verified-local
+cambridge-15-gt/test-2,15,2,4,question-stem,each,question,,,true,true,true,true,true,true,false,det.,"[""每个"",""各自""]",逐一指明,verified-local
+cambridge-15-gt/test-3,15,3,0,ordinary,designed,1,,possessive,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Young Fashion Designer UK competition（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,0,hyphenated,close-up,3,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Young Fashion Designer UK competition（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,0,plural,Finals,4,,,true,true,true,true,true,true,false,n.pr.,"[""专名"",""名称""]",本文语境：Young Fashion Designer UK competition（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,0,plural,aims,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Young Fashion Designer UK competition（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,0,ordinary,textile,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Young Fashion Designer UK competition（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,0,ordinary,glass,6,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Young Fashion Designer UK competition（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,0,phrase,their entry,,curated,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：Young Fashion Designer UK competition（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,0,phrase,glass trophy,6,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-3,15,3,0,question-stem,count,question,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Young Fashion Designer UK competition（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,0,question-stem,final,question,,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：Young Fashion Designer UK competition（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,1,possessive,Microsoft's,5,,,true,true,true,true,true,true,false,n.pr.,"[""专名"",""名称""]",本文语境：Which keyboard should you buy?（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,1,hyphenated,well-spaced,3,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Which keyboard should you buy?（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,1,plural,features,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Which keyboard should you buy?（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,1,plural,forearms,4,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Which keyboard should you buy?（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,1,ordinary,hurt,4,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Which keyboard should you buy?（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,1,ordinary,expensive,6,,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：Which keyboard should you buy?（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,1,phrase,is designed to,,curated,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Which keyboard should you buy?（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,1,phrase,provides wrist,4,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-3,15,3,1,question-stem,time,question,,,true,true,true,true,true,true,false,n.,"[""时间"",""次数""]",指时间点或一段时间,verified-local
+cambridge-15-gt/test-3,15,3,1,question-stem,good,question,,,true,true,true,true,true,true,false,adj.,"[""好的"",""有利的""]",表示情况有利或评价高,verified-local
+cambridge-15-gt/test-3,15,3,2,ordinary,identify,2,,possessive,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：Working for a small company may be better than you think（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,2,hyphenated,job-seekers,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Working for a small company may be better than you think（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,2,plural,abilities,2,,,true,true,true,true,true,true,false,n.,"[""能力。"",""能力。""]",小公司让员工更易熟悉同事、发现能力、从事多样工作并被上级注意，可能更快晋升。灵活性也有利于适应经济变化。,verified-local
+cambridge-15-gt/test-3,15,3,2,plural,takes,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Working for a small company may be better than you think（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,2,ordinary,potential,3,,,true,true,true,true,true,true,false,adj.,"[""潜力。"",""潜力。""]",小公司让员工更易熟悉同事、发现能力、从事多样工作并被上级注意，可能更快晋升。灵活性也有利于适应经济变化。,verified-local
+cambridge-15-gt/test-3,15,3,2,ordinary,become,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Working for a small company may be better than you think（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,2,phrase,someone within,3,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-3,15,3,2,phrase,well managed,4,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-3,15,3,2,question-stem,company,question,,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：Working for a small company may be better than you think（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,2,question-stem,have,question,,,true,true,true,true,true,true,false,v.,"[""有"",""已经""]",表示具备或构成完成时,verified-local
+cambridge-15-gt/test-3,15,3,3,possessive,life’s,6,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Starting a new job（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,3,ordinary,opinion,2,,hyphenated,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Starting a new job（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,3,plural,rules,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Starting a new job（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,3,plural,justifies,3,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Starting a new job（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,3,ordinary,Dress,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Starting a new job（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,3,ordinary,affect,1,,,true,true,true,true,true,true,false,v.,"[""影响"",""波及""]",个人情况可能改变津贴金额,verified-local
+cambridge-15-gt/test-3,15,3,3,phrase,the emotions,,curated,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Starting a new job（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,3,phrase,first activity,0,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-3,15,3,3,question-stem,might,question,,,true,true,true,true,true,true,false,modal,"[""可能"",""可以""]",表示可能性,verified-local
+cambridge-15-gt/test-3,15,3,3,question-stem,of,question,,,true,true,true,true,true,true,false,prep.,"[""…的"",""…中的""]",表示所属或范围,verified-local
+cambridge-15-gt/test-3,15,3,4,possessive,goose’s,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How animals keep fit（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,4,hyphenated,muscle-protecting,5,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：How animals keep fit（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,4,plural,contestants,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How animals keep fit（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,4,plural,days,4,,,true,true,true,true,true,true,false,n.,"[""天"",""白天""]",用天计算时间,verified-local
+cambridge-15-gt/test-3,15,3,4,ordinary,loss,5,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How animals keep fit（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,4,ordinary,sitting,4,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：How animals keep fit（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,4,phrase,be using inefficient,,curated,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How animals keep fit（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,4,phrase,North Atlantic,11,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-3,15,3,4,question-stem,caused,question,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：How animals keep fit（本地生成词义）,local-generated
+cambridge-15-gt/test-3,15,3,4,question-stem,travel,question,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How animals keep fit（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,0,possessive,park’s,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：New cycle path to Marshbrook Country Park（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,0,hyphenated,built-up,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：New cycle path to Marshbrook Country Park（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,0,plural,keeps,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：New cycle path to Marshbrook Country Park（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,0,plural,makes,3,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：New cycle path to Marshbrook Country Park（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,0,ordinary,friendly,3,,,true,true,true,true,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",本文语境：New cycle path to Marshbrook Country Park（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,0,ordinary,work,2,,,true,true,true,true,true,true,false,n./v.,"[""工作"",""作业""]",指劳动或从事工作,verified-local
+cambridge-15-gt/test-4,15,4,0,phrase,no longer,,curated,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：New cycle path to Marshbrook Country Park（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,0,phrase,reaches Marshbrook,0,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-4,15,4,0,question-stem,original,question,,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：New cycle path to Marshbrook Country Park（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,0,question-stem,longer,question,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：New cycle path to Marshbrook Country Park（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,1,possessive,country’s,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Study dramatic arts at Thornley（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,1,hyphenated,top-quality,0,,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：Study dramatic arts at Thornley（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,1,plural,directors,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Study dramatic arts at Thornley（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,1,plural,workshops,5,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Study dramatic arts at Thornley（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,1,ordinary,academic,1,,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：Study dramatic arts at Thornley（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,1,ordinary,talented,2,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Study dramatic arts at Thornley（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,1,phrase,college provides,,curated,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Study dramatic arts at Thornley（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,1,phrase,two staff,3,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-4,15,4,1,question-stem,training,question,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Study dramatic arts at Thornley（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,1,question-stem,designed,question,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Study dramatic arts at Thornley（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,2,ordinary,one,3,,possessive,true,true,true,true,true,true,false,num./pron.,"[""一"",""一个""]",指单个对象,verified-local
+cambridge-15-gt/test-4,15,4,2,hyphenated,day-to-day,0,,,true,true,true,true,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",本文语境：How to make your working day more enjoyable（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,2,plural,shows,0,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to make your working day more enjoyable（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,2,plural,touches,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to make your working day more enjoyable（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,2,ordinary,family,1,,,true,true,true,true,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",本文语境：How to make your working day more enjoyable（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,2,ordinary,sure,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to make your working day more enjoyable（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,2,phrase,environment feel,1,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-4,15,4,2,phrase,quick walk,2,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-4,15,4,2,question-stem,help,question,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to make your working day more enjoyable（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,2,question-stem,any,question,,,true,true,true,true,true,true,false,det.,"[""任何"",""一些""]",指任一或若干,verified-local
+cambridge-15-gt/test-4,15,4,3,possessive,boss’s,2,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to get promoted（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,3,hyphenated,decision-makers,4,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to get promoted（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,3,plural,achievements,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to get promoted（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,3,plural,needs,3,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to get promoted（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,3,ordinary,enough,3,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to get promoted（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,3,ordinary,relevant,5,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：How to get promoted（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,3,phrase,raise your profile,,curated,,true,true,true,true,true,true,false,n.,"[""提高自己的能见度和知名度。"",""提高自己的能见度和知名度。""]",争取晋升要认识自己的技能和目标，与老板沟通贡献，让决策者了解潜力，并通过内部文章、客户活动及进修提高可见度与能力。,verified-local
+cambridge-15-gt/test-4,15,4,3,phrase,needs enhancing,5,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-4,15,4,3,question-stem,much,question,,,true,true,true,true,true,true,false,det.,"[""许多"",""大量""]",与how连用询问金额,verified-local
+cambridge-15-gt/test-4,15,4,3,question-stem,ONE,question,,,true,true,true,true,true,true,false,num./pron.,"[""一"",""一个""]",指单个对象,verified-local
+cambridge-15-gt/test-4,15,4,4,possessive,animal’s,6,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Animals can tell right from wrong（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,4,hyphenated,co-operation,2,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Animals can tell right from wrong（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,4,plural,presents,1,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Animals can tell right from wrong（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,4,plural,argues,3,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Animals can tell right from wrong（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,4,ordinary,Diana,6,,,true,true,true,true,true,true,false,n.pr.,"[""专名"",""名称""]",本文语境：Animals can tell right from wrong（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,4,ordinary,kingdom,9,,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Animals can tell right from wrong（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,4,phrase,that female monkeys,,curated,,true,true,true,true,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",本文语境：Animals can tell right from wrong（本地生成词义）,local-generated
+cambridge-15-gt/test-4,15,4,4,phrase,have evolved,9,natural,,true,false,false,false,false,false,false,,,,
+cambridge-15-gt/test-4,15,4,4,question-stem,too,question,,,true,true,true,true,true,true,false,adv.,"[""太"",""也""]",表示程度过高或补充,verified-local
+cambridge-15-gt/test-4,15,4,4,question-stem,granted,question,,,true,true,true,true,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",本文语境：Animals can tell right from wrong（本地生成词义）,local-generated
+cambridge-16-gt/test-1,16,1,0,ordinary,Spanish,1,,possessive,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-1,16,1,0,ordinary,getting,5,,hyphenated,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-1,16,1,0,plural,days,3,,,true,true,true,false,true,true,false,n.,"[""天"",""白天""]",,verified-local
+cambridge-16-gt/test-1,16,1,0,plural,puts,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,0,ordinary,Krishnan,0,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-1,16,1,0,ordinary,important,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,0,phrase,between two things,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,0,phrase,really pushes,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-1,16,1,0,question-stem,things,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,0,question-stem,connection,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,1,possessive,town's,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,1,hyphenated,up-to-date,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,1,plural,women,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,1,plural,boats,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,1,ordinary,professional,1,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-1,16,1,1,ordinary,Craft,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,1,phrase,donate some,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,1,phrase,always sell,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-1,16,1,1,question-stem,fair,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,1,question-stem,asked,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-1,16,1,2,possessive,arm's,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,2,hyphenated,close-to-the-body,2,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-1,16,1,2,plural,containers,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,2,plural,cases,2,,,true,true,true,false,true,true,false,n.,"[""情况"",""案例""]",,verified-local
+cambridge-16-gt/test-1,16,1,2,ordinary,person,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,2,ordinary,feed,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-1,16,1,2,phrase,awkward posture,,curated,,true,true,true,false,true,true,false,n.,"[""不自然"",""费力的姿势。""]",,verified-local
+cambridge-16-gt/test-1,16,1,2,phrase,heavy buckets,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-1,16,1,2,question-stem,a,question,,,true,true,true,false,true,true,false,art.,"[""一"",""一个""]",,verified-local
+cambridge-16-gt/test-1,16,1,2,question-stem,fallen,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,3,possessive,customer’s,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,3,ordinary,ignore,3,,hyphenated,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,3,plural,accompanies,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,3,plural,times,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,3,ordinary,helpful,6,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-1,16,1,3,ordinary,range,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,3,phrase,of goods on,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,3,phrase,don't want,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-1,16,1,3,question-stem,care,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,3,question-stem,an,question,,,true,true,true,false,true,true,false,art.,"[""一"",""一个""]",,verified-local
+cambridge-16-gt/test-1,16,1,4,possessive,Ferrando's,3,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-1,16,1,4,hyphenated,Spanish-based,1,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-1,16,1,4,plural,Thermos,4,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-1,16,1,4,plural,seems,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,4,ordinary,count,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,4,ordinary,Closca,1,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-1,16,1,4,phrase,What does,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,4,phrase,seems like,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-1,16,1,4,question-stem,gave,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-1,16,1,4,question-stem,fascinating,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-2,16,2,0,possessive,builder's,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,0,ordinary,study,2,,hyphenated,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-2,16,2,0,plural,Contracts,3,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-2,16,2,0,plural,builders,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,0,ordinary,good,2,,,true,true,true,false,true,true,false,adj.,"[""好的"",""有利的""]",,verified-local
+cambridge-16-gt/test-2,16,2,0,ordinary,find,0,,,true,true,true,false,true,true,false,v.,"[""找到"",""查明""]",,verified-local
+cambridge-16-gt/test-2,16,2,0,phrase,standards of customer,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,0,phrase,Domestic Building,3,natural,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-2,16,2,0,question-stem,very,question,,,true,true,true,false,true,true,false,function.,"[""功能词"",""语法词""]",,local-generated
+cambridge-16-gt/test-2,16,2,0,question-stem,advisable,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-2,16,2,1,possessive,world's,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,1,hyphenated,off-season,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,1,plural,bounces,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,1,plural,branches,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,1,ordinary,Grit,3,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-2,16,2,1,ordinary,hold,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,1,phrase,more difficult,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,1,phrase,dry land,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-2,16,2,1,question-stem,close,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,1,question-stem,location,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,2,possessive,Service's,3,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-2,16,2,2,hyphenated,up-to-date,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,2,plural,members,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,2,plural,areas,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,2,ordinary,financial,0,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-2,16,2,2,ordinary,range,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,2,phrase,financial procedures,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-2,16,2,2,phrase,Youth Orchestra,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-2,16,2,2,question-stem,kept,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,2,question-stem,styles,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,3,possessive,company’s,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,3,hyphenated,work-related,7,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-2,16,2,3,plural,others,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,3,plural,argues,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,3,ordinary,carry,6,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-2,16,2,3,ordinary,clear,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,3,phrase,big companies,6,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-2,16,2,3,phrase,safety policy,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-2,16,2,3,question-stem,on,question,,,true,true,true,false,true,true,false,prep.,"[""在…上"",""关于""]",,verified-local
+cambridge-16-gt/test-2,16,2,3,question-stem,Complete,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-2,16,2,4,possessive,Egypt’s,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,4,hyphenated,lower-class,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,4,plural,chisels,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,4,plural,farmers,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,4,ordinary,decorated,6,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-2,16,2,4,ordinary,written,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,4,phrase,a problem,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-2,16,2,4,phrase,either donated,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-2,16,2,4,question-stem,on,question,,,true,true,true,false,true,true,false,prep.,"[""在…上"",""关于""]",,verified-local
+cambridge-16-gt/test-2,16,2,4,question-stem,were,question,,,true,true,true,false,true,true,false,v.,"[""是"",""处于""]",,verified-local
+cambridge-16-gt/test-3,16,3,0,ordinary,enjoy,3,,possessive,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-3,16,3,0,hyphenated,strange-looking,2,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-3,16,3,0,plural,hundreds,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,0,plural,starts,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,0,ordinary,starting,title,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-3,16,3,0,ordinary,showing,title,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-3,16,3,0,phrase,on the weather,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,0,phrase,starting point,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-3,16,3,0,question-stem,on,question,,,true,true,true,false,true,true,false,prep.,"[""在…上"",""关于""]",,verified-local
+cambridge-16-gt/test-3,16,3,0,question-stem,caves,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,1,possessive,children’s,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,1,hyphenated,life-size,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,1,plural,teams,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,1,plural,classes,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,1,ordinary,usually,0,,,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-16-gt/test-3,16,3,1,ordinary,small,2,,,true,true,true,false,true,true,false,adj.,"[""小的"",""少量的""]",,verified-local
+cambridge-16-gt/test-3,16,3,1,phrase,scarecrows were the,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,1,phrase,two classes,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-3,16,3,1,question-stem,dressed,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-3,16,3,1,question-stem,better,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,2,ordinary,have,2,,possessive,true,true,true,false,true,true,false,v.,"[""有"",""已经""]",,verified-local
+cambridge-16-gt/test-3,16,3,2,hyphenated,build-up,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,2,plural,levels,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,2,plural,machines,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,2,ordinary,make,title,,,true,true,true,false,true,true,false,v.,"[""制作"",""使""]",,verified-local
+cambridge-16-gt/test-3,16,3,2,ordinary,filter,2,,,true,true,true,false,true,true,false,n.,"[""滤器。"",""滤器。""]",,verified-local
+cambridge-16-gt/test-3,16,3,2,phrase,flavour flavor,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,2,phrase,work ethic,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-3,16,3,2,question-stem,service,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,2,question-stem,around,question,,,true,true,true,false,true,true,false,prep./adv.,"[""周围"",""大约""]",,verified-local
+cambridge-16-gt/test-3,16,3,3,ordinary,well,1,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,3,hyphenated,Flow-chart,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-3,16,3,3,plural,discussions,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,3,plural,participants,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,3,ordinary,help,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,3,ordinary,lead,4,,,true,true,true,false,true,true,false,n.,"[""宠物牵引绳。"",""宠物牵引绳。""]",,verified-local
+cambridge-16-gt/test-3,16,3,3,phrase,relevant information,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,3,phrase,first time,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-3,16,3,3,question-stem,answer,question,,,true,true,true,false,true,true,false,n.,"[""答案"",""回答""]",,verified-local
+cambridge-16-gt/test-3,16,3,3,question-stem,MORE,question,,,true,true,true,false,true,true,false,adv.,"[""更多"",""更加""]",,verified-local
+cambridge-16-gt/test-3,16,3,4,possessive,Rublack's,4,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-3,16,3,4,hyphenated,sea-change,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,4,plural,fads,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,4,plural,elites,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,4,ordinary,dry,6,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-3,16,3,4,ordinary,safe,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,4,phrase,suggested certain,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,4,phrase,musicians took,6,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-3,16,3,4,question-stem,th,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-3,16,3,4,question-stem,A,question,,,true,true,true,false,true,true,false,art.,"[""一"",""一个""]",,verified-local
+cambridge-16-gt/test-4,16,4,0,possessive,Danner's,4,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-16-gt/test-4,16,4,0,hyphenated,all-round,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,0,plural,kilometres,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,0,plural,soles,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,0,ordinary,passed,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-4,16,4,0,ordinary,dry,2,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-4,16,4,0,phrase,before starting a,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,0,phrase,soles grip,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-4,16,4,0,question-stem,find,question,,,true,true,true,false,true,true,false,v.,"[""找到"",""查明""]",,verified-local
+cambridge-16-gt/test-4,16,4,0,question-stem,useful,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-4,16,4,1,ordinary,leave,5,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,1,hyphenated,bee-friendly,5,,,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-16-gt/test-4,16,4,1,plural,beekeepers,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,1,plural,resources,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,1,ordinary,everything,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-4,16,4,1,ordinary,send,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,1,phrase,are available,,curated,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-4,16,4,1,phrase,Beekeeping workshop,title,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-4,16,4,1,question-stem,already,question,,,true,true,true,false,true,true,false,function.,"[""功能词"",""语法词""]",,local-generated
+cambridge-16-gt/test-4,16,4,1,question-stem,footwear,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,2,ordinary,questionnaire,5,,possessive,true,true,true,false,true,true,false,n.,"[""问卷。"",""问卷。""]",,verified-local
+cambridge-16-gt/test-4,16,4,2,hyphenated,in-depth,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,2,plural,details,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,2,plural,questions,5,,,true,true,true,false,true,true,false,n.,"[""问题"",""试题""]",,verified-local
+cambridge-16-gt/test-4,16,4,2,ordinary,have,3,,,true,true,true,false,true,true,false,v.,"[""有"",""已经""]",,verified-local
+cambridge-16-gt/test-4,16,4,2,ordinary,promise,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,2,phrase,It's often,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-4,16,4,2,phrase,help identify,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-4,16,4,2,question-stem,because,question,,,true,true,true,false,true,true,false,function.,"[""功能词"",""语法词""]",,local-generated
+cambridge-16-gt/test-4,16,4,2,question-stem,best,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,3,possessive,people's,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,3,hyphenated,new-found,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,3,plural,styles,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,3,plural,dries,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,3,ordinary,job,title,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,3,ordinary,want,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,3,phrase,open mind,,curated,,true,true,true,false,true,true,false,n.,"[""开放"",""愿意接纳的心态。""]",,verified-local
+cambridge-16-gt/test-4,16,4,3,phrase,agreed start,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-4,16,4,3,question-stem,their,question,,,true,true,true,false,true,true,false,det.,"[""他们的"",""它们的""]",,verified-local
+cambridge-16-gt/test-4,16,4,3,question-stem,sense,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,4,possessive,Frankland’s,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,4,hyphenated,old-fashioned,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-4,16,4,4,plural,brothers,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,4,plural,circumstances,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,4,ordinary,unsuitable,9,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-16-gt/test-4,16,4,4,ordinary,raised,3,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-16-gt/test-4,16,4,4,phrase,their employees,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-16-gt/test-4,16,4,4,phrase,her footballing,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-16-gt/test-4,16,4,4,question-stem,A,question,,,true,true,true,false,true,true,false,art.,"[""一"",""一个""]",,verified-local
+cambridge-16-gt/test-4,16,4,4,question-stem,there,question,,,true,true,true,false,true,true,false,adv.,"[""那里"",""在那儿""]",,verified-local
+cambridge-17-gt/test-1,17,1,0,ordinary,luggage,1,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,0,hyphenated,Duty-Free,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,0,plural,screens,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,0,plural,belts,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,0,ordinary,Hotel,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,0,ordinary,Desk,1,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-1,17,1,0,phrase,sure if,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,0,phrase,damaged baggage,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-1,17,1,0,question-stem,split,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,0,question-stem,not,question,,,true,true,true,false,true,true,false,adv.,"[""不"",""没有""]",,verified-local
+cambridge-17-gt/test-1,17,1,1,ordinary,refund,2,,possessive,true,true,true,false,true,true,false,n.,"[""退款"",""退税。""]",,verified-local
+cambridge-17-gt/test-1,17,1,1,hyphenated,Tax-free,2,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-1,17,1,1,plural,Goods,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,1,plural,conditions,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,1,ordinary,least,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,1,ordinary,purchase,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,1,phrase,get a,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,1,phrase,Global Refund,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-1,17,1,1,question-stem,bring,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-1,17,1,1,question-stem,of,question,,,true,true,true,false,true,true,false,prep.,"[""…的"",""…中的""]",,verified-local
+cambridge-17-gt/test-1,17,1,2,possessive,Singapore's,1,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-1,17,1,2,hyphenated,home-grown,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,2,plural,paintings,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,2,plural,Airlines,3,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-1,17,1,2,ordinary,building,1,,,true,true,true,false,true,true,false,n.,"[""建筑物"",""建造""]",,verified-local
+cambridge-17-gt/test-1,17,1,2,ordinary,city,1,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-1,17,1,2,phrase,new Tang building,,curated,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-1,17,1,2,phrase,facilitate bookings,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-1,17,1,2,question-stem,THREE,question,,,true,true,true,false,true,true,false,num.,"[""三"",""三个""]",,verified-local
+cambridge-17-gt/test-1,17,1,2,question-stem,answer,question,,,true,true,true,false,true,true,false,n.,"[""答案"",""回答""]",,verified-local
+cambridge-17-gt/test-1,17,1,3,possessive,everyone’s,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,3,hyphenated,No-one,0,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-1,17,1,3,plural,recruiters,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,3,plural,feels,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,3,ordinary,dress,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,3,ordinary,Why,0,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-1,17,1,3,phrase,s cliches,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,3,phrase,others see,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-1,17,1,3,question-stem,consideration,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,3,question-stem,applicants,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,4,possessive,employee’s,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,4,hyphenated,ring-fence,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,4,plural,hours,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,4,plural,papers,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,4,ordinary,requirement,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,4,ordinary,underestimate,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,4,phrase,time lost,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-1,17,1,4,phrase,planning saves,8,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-1,17,1,4,question-stem,personal,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-1,17,1,4,question-stem,necessary,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-1,17,1,5,possessive,Clanny’s,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,5,hyphenated,self-ignite,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,5,plural,Manufacturers,5,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-1,17,1,5,plural,needs,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,5,ordinary,form,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,5,ordinary,based,4,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-1,17,1,5,phrase,on false principles,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-1,17,1,5,phrase,Clanny remains,5,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-1,17,1,5,question-stem,ventilation,question,,,true,true,true,false,true,true,false,n.,"[""通风。"",""通风。""]",,verified-local
+cambridge-17-gt/test-1,17,1,5,question-stem,separating,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-2,17,2,0,ordinary,price,5,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,0,hyphenated,family-run,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,0,plural,sales,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,0,plural,customers,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,0,ordinary,have,1,,,true,true,true,false,true,true,false,v.,"[""有"",""已经""]",,verified-local
+cambridge-17-gt/test-2,17,2,0,ordinary,great,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,0,phrase,The agency,,curated,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-2,17,2,0,phrase,right flat,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-2,17,2,0,question-stem,competitors,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,0,question-stem,held,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,possessive,UK’s,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,hyphenated,head-torch,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,plural,reflectors,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,plural,requirements,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,ordinary,saddlebag,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,ordinary,past,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,phrase,is safer,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,phrase,flashing lights,3,natural,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,question-stem,torch,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,1,question-stem,statements,question,,,true,true,true,false,true,true,false,n.,"[""陈述"",""声明""]",,verified-local
+cambridge-17-gt/test-2,17,2,2,possessive,employee’s,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,2,hyphenated,non-work,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,2,plural,activities,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,2,plural,requirements,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,2,ordinary,noise,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,2,ordinary,perform,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,2,phrase,ideally away,9,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-2,17,2,2,phrase,work desk,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-2,17,2,2,question-stem,located,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-2,17,2,2,question-stem,text,question,,,true,true,true,false,true,true,false,n.,"[""文本"",""正文""]",,verified-local
+cambridge-17-gt/test-2,17,2,3,possessive,manufacturer’s,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,3,hyphenated,pre-use,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,3,plural,doors,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,3,plural,tools,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,3,ordinary,variety,0,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-2,17,2,3,ordinary,accident,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,3,phrase,portable ladder,,curated,,true,true,true,false,true,true,false,n.,"[""便携式梯子。"",""便携式梯子。""]",,verified-local
+cambridge-17-gt/test-2,17,2,3,phrase,cracked joint,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-2,17,2,3,question-stem,than,question,,,true,true,true,false,true,true,false,conj.,"[""比"",""与…相比""]",,verified-local
+cambridge-17-gt/test-2,17,2,3,question-stem,Safe,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-2,17,2,4,possessive,jumper’s,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,4,hyphenated,on-site,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,4,plural,biomechanics,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,4,plural,adjustments,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-2,17,2,4,ordinary,discovered,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-2,17,2,4,ordinary,region,5,,,true,true,true,false,true,true,false,n.,"[""地区"",""区域""]",,verified-local
+cambridge-17-gt/test-2,17,2,4,phrase,was inspired by,,curated,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-2,17,2,4,phrase,Fosbury goes,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-2,17,2,4,question-stem,and,question,,,true,true,true,false,true,true,false,conj.,"[""和"",""并且""]",,verified-local
+cambridge-17-gt/test-2,17,2,4,question-stem,was,question,,,true,true,true,false,true,true,false,v.,"[""是"",""处于""]",,verified-local
+cambridge-17-gt/test-3,17,3,0,ordinary,sheep,3,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,0,ordinary,platform,4,,hyphenated,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,0,plural,trees,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,0,plural,benches,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,0,ordinary,gate,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,0,ordinary,undergrowth,2,,,true,true,true,false,true,true,false,n.,"[""林下灌木"",""杂草。""]",,verified-local
+cambridge-17-gt/test-3,17,3,0,phrase,for watching wildlife,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,0,phrase,circular path,5,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-3,17,3,0,question-stem,watching,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-3,17,3,0,question-stem,several,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-3,17,3,1,possessive,Sally’s,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,1,hyphenated,ex-tenant,1,,,true,true,true,false,true,true,false,adj.,"[""前租客。"",""前租客。""]",,verified-local
+cambridge-17-gt/test-3,17,3,1,plural,carpets,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,1,plural,days,1,,,true,true,true,false,true,true,false,n.,"[""天"",""白天""]",,verified-local
+cambridge-17-gt/test-3,17,3,1,ordinary,inside,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,1,ordinary,admit,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,1,phrase,with Poppi Properties,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,1,phrase,professionally cleaned,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-3,17,3,1,question-stem,over,question,,,true,true,true,false,true,true,false,adv.,"[""越过"",""溢出""]",,verified-local
+cambridge-17-gt/test-3,17,3,1,question-stem,from,question,,,true,true,true,false,true,true,false,prep.,"[""从"",""来自""]",,verified-local
+cambridge-17-gt/test-3,17,3,2,possessive,employer's,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,2,hyphenated,Flow-chart,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-3,17,3,2,plural,details,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,2,plural,concerns,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,2,ordinary,Procedure,title,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,2,ordinary,raising,0,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-3,17,3,2,phrase,first try,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-3,17,3,2,phrase,time limit,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-3,17,3,2,question-stem,led,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-3,17,3,2,question-stem,AND,question,,,true,true,true,false,true,true,false,conj.,"[""和"",""并且""]",,verified-local
+cambridge-17-gt/test-3,17,3,3,possessive,driver’s,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,3,hyphenated,self-employed,3,,,true,true,true,false,true,true,false,v.,"[""自雇的。"",""自雇的。""]",,verified-local
+cambridge-17-gt/test-3,17,3,3,plural,states,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,3,plural,employers,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,3,ordinary,week,5,,,true,true,true,false,true,true,false,n.,"[""周"",""星期""]",,verified-local
+cambridge-17-gt/test-3,17,3,3,ordinary,skilled,5,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-3,17,3,3,phrase,current driving,7,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-3,17,3,3,phrase,basic mechanical,8,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-3,17,3,3,question-stem,vary,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-3,17,3,3,question-stem,problems,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,4,possessive,Westwood’s,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,4,hyphenated,cold-dark-heat,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,4,plural,petioles,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,4,plural,stems,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,4,ordinary,cradling,5,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-3,17,3,4,ordinary,begin,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,4,phrase,Local farmers are,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-3,17,3,4,phrase,imports dominate,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-3,17,3,4,question-stem,text,question,,,true,true,true,false,true,true,false,n.,"[""文本"",""正文""]",,verified-local
+cambridge-17-gt/test-3,17,3,4,question-stem,pink,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,0,ordinary,Nature,1,,possessive,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-4,17,4,0,hyphenated,close-up,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,0,plural,refreshments,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,0,plural,animals,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,0,ordinary,manage,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,0,ordinary,Centre,3,,,true,true,true,false,true,true,false,n.,"[""中心"",""机构""]",,verified-local
+cambridge-17-gt/test-4,17,4,0,phrase,at a,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,0,phrase,Pugsley Beach,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-4,17,4,0,question-stem,the,question,,,true,true,true,false,true,true,false,art.,"[""该"",""这些""]",,verified-local
+cambridge-17-gt/test-4,17,4,0,question-stem,Choose,question,,,true,true,true,false,true,true,false,v.,"[""选择"",""挑选""]",,verified-local
+cambridge-17-gt/test-4,17,4,1,ordinary,particularly,1,,possessive,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-17-gt/test-4,17,4,1,hyphenated,sixth-form,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,1,plural,ages,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,1,plural,meetings,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,1,ordinary,time,4,,,true,true,true,false,true,true,false,n.,"[""时间"",""次数""]",,verified-local
+cambridge-17-gt/test-4,17,4,1,ordinary,joining,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-4,17,4,1,phrase,External applicants have,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,1,phrase,view course,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-4,17,4,1,question-stem,with,question,,,true,true,true,false,true,true,false,prep.,"[""和"",""带有""]",,verified-local
+cambridge-17-gt/test-4,17,4,1,question-stem,number,question,,,true,true,true,false,true,true,false,n.,"[""数量"",""数字""]",,verified-local
+cambridge-17-gt/test-4,17,4,2,possessive,climber’s,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,2,hyphenated,petrol-driven,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,2,plural,sizes,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,2,plural,Ivars,0,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-4,17,4,2,ordinary,wide,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,2,ordinary,public,3,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-4,17,4,2,phrase,wood chippings,,curated,,true,true,true,false,true,true,false,n.,"[""碎木屑。"",""碎木屑。""]",,verified-local
+cambridge-17-gt/test-4,17,4,2,phrase,timber yard,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-4,17,4,2,question-stem,flow,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,2,question-stem,WORD,question,,,true,true,true,false,true,true,false,n.,"[""词"",""单词""]",,verified-local
+cambridge-17-gt/test-4,17,4,3,possessive,customer’s,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,3,hyphenated,X-rayed,2,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-4,17,4,3,plural,customers,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,3,plural,tools,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,3,ordinary,provide,3,,,true,true,true,false,true,true,false,v.,"[""提供"",""供应""]",,verified-local
+cambridge-17-gt/test-4,17,4,3,ordinary,need,1,,,true,true,true,false,true,true,false,v.,"[""需要"",""必须""]",,verified-local
+cambridge-17-gt/test-4,17,4,3,phrase,reinforcing steel,,curated,,true,true,true,false,true,true,false,n.,"[""钢筋。"",""钢筋。""]",,verified-local
+cambridge-17-gt/test-4,17,4,3,phrase,key elements,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-4,17,4,3,question-stem,Actions,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-17-gt/test-4,17,4,3,question-stem,installed,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-4,17,4,4,possessive,People’s,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,4,hyphenated,fast-growing,8,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-17-gt/test-4,17,4,4,plural,humans,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,4,plural,gardens,12,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,4,ordinary,traditionally,4,,,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-17-gt/test-4,17,4,4,ordinary,animal,8,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-17-gt/test-4,17,4,4,phrase,methods of,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-17-gt/test-4,17,4,4,phrase,incorrect management,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-17-gt/test-4,17,4,4,question-stem,that,question,,,true,true,true,false,true,true,false,pron./conj.,"[""那"",""那些""]",,verified-local
+cambridge-17-gt/test-4,17,4,4,question-stem,by,question,,,true,true,true,false,true,true,false,prep.,"[""通过"",""在…之前""]",,verified-local
+cambridge-18-gt/test-1,18,1,0,ordinary,try,5,,possessive,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-18-gt/test-1,18,1,0,hyphenated,dry-cleaning,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-1,18,1,0,plural,belongings,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,0,plural,items,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,0,ordinary,left,0,,,true,true,true,false,true,true,false,v.,"[""离开"",""留下""]",,verified-local
+cambridge-18-gt/test-1,18,1,0,ordinary,customer,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,0,phrase,a sign saying,,curated,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-1,18,1,0,phrase,cleaner refuses,5,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-1,18,1,0,question-stem,enough,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,0,question-stem,agree,question,,,true,true,true,false,true,true,false,v.,"[""同意"",""一致""]",,verified-local
+cambridge-18-gt/test-1,18,1,1,possessive,children’s,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,1,hyphenated,like-minded,9,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-1,18,1,1,plural,women,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,1,plural,readers,title,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,1,ordinary,meet,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,1,ordinary,full,11,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,1,phrase,to join this,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,1,phrase,Poetry writing,10,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-1,18,1,1,question-stem,correct,question,,,true,true,true,false,true,true,false,adj.,"[""正确的"",""准确的""]",,verified-local
+cambridge-18-gt/test-1,18,1,1,question-stem,possible,question,,,true,true,true,false,true,true,false,adj.,"[""可能的"",""可行的""]",,verified-local
+cambridge-18-gt/test-1,18,1,2,possessive,anyone’s,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,2,hyphenated,six-monthly,1,,,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-18-gt/test-1,18,1,2,plural,examples,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,2,plural,injuries,4,,,true,true,true,false,true,true,false,n.,"[""伤害"",""损伤""]",,verified-local
+cambridge-18-gt/test-1,18,1,2,ordinary,simple,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,2,ordinary,surprising,4,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-1,18,1,2,phrase,CE mark,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,2,phrase,international standards,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-1,18,1,2,question-stem,as,question,,,true,true,true,false,true,true,false,prep./conj.,"[""作为"",""当…时""]",,verified-local
+cambridge-18-gt/test-1,18,1,2,question-stem,text,question,,,true,true,true,false,true,true,false,n.,"[""文本"",""正文""]",,verified-local
+cambridge-18-gt/test-1,18,1,3,possessive,customer’s,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,3,hyphenated,word-of-mouth,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,3,plural,complains,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,3,plural,expectations,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,3,ordinary,result,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,3,ordinary,see,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,3,phrase,has usually,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-1,18,1,3,phrase,annoyance yet,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-1,18,1,3,question-stem,WORD,question,,,true,true,true,false,true,true,false,n.,"[""词"",""单词""]",,verified-local
+cambridge-18-gt/test-1,18,1,3,question-stem,you,question,,,true,true,true,false,true,true,false,pron.,"[""你"",""你们""]",,verified-local
+cambridge-18-gt/test-1,18,1,4,possessive,stork’s,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,4,hyphenated,six-acre,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,4,plural,crowds,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,4,plural,Giles,1,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-18-gt/test-1,18,1,4,ordinary,breeding,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-1,18,1,4,ordinary,historical,6,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-18-gt/test-1,18,1,4,phrase,routes of some,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,4,phrase,cold snap,6,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-1,18,1,4,question-stem,stork,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-1,18,1,4,question-stem,white,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,0,ordinary,turn,12,,possessive,true,true,true,false,true,true,false,v.,"[""转动"",""变成""]",,verified-local
+cambridge-18-gt/test-2,18,2,0,hyphenated,water-resistant,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,0,plural,feet,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,0,plural,makes,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,0,ordinary,given,4,,,true,true,true,false,true,true,false,adj.,"[""给定的"",""指定的""]",,verified-local
+cambridge-18-gt/test-2,18,2,0,ordinary,Cowl,7,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-18-gt/test-2,18,2,0,phrase,to avoid carrying,,curated,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-2,18,2,0,phrase,except winter,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-2,18,2,0,question-stem,of,question,,,true,true,true,false,true,true,false,prep.,"[""…的"",""关于""]",,verified-local
+cambridge-18-gt/test-2,18,2,0,question-stem,sleeping,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-2,18,2,1,possessive,author’s,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,1,hyphenated,full-length,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,1,plural,sessions,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,1,plural,entrants,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,1,ordinary,agent,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,1,ordinary,minimum,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,1,phrase,won the prize,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,1,phrase,highly commended,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-2,18,2,1,question-stem,successful,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-18-gt/test-2,18,2,1,question-stem,can,question,,,true,true,true,false,true,true,false,modal,"[""能"",""可以""]",,verified-local
+cambridge-18-gt/test-2,18,2,2,ordinary,feedback,1,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,2,hyphenated,low-cost,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,2,plural,rebates,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,2,plural,outcomes,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,2,ordinary,survey,1,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-18-gt/test-2,18,2,2,ordinary,healthier,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,2,phrase,health strategies,9,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-2,18,2,2,phrase,Improve mental,8,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-2,18,2,2,question-stem,training,question,,,true,true,true,false,true,true,false,v./n.,"[""培训"",""训练""]",,verified-local
+cambridge-18-gt/test-2,18,2,2,question-stem,not,question,,,true,true,true,false,true,true,false,adv.,"[""不"",""没有""]",,verified-local
+cambridge-18-gt/test-2,18,2,3,ordinary,clean,4,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,3,hyphenated,Cross-contamination,4,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-18-gt/test-2,18,2,3,plural,items,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,3,plural,Breaks,16,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-18-gt/test-2,18,2,3,ordinary,service,17,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,3,ordinary,reported,8,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-2,18,2,3,phrase,Loose clothing,10,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-2,18,2,3,phrase,lifted carefully,12,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-2,18,2,3,question-stem,text,question,,,true,true,true,false,true,true,false,n.,"[""文本"",""正文""]",,verified-local
+cambridge-18-gt/test-2,18,2,3,question-stem,All,question,,,true,true,true,false,true,true,false,det.,"[""全部"",""所有的""]",,verified-local
+cambridge-18-gt/test-2,18,2,4,possessive,Freeman's,3,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-18-gt/test-2,18,2,4,hyphenated,mind-expanding,4,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-2,18,2,4,plural,values,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,4,plural,cats,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,4,ordinary,knitted,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-2,18,2,4,ordinary,sense,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,4,phrase,sewing activities,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-2,18,2,4,phrase,mother bought,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-2,18,2,4,question-stem,originally,question,,,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-18-gt/test-2,18,2,4,question-stem,company,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-18-gt/test-3,18,3,0,possessive,Delwood's,6,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-18-gt/test-3,18,3,0,hyphenated,stand-up,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,0,plural,boards,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,0,plural,Buses,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,0,ordinary,surf,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,0,ordinary,closer,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,0,phrase,This beach can,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,0,phrase,bring drinks,10,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-3,18,3,0,question-stem,sport,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,0,question-stem,A,question,,,true,true,true,false,true,true,false,不定冠词,"[""一个"",""某一""]",,verified-local
+cambridge-18-gt/test-3,18,3,1,possessive,Water’s,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,1,ordinary,having,5,,hyphenated,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-3,18,3,1,plural,customers,title,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,1,plural,people,1,,,true,true,true,false,true,true,false,n.,"[""人"",""人们""]",,verified-local
+cambridge-18-gt/test-3,18,3,1,ordinary,reduction,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,1,ordinary,billing,6,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-3,18,3,1,phrase,owners receive Sydney,,curated,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-18-gt/test-3,18,3,1,phrase,billing facility,7,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-3,18,3,1,question-stem,every,question,,,true,true,true,false,true,true,false,function.,"[""功能词"",""语法词""]",,local-generated
+cambridge-18-gt/test-3,18,3,1,question-stem,extra,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,2,ordinary,travel,1,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,2,hyphenated,first-come,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,2,plural,parks,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,2,plural,cars,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,2,ordinary,mileage,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,2,ordinary,cycling,0,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-3,18,3,2,phrase,address them,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-3,18,3,2,phrase,many individuals,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-3,18,3,2,question-stem,may,question,,,true,true,true,false,true,true,false,modal,"[""可能"",""可以""]",,verified-local
+cambridge-18-gt/test-3,18,3,2,question-stem,be,question,,,true,true,true,false,true,true,false,v.,"[""是"",""处于""]",,verified-local
+cambridge-18-gt/test-3,18,3,3,ordinary,likely,4,,possessive,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-18-gt/test-3,18,3,3,hyphenated,build-up,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,3,plural,shelves,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,3,plural,holders,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,3,ordinary,certain,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,3,ordinary,object,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,3,phrase,safely stored,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-3,18,3,3,phrase,blind corners,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-3,18,3,3,question-stem,office,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,3,question-stem,and,question,,,true,true,true,false,true,true,false,conj.,"[""和"",""并且""]",,verified-local
+cambridge-18-gt/test-3,18,3,4,possessive,today’s,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,4,hyphenated,straight-line,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,4,plural,ruts,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,4,plural,obstacles,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,4,ordinary,parallel,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,4,ordinary,create,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,4,phrase,regarding the maintenance,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-3,18,3,4,phrase,eastern parts,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-3,18,3,4,question-stem,made,question,,,true,true,true,false,true,true,false,v.,"[""制成"",""取得""]",,verified-local
+cambridge-18-gt/test-3,18,3,4,question-stem,period,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,0,ordinary,bowl,8,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,0,hyphenated,built-in,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,0,plural,criticisms,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,0,plural,models,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,0,ordinary,reportedly,8,,,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-18-gt/test-4,18,4,0,ordinary,thought,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,0,phrase,existing kitchen appliance,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,0,phrase,simply freeze,12,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-4,18,4,0,question-stem,larger,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,0,question-stem,their,question,,,true,true,true,false,true,true,false,限定词,"[""他们的"",""它们的""]",,verified-local
+cambridge-18-gt/test-4,18,4,1,possessive,night's,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,1,hyphenated,three-night,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,1,plural,techniques,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,1,plural,dishes,0,,,true,true,true,false,true,true,false,n.,"[""菜肴"",""盘子""]",,verified-local
+cambridge-18-gt/test-4,18,4,1,ordinary,Personal,1,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-18-gt/test-4,18,4,1,ordinary,Car,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,1,phrase,NOT GIVEN,,curated,,true,true,true,false,true,true,false,phr.,"[""未提及"",""未说明""]",,verified-local
+cambridge-18-gt/test-4,18,4,1,phrase,instruction manual,7,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-4,18,4,1,question-stem,topics,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,1,question-stem,their,question,,,true,true,true,false,true,true,false,det.,"[""他们的"",""它们的""]",,verified-local
+cambridge-18-gt/test-4,18,4,2,ordinary,Improper,9,,possessive,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-18-gt/test-4,18,4,2,hyphenated,tight-fitting,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-4,18,4,2,plural,respirators,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,2,plural,edges,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,2,ordinary,sore,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,2,ordinary,wear,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,2,phrase,fits properly,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-4,18,4,2,phrase,negative pressure,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-4,18,4,2,question-stem,each,question,,,true,true,true,false,true,true,false,det.,"[""每个"",""各自""]",,verified-local
+cambridge-18-gt/test-4,18,4,2,question-stem,order,question,,,true,true,true,false,true,true,false,n.,"[""顺序"",""命令""]",,verified-local
+cambridge-18-gt/test-4,18,4,3,possessive,people’s,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,3,hyphenated,slip-resistant,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,3,plural,pipes,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,3,plural,hoses,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,3,ordinary,wrapped,7,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-4,18,4,3,ordinary,system,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,3,phrase,remove unused,6,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-4,18,4,3,phrase,use non-slip,9,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-4,18,4,3,question-stem,everything,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-4,18,4,3,question-stem,Remove,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,4,possessive,spring’s,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,4,hyphenated,time-consuming,9,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-18-gt/test-4,18,4,4,plural,foxes,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,4,plural,parks,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,4,ordinary,cloudless,2,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-18-gt/test-4,18,4,4,ordinary,warmer,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,4,phrase,Section G,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,4,phrase,nocturnal world,5,natural,,true,false,false,false,true,false,false,,,,
+cambridge-18-gt/test-4,18,4,4,question-stem,boar,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-18-gt/test-4,18,4,4,question-stem,Choose,question,,,true,true,true,false,true,true,false,v.,"[""选择"",""挑选""]",,verified-local
+cambridge-19-gt/test-1,19,1,0,ordinary,straight,6,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,0,hyphenated,on-board,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,0,plural,Tickets,6,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-1,19,1,0,plural,cyclists,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,0,ordinary,obliged,6,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-1,19,1,0,ordinary,Gobridge,title,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-1,19,1,0,phrase,a tram from,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,0,phrase,city bus,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-1,19,1,0,question-stem,railway,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-19-gt/test-1,19,1,0,question-stem,given,question,,,true,true,true,false,true,true,false,adj.,"[""给定的"",""指定的""]",,verified-local
+cambridge-19-gt/test-1,19,1,1,ordinary,sure,6,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,1,hyphenated,T-shirt,2,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-1,19,1,1,plural,months,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,1,plural,colours,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,1,ordinary,say,10,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-19-gt/test-1,19,1,1,ordinary,going,6,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-1,19,1,1,phrase,match the,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,1,phrase,customer reviews,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-1,19,1,1,question-stem,be,question,,,true,true,true,false,true,true,false,v.,"[""是"",""处于""]",,verified-local
+cambridge-19-gt/test-1,19,1,1,question-stem,than,question,,,true,true,true,false,true,true,false,conj.,"[""比"",""与…相比""]",,verified-local
+cambridge-19-gt/test-1,19,1,2,possessive,leader’s,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,2,hyphenated,self-assured,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-1,19,1,2,plural,makes,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,2,plural,problems,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,2,ordinary,expected,5,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-1,19,1,2,ordinary,managing,6,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-1,19,1,2,phrase,leaders surround,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-1,19,1,2,phrase,act quickly,7,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-1,19,1,2,question-stem,producing,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-1,19,1,2,question-stem,them,question,,,true,true,true,false,true,true,false,pron.,"[""他们"",""它们""]",,verified-local
+cambridge-19-gt/test-1,19,1,3,possessive,organisation's,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,3,hyphenated,ex-line,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,3,plural,things,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,3,plural,explanations,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,3,ordinary,smooth,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,3,ordinary,say,2,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-19-gt/test-1,19,1,3,phrase,leaving date,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-1,19,1,3,phrase,basic type,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-1,19,1,3,question-stem,can,question,,,true,true,true,false,true,true,false,modal,"[""能"",""可以""]",,verified-local
+cambridge-19-gt/test-1,19,1,3,question-stem,resign,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,4,possessive,people’s,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,4,hyphenated,voice-to-voice,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,4,plural,constants,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,4,plural,necessitates,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,4,ordinary,nature,11,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,4,ordinary,almost,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,4,phrase,What do,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-1,19,1,4,phrase,arguably changing,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-1,19,1,4,question-stem,and,question,,,true,true,true,false,true,true,false,conj.,"[""和"",""并且""]",,verified-local
+cambridge-19-gt/test-1,19,1,4,question-stem,say,question,,,true,true,true,false,true,true,false,v.,"[""说"",""表明""]",,verified-local
+cambridge-19-gt/test-2,19,2,0,possessive,country’s,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,0,hyphenated,well-known,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,0,plural,views,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,0,plural,miles,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,0,ordinary,involved,9,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-2,19,2,0,ordinary,area,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,0,phrase,the marked,,curated,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-2,19,2,0,phrase,narrow cliff,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-2,19,2,0,question-stem,heard,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,0,question-stem,marked,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-2,19,2,1,ordinary,course,4,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,1,hyphenated,seven-storey,0,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-19-gt/test-2,19,2,1,plural,leaseholders,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,1,plural,corridors,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,1,ordinary,indicating,6,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-2,19,2,1,ordinary,penetration,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,1,phrase,stated hours,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,1,phrase,major building,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-2,19,2,1,question-stem,your,question,,,true,true,true,false,true,true,false,det.,"[""你的"",""你们的""]",,verified-local
+cambridge-19-gt/test-2,19,2,1,question-stem,neighbour,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,2,possessive,client's,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,2,hyphenated,Flow-chart,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-2,19,2,2,plural,ensures,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,2,plural,clothes,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,2,ordinary,have,1,,,true,true,true,false,true,true,false,v.,"[""有"",""已经""]",,verified-local
+cambridge-19-gt/test-2,19,2,2,ordinary,possible,1,,,true,true,true,false,true,true,false,adj.,"[""可能的"",""可行的""]",,verified-local
+cambridge-19-gt/test-2,19,2,2,phrase,services helps,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-2,19,2,2,phrase,workers often,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-2,19,2,2,question-stem,second,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,2,question-stem,WORD,question,,,true,true,true,false,true,true,false,n.,"[""词"",""单词""]",,verified-local
+cambridge-19-gt/test-2,19,2,3,ordinary,overwhelming,8,,possessive,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-2,19,2,3,hyphenated,work-life,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,3,plural,pets,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,3,plural,prizes,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,3,ordinary,known,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,3,ordinary,become,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,3,phrase,prioritise prioritize,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,3,phrase,simply chatting,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-2,19,2,3,question-stem,physically,question,,,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-19-gt/test-2,19,2,3,question-stem,relatives,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,4,possessive,City’s,title,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,4,ordinary,Permissive,4,,hyphenated,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-19-gt/test-2,19,2,4,plural,indicators,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,4,plural,supports,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,4,ordinary,primary,1,,,true,true,true,false,true,true,false,adj.,"[""主要的"",""初级的""]",,verified-local
+cambridge-19-gt/test-2,19,2,4,ordinary,until,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,4,phrase,obesity is,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-2,19,2,4,phrase,parenting skills,5,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-2,19,2,4,question-stem,became,question,,,true,true,true,false,true,true,false,v.,"[""变成"",""成为""]",,verified-local
+cambridge-19-gt/test-2,19,2,4,question-stem,helpful,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-19-gt/test-3,19,3,0,possessive,director's,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,0,hyphenated,Non-actors,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-3,19,3,0,plural,reviews,title,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,0,plural,themselves,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,0,ordinary,audience,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,0,ordinary,like,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,0,phrase,this film,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,0,phrase,Purple Rainbow,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-3,19,3,0,question-stem,again,question,,,true,true,true,false,true,true,false,function.,"[""功能词"",""语法词""]",,local-generated
+cambridge-19-gt/test-3,19,3,0,question-stem,seems,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,1,possessive,driver's,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,1,hyphenated,first-timer,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,1,plural,tigers,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,1,plural,lions,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,1,ordinary,extreme,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,1,ordinary,fantastic,7,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-19-gt/test-3,19,3,1,phrase,watch someone,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,1,phrase,passenger seat,5,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-3,19,3,1,question-stem,raise,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,1,question-stem,special,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-19-gt/test-3,19,3,2,possessive,company's,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,2,hyphenated,work-related,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-3,19,3,2,plural,jobs,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,2,plural,qualifications,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,2,ordinary,yourself,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,2,ordinary,cope,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,2,phrase,in-house redundancy,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-3,19,3,2,phrase,make useful,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-3,19,3,2,question-stem,Initial,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-3,19,3,2,question-stem,requirements,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,3,possessive,Palvin’s,title,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,3,ordinary,staff,0,,hyphenated,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,3,plural,jackets,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,3,plural,soles,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,3,ordinary,chest,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,3,ordinary,infection,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,3,phrase,laundry allowance,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,3,phrase,outside work,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-3,19,3,3,question-stem,any,question,,,true,true,true,false,true,true,false,det.,"[""任何"",""一些""]",,verified-local
+cambridge-19-gt/test-3,19,3,3,question-stem,may,question,,,true,true,true,false,true,true,false,modal,"[""可能"",""可以""]",,verified-local
+cambridge-19-gt/test-3,19,3,4,possessive,team’s,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,4,hyphenated,little-studied,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-3,19,3,4,plural,lips,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,4,plural,societies,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,4,ordinary,had,3,,,true,true,true,false,true,true,false,v.,"[""有"",""已经""]",,verified-local
+cambridge-19-gt/test-3,19,3,4,ordinary,detail,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,4,phrase,skeletal remains,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,4,phrase,grass pollen,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-3,19,3,4,question-stem,length,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-3,19,3,4,question-stem,old,question,,,true,true,true,false,true,true,false,function.,"[""功能词"",""语法词""]",,local-generated
+cambridge-19-gt/test-4,19,4,0,possessive,Chocolotta’s,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,0,ordinary,squashed,1,,hyphenated,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-4,19,4,0,plural,rolls,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,0,plural,makes,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,0,ordinary,often,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,0,ordinary,Dream,0,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-4,19,4,0,phrase,more generous,,curated,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-19-gt/test-4,19,4,0,phrase,outside tables,7,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-4,19,4,0,question-stem,It,question,,,true,true,true,false,true,true,false,pron.,"[""它"",""这件事""]",,verified-local
+cambridge-19-gt/test-4,19,4,0,question-stem,Recent,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-4,19,4,1,ordinary,planned,0,,possessive,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-4,19,4,1,hyphenated,south-east,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,1,plural,shops,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,1,plural,reports,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,1,ordinary,mall,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,1,ordinary,Another,2,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-4,19,4,1,phrase,be free for,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,1,phrase,testing facilities,5,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-4,19,4,1,question-stem,of,question,,,true,true,true,false,true,true,false,prep.,"[""…的"",""…中的""]",,verified-local
+cambridge-19-gt/test-4,19,4,1,question-stem,outside,question,,,true,true,true,false,true,true,false,n.,"[""外面"",""外部""]",,verified-local
+cambridge-19-gt/test-4,19,4,2,ordinary,eating,7,,possessive,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-19-gt/test-4,19,4,2,hyphenated,non-refundable,7,,,true,true,true,false,true,true,false,adj.,"[""不予退款的。"",""不予退款的。""]",,verified-local
+cambridge-19-gt/test-4,19,4,2,plural,certificates,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,2,plural,prices,12,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,2,ordinary,third,12,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,2,ordinary,three,3,,,true,true,true,false,true,true,false,num.,"[""三"",""三个""]",,verified-local
+cambridge-19-gt/test-4,19,4,2,phrase,can still obtain,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,2,phrase,Minor accidents,12,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-4,19,4,2,question-stem,make,question,,,true,true,true,false,true,true,false,v.,"[""制作"",""使""]",,verified-local
+cambridge-19-gt/test-4,19,4,2,question-stem,required,question,,,true,true,true,false,true,true,false,v.,"[""要求"",""需要""]",,verified-local
+cambridge-19-gt/test-4,19,4,3,possessive,holder's,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,3,hyphenated,full-time,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,3,plural,qualifications,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,3,plural,Requirements,2,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-19-gt/test-4,19,4,3,ordinary,assistance,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,3,ordinary,high,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,3,phrase,do scholarship winners,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,3,phrase,Personal removal,6,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-4,19,4,3,question-stem,if,question,,,true,true,true,false,true,true,false,conj.,"[""如果"",""是否""]",,verified-local
+cambridge-19-gt/test-4,19,4,3,question-stem,answer,question,,,true,true,true,false,true,true,false,n.,"[""答案"",""回答""]",,verified-local
+cambridge-19-gt/test-4,19,4,4,possessive,Knepp’s,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,4,hyphenated,south-west,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,4,plural,groves,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,4,plural,ecologists,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,4,ordinary,free,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,4,ordinary,swept,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,4,phrase,support of people,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-19-gt/test-4,19,4,4,phrase,engaging people,7,natural,,true,false,false,false,true,false,false,,,,
+cambridge-19-gt/test-4,19,4,4,question-stem,ONLY,question,,,true,true,true,false,true,true,false,adv.,"[""仅仅"",""才""]",,verified-local
+cambridge-19-gt/test-4,19,4,4,question-stem,make,question,,,true,true,true,false,true,true,false,v.,"[""制作"",""使""]",,verified-local
+cambridge-20-gt/test-1,20,1,0,ordinary,Top,title,,possessive,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-1,20,1,0,hyphenated,pre-pitched,7,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-1,20,1,0,plural,Downs,4,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-1,20,1,0,plural,rooms,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,0,ordinary,pub,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,0,ordinary,well,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,0,phrase,a short,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,0,phrase,anyone looking,11,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-1,20,1,0,question-stem,You,question,,,true,true,true,false,true,true,false,pron.,"[""你"",""你们""]",,verified-local
+cambridge-20-gt/test-1,20,1,0,question-stem,pay,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-1,20,1,1,ordinary,take,1,,possessive,true,true,true,false,true,true,false,v.,"[""采取"",""花费""]",,verified-local
+cambridge-20-gt/test-1,20,1,1,hyphenated,peak-time,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,1,plural,punctures,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,1,plural,levers,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,1,ordinary,think,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,1,ordinary,inner,3,,,true,true,true,false,true,true,false,adj.,"[""内部的"",""内心的""]",,verified-local
+cambridge-20-gt/test-1,20,1,1,phrase,You are,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,1,phrase,think first,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-1,20,1,1,question-stem,traffic-free,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,1,question-stem,travel,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,2,possessive,person’s,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,2,hyphenated,co-worker,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,2,plural,emotions,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,2,plural,reasons,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,2,ordinary,rock,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,2,ordinary,colleague,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,2,phrase,behaviour behavior,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,2,phrase,second thing,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-1,20,1,2,question-stem,text,question,,,true,true,true,false,true,true,false,n.,"[""文本"",""正文""]",,verified-local
+cambridge-20-gt/test-1,20,1,2,question-stem,from,question,,,true,true,true,false,true,true,false,prep.,"[""从"",""来自""]",,verified-local
+cambridge-20-gt/test-1,20,1,3,ordinary,rent,2,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,3,hyphenated,long-term,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,3,plural,outgoings,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,3,plural,competitors,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,3,ordinary,measurable,1,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-1,20,1,3,ordinary,choice,3,,,true,true,true,false,true,true,false,n.,"[""选择"",""选项""]",,verified-local
+cambridge-20-gt/test-1,20,1,3,phrase,why customers,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-1,20,1,3,phrase,product has,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-1,20,1,3,question-stem,product,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,3,question-stem,make,question,,,true,true,true,false,true,true,false,v.,"[""制作"",""使""]",,verified-local
+cambridge-20-gt/test-1,20,1,4,possessive,children’s,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,4,hyphenated,great-grandfather,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,4,plural,children,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,4,plural,members,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,4,ordinary,identification,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,4,ordinary,expand,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,4,phrase,Communities appreciate the,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,4,phrase,children had,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-1,20,1,4,question-stem,exhibition,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-1,20,1,4,question-stem,location,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,0,ordinary,perfect,6,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,0,hyphenated,family-friendly,6,,,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-20-gt/test-2,20,2,0,plural,points,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,0,plural,picnics,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,0,ordinary,suitable,6,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-2,20,2,0,ordinary,Great,title,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-2,20,2,0,phrase,on this,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,0,phrase,Simply return,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-2,20,2,0,question-stem,stop,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,0,question-stem,Cyclists,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-2,20,2,1,ordinary,fit,1,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,1,hyphenated,Flow-chart,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-2,20,2,1,plural,colleges,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,1,plural,interns,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,1,ordinary,study,4,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-2,20,2,1,ordinary,success,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,1,phrase,it's important,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-2,20,2,1,phrase,online fashion,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-2,20,2,1,question-stem,specialise,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,1,question-stem,ONE,question,,,true,true,true,false,true,true,false,num./pron.,"[""一"",""一个""]",,verified-local
+cambridge-20-gt/test-2,20,2,2,ordinary,essential,4,,possessive,true,true,true,false,true,true,false,adj.,"[""必要的"",""基本的""]",,verified-local
+cambridge-20-gt/test-2,20,2,2,hyphenated,non-quality,2,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-2,20,2,2,plural,standards,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,2,plural,competitors,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,2,ordinary,detecting,2,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-2,20,2,2,ordinary,cashier,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,2,phrase,cashier needs,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-2,20,2,2,phrase,ring something,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-2,20,2,2,question-stem,low-quality,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-2,20,2,2,question-stem,products,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,3,possessive,people's,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,3,hyphenated,Flow-chart,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-2,20,2,3,plural,people,3,,,true,true,true,false,true,true,false,n.,"[""人"",""人们""]",,verified-local
+cambridge-20-gt/test-2,20,2,3,plural,mistakes,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,3,ordinary,access,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,3,ordinary,made,2,,,true,true,true,false,true,true,false,v.,"[""制成"",""取得""]",,verified-local
+cambridge-20-gt/test-2,20,2,3,phrase,maturity phases,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-2,20,2,3,phrase,see rapid,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-2,20,2,3,question-stem,growth,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,3,question-stem,planning,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-2,20,2,4,possessive,nursery’s,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,4,hyphenated,three-month,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,4,plural,years,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,4,plural,chairs,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,4,ordinary,Jewell,0,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-2,20,2,4,ordinary,past,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,4,phrase,They were,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-2,20,2,4,phrase,toy-free period,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-2,20,2,4,question-stem,it,question,,,true,true,true,false,true,true,false,pron.,"[""它"",""这件事""]",,verified-local
+cambridge-20-gt/test-2,20,2,4,question-stem,began,question,,,true,true,true,false,true,true,false,v.,"[""开始"",""着手""]",,verified-local
+cambridge-20-gt/test-3,20,3,0,possessive,children’s,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,0,hyphenated,line-up,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,0,plural,snacks,5,,,true,true,true,false,true,true,false,n.,"[""零食。"",""零食。""]",,verified-local
+cambridge-20-gt/test-3,20,3,0,plural,funds,9,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,0,ordinary,Ireland,3,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-3,20,3,0,ordinary,phenomenal,3,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-3,20,3,0,phrase,event used to,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,0,phrase,visit Wales,title,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-3,20,3,0,question-stem,the,question,,,true,true,true,false,true,true,false,定冠词,"[""该"",""那个""]",,verified-local
+cambridge-20-gt/test-3,20,3,0,question-stem,singers,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,1,ordinary,goal,3,,possessive,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-3,20,3,1,hyphenated,one-to-one,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,1,plural,hazards,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,1,plural,cars,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,1,ordinary,particularly,9,,,true,true,true,false,true,true,false,adv.,"[""方式或程度"",""表示动作或状态的方式""]",,local-generated
+cambridge-20-gt/test-3,20,3,1,ordinary,work,4,,,true,true,true,false,true,true,false,n./v.,"[""工作"",""作业""]",,verified-local
+cambridge-20-gt/test-3,20,3,1,phrase,driving course can,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,1,phrase,personalised feedback,6,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-3,20,3,1,question-stem,lessons,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,1,question-stem,BAC,question,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-3,20,3,2,possessive,Darren's,1,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-3,20,3,2,hyphenated,non-refundable,question,,,true,true,true,false,true,true,false,adj.,"[""不予退款的。"",""不予退款的。""]",,verified-local
+cambridge-20-gt/test-3,20,3,2,plural,hours,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,2,plural,cycles,title,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,2,ordinary,August,4,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-3,20,3,2,ordinary,school,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,2,phrase,are advised at,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,2,phrase,large selection,1,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-3,20,3,2,question-stem,to,question,,,true,true,true,false,true,true,false,prep./inf.,"[""向"",""为了""]",,verified-local
+cambridge-20-gt/test-3,20,3,2,question-stem,are,question,,,true,true,true,false,true,true,false,v.,"[""是"",""处于""]",,verified-local
+cambridge-20-gt/test-3,20,3,3,ordinary,option,8,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,3,ordinary,saved,4,,hyphenated,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-3,20,3,3,plural,data,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,3,plural,sections,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,3,ordinary,continue,8,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,3,ordinary,start,1,,,true,true,true,false,true,true,false,v.,"[""开始"",""启动""]",,verified-local
+cambridge-20-gt/test-3,20,3,3,phrase,Current Vacancies,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,3,phrase,really want,6,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-3,20,3,3,question-stem,this,question,,,true,true,true,false,true,true,false,pron.,"[""这"",""这些""]",,verified-local
+cambridge-20-gt/test-3,20,3,3,question-stem,tab,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,4,possessive,Pedersen’s,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,4,hyphenated,three-bladed,1,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-3,20,3,4,plural,projects,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,4,plural,distances,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,4,ordinary,begin,10,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,4,ordinary,tune,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,4,phrase,building capable of,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,4,phrase,debate has,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-3,20,3,4,question-stem,countries,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-3,20,3,4,question-stem,include,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,0,possessive,brand's,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,0,hyphenated,water-resistant,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,0,plural,trainers,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,0,plural,bottles,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,0,ordinary,main,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,0,ordinary,fabric,1,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-4,20,4,0,phrase,be appropriate,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,0,phrase,Deuter trans,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-4,20,4,0,question-stem,letter,question,,,true,true,true,false,true,true,false,n.,"[""字母"",""信件""]",,verified-local
+cambridge-20-gt/test-4,20,4,0,question-stem,from,question,,,true,true,true,false,true,true,false,prep.,"[""从"",""来自""]",,verified-local
+cambridge-20-gt/test-4,20,4,1,ordinary,surfing,4,,possessive,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-4,20,4,1,hyphenated,thrill-seeker,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,1,plural,involves,0,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,1,plural,covers,3,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,1,ordinary,jumping,0,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-4,20,4,1,ordinary,sure,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,1,phrase,coasteering with learning,,curated,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-4,20,4,1,phrase,challenging thrill-seeker,3,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-4,20,4,1,question-stem,footwear,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,1,question-stem,hire,question,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,2,ordinary,come,8,,possessive,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,2,hyphenated,part-time,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,2,plural,positives,5,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,2,plural,advantages,4,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,2,ordinary,interesting,3,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-4,20,4,2,ordinary,Otherwise,2,,,true,true,true,false,true,true,false,n.pr.,"[""专名"",""名称""]",,local-generated
+cambridge-20-gt/test-4,20,4,2,phrase,simply assume,7,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-4,20,4,2,phrase,finding opportunities,0,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-4,20,4,2,question-stem,potential,question,,,true,true,true,false,true,true,false,adj.,"[""潜在的"",""可能的""]",,verified-local
+cambridge-20-gt/test-4,20,4,2,question-stem,money,question,,,true,true,true,false,true,true,false,adj.,"[""性质或特征"",""描述文中对象的性质""]",,local-generated
+cambridge-20-gt/test-4,20,4,3,possessive,company’s,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,3,hyphenated,must-have,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,3,plural,seconds,1,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,3,plural,skills,2,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,3,ordinary,within,3,,,true,true,true,false,true,true,false,prep.,"[""在…以内"",""不超过""]",,verified-local
+cambridge-20-gt/test-4,20,4,3,ordinary,first,2,,,true,true,true,false,true,true,false,adj.,"[""第一的"",""最早的""]",,verified-local
+cambridge-20-gt/test-4,20,4,3,phrase,make bold,4,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-4,20,4,3,phrase,perfect first,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-4,20,4,3,question-stem,any,question,,,true,true,true,false,true,true,false,det.,"[""任何"",""一些""]",,verified-local
+cambridge-20-gt/test-4,20,4,3,question-stem,giving,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-4,20,4,4,possessive,empire's,7,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,4,hyphenated,high-status,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,4,plural,forms,6,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,4,plural,discoveries,title,,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,4,ordinary,way,8,,,true,true,true,false,true,true,false,n.,"[""方式"",""道路""]",,verified-local
+cambridge-20-gt/test-4,20,4,4,ordinary,made,title,,,true,true,true,false,true,true,false,v.,"[""制成"",""取得""]",,verified-local
+cambridge-20-gt/test-4,20,4,4,phrase,have been foreigners,,curated,,true,true,true,false,true,true,false,n.,"[""事物或概念"",""文中提到的对象或概念""]",,local-generated
+cambridge-20-gt/test-4,20,4,4,phrase,Assyrian settlers,2,natural,,true,false,false,false,true,false,false,,,,
+cambridge-20-gt/test-4,20,4,4,question-stem,recorded,question,,,true,true,true,false,true,true,false,v.,"[""动作或状态"",""表示文中相关的动作或状态""]",,local-generated
+cambridge-20-gt/test-4,20,4,4,question-stem,that,question,,,true,true,true,false,true,true,false,pron./conj.,"[""那"",""那些""]",,verified-local

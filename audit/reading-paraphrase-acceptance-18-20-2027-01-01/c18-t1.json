@@ -1,0 +1,93 @@
+{
+  "book": 18,
+  "test": 1,
+  "url": "http://localhost:4176/tests/cambridge-18-gt/test-1.html?mode=reading",
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 18 · Test 1",
+    "hasOpen": true,
+    "overflow": false
+  },
+  "checks": {
+    "tabEnabled": true,
+    "pairsPanel": true,
+    "rows": [
+      "Q2\nprovide → give\nPassage 1 Â· Q2 Â· bank/OCR aligned wording",
+      "Q5\npayment → compensation\nPassage 1 Â· Q5 Â· bank/OCR aligned wording",
+      "Q5\nclaim → request\nPassage 1 Â· Q5 Â· bank/OCR aligned wording",
+      "Q1\ndry → Dry\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nEven → even\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\ntrue → TRUE\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nitem → items\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q1\nThere → there\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q2\nDry → dry\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor",
+      "Q2\ncleaning → cleaner\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor"
+    ],
+    "overflow": false
+  },
+  "switches": [
+    {
+      "passage": "0",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+    },
+    {
+      "passage": "1",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+    },
+    {
+      "passage": "2",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+    },
+    {
+      "passage": "3",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+    },
+    {
+      "passage": "4",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+    },
+    {
+      "passage": "5",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+    },
+    {
+      "passage": "6",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+    }
+  ],
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "networkErrors": []
+}

@@ -3,17 +3,12 @@
     "anchors": [
       [
         1,
-        "Heavy-duty locks and keys are provided to all",
-        "Heavy-duty locks and keys are provided to all"
-      ],
-      [
-        2,
-        "of our customers and included in the prices listed.",
-        "of our customers and included in the prices listed."
+        "Heavy-duty locks and keys are provided to all of our customers and included in the prices listed.",
+        "Heavy-duty locks and keys are provided to all of our customers and included in the prices listed."
       ]
     ],
     "reason": "题干 extra charge（额外收费）与原文 included in the prices listed（已含在所列价格里）矛盾，所以选 FALSE。",
-    "contrast": "这里的锁和钥匙虽被换行拆开，但合起来明确包含在价格中，不能因为没看到价格数字就选 NOT GIVEN。",
+    "contrast": "provided 表示提供，included in the prices listed 明确说明费用已包含在标价内。",
     "terms": {
       "included in the prices": "已包含在价格中。",
       "24-hour access": "全天可进出。",
@@ -25,7 +20,7 @@
   "2": {
     "anchors": [
       [
-        2,
+        1,
         "You can hire the unit with the storage capacity you need, for the period of time that the storage is required, in a sound and secure environment, monitored by CCTV.",
         "You can hire the unit with the storage capacity you need, for the period of time that the storage is required, in a sound and secure environment, monitored by CCTV."
       ]
@@ -37,7 +32,7 @@
   "3": {
     "anchors": [
       [
-        2,
+        1,
         "With 24-hour access, customers can deliver and collect items when it is convenient to do so, unrestricted by business or office hours.",
         "With 24-hour access, customers can deliver and collect items when it is convenient to do so, unrestricted by business or office hours."
       ]
@@ -49,7 +44,7 @@
   "4": {
     "anchors": [
       [
-        2,
+        1,
         "Tarmac roadways allow customers to park cars and lorries immediately outside their units, minimising the effort required to collect or drop items off.",
         "Tarmac roadways allow customers to park cars and lorries immediately outside their units, minimising the effort required to collect or drop items off."
       ]
@@ -61,7 +56,7 @@
   "5": {
     "anchors": [
       [
-        4,
+        3,
         "We can provide you with short- or long-term affordable hire in a safe and secure environment.",
         "We can provide you with short- or long-term affordable hire in a safe and secure environment."
       ]
@@ -73,7 +68,7 @@
   "6": {
     "anchors": [
       [
-        4,
+        3,
         "You are responsible for organising transport but we can also recommend local van and driver hire companies.",
         "You are responsible for organising transport but we can also recommend local van and driver hire companies."
       ]
@@ -232,7 +227,7 @@
   "18": {
     "anchors": [
       [
-        8,
+        7,
         "pipes are often conductive and so gloves which provide insulation should form part of a plumber’s tool kit, as should a plumbing voltage monitor and a volt tester.",
         "pipes are often conductive and so gloves which provide insulation should form part of a plumber’s tool kit, as should a plumbing voltage monitor and a volt tester."
       ]
@@ -244,7 +239,7 @@
   "19": {
     "anchors": [
       [
-        8,
+        7,
         "Electrical equipment like bridging conductors should be regularly checked, with appropriate tags on the equipment to verify its safety.",
         "Electrical equipment like bridging conductors should be regularly checked, with appropriate tags on the equipment to verify its safety."
       ]
@@ -256,7 +251,7 @@
   "20": {
     "anchors": [
       [
-        8,
+        7,
         "The project should be stopped immediately if there is any sign of electricity, so that the power can be disconnected by a qualified electrician prior to continuing work.",
         "The project should be stopped immediately if there is any sign of electricity, so that the power can be disconnected by a qualified electrician prior to continuing work."
       ]
@@ -288,7 +283,7 @@
   "22": {
     "anchors": [
       [
-        2,
+        1,
         "It can be a big step to implement such a change in your business, so if you are slightly cautious then I recommend perhaps setting up an end-of-the-day review to see how much progress has been made.",
         "It can be a big step to implement such a change in your business, so if you are slightly cautious then I recommend perhaps setting up an end-of-the-day review to see how much progress has been made."
       ]
@@ -300,7 +295,7 @@
   "23": {
     "anchors": [
       [
-        3,
+        2,
         "In my eyes, it is also vital that there is shared calendar access for everyone so that people",
         "In my eyes, it is also vital that there is shared calendar access for everyone so that people"
       ]
@@ -312,7 +307,7 @@
   "24": {
     "anchors": [
       [
-        4,
+        2,
         "Technology now exists to enable employees to stay in touch with other members of staff and external partners. iMeet, for example, is a tool which allows all forms of collaboration for remote working, from video conferencing, live chat and file sharing to screen sharing.",
         "Technology now exists to enable employees to stay in touch with other members of staff and external partners. iMeet, for example, is a tool which allows all forms of collaboration for remote working, from video conferencing, live chat and file sharing to screen sharing."
       ]
@@ -324,7 +319,7 @@
   "25": {
     "anchors": [
       [
-        6,
+        3,
         "work the exact hours they want and do not have to cope with distraction caused by other employees.",
         "work the exact hours they want and do not have to cope with distraction caused by other employees."
       ]
@@ -336,7 +331,7 @@
   "26": {
     "anchors": [
       [
-        6,
+        3,
         "Being outside the confines of the office walls also appears to foster creativity.",
         "Being outside the confines of the office walls also appears to foster creativity."
       ]
@@ -348,7 +343,7 @@
   "27": {
     "anchors": [
       [
-        6,
+        3,
         "In terms of the business, we find this helps with top talent recruitment and staff retention, and a happy workforce is a more successful one.",
         "In terms of the business, we find this helps with top talent recruitment and staff retention, and a happy workforce is a more successful one."
       ]

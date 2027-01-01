@@ -1,0 +1,122 @@
+﻿testKey,book,test,passage,title,rows,expectedTarget,within8to12,deviationFrom10,distinctQuestions,groundedBoth,assignedQuestionHasNeither,wrongQuestionAttribution,identicalRows,ungroundedRows,status
+cambridge-15-gt/test-1,15,1,0,Consumer advice,6,10,false,-4,6,6,0,0,1,0,count-deviation
+cambridge-15-gt/test-1,15,1,1,Rice cookers,8,10,true,-2,8,8,0,0,0,0,ok-count
+cambridge-15-gt/test-1,15,1,2,Safety when working on roofs,8,10,true,-2,8,8,0,0,0,0,ok-count
+cambridge-15-gt/test-1,15,1,3,Maternity Allowance for working women,5,10,false,-5,5,5,0,0,0,0,count-deviation
+cambridge-15-gt/test-1,15,1,4,The California Gold Rush of 1849,13,10,false,3,13,13,0,0,0,0,count-deviation
+cambridge-15-gt/test-2,15,2,0,Harvey's Storage,6,10,false,-4,6,6,0,0,0,0,count-deviation
+cambridge-15-gt/test-2,15,2,1,Local museums,8,10,true,-2,8,8,0,0,0,0,ok-count
+cambridge-15-gt/test-2,15,2,2,Workplace health and safety considerations for plumbers,6,10,false,-4,6,3,1,3,1,0,count-deviation
+cambridge-15-gt/test-2,15,2,3,How to manage flexible working with your employees,7,10,false,-3,7,6,0,1,1,0,count-deviation
+cambridge-15-gt/test-2,15,2,4,Preventing the theft of turtle eggs,13,10,false,3,13,9,2,4,1,0,count-deviation
+cambridge-15-gt/test-3,15,3,0,Young Fashion Designer UK competition,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-15-gt/test-3,15,3,1,Which keyboard should you buy?,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-15-gt/test-3,15,3,2,Working for a small company may be better than you think,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-15-gt/test-3,15,3,3,Starting a new job,8,10,true,-2,4,8,0,0,0,0,ok-count
+cambridge-15-gt/test-3,15,3,4,How animals keep fit,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-15-gt/test-4,15,4,0,New cycle path to Marshbrook Country Park,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-15-gt/test-4,15,4,1,Study dramatic arts at Thornley,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-15-gt/test-4,15,4,2,How to make your working day more enjoyable,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-15-gt/test-4,15,4,3,How to get promoted,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-15-gt/test-4,15,4,4,Animals can tell right from wrong,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-16-gt/test-1,16,1,0,Helping pupils to choose optional subjects when they're aged 14-15: what some pupils say,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-16-gt/test-1,16,1,1,It's almost time for the next Ripton Festival!,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-16-gt/test-1,16,1,2,Reducing injuries on the farm,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-16-gt/test-1,16,1,3,Good customer service in retail,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-16-gt/test-1,16,1,4,Plastic is no longer fantastic,9,10,true,-1,5,9,0,0,0,0,ok-count
+cambridge-16-gt/test-2,16,2,0,How to choose your builder,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-16-gt/test-2,16,2,1,Island adventure activities,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-16-gt/test-2,16,2,2,Barrington Music Service: Business and Development Manager,8,10,true,-2,6,8,0,0,0,0,ok-count
+cambridge-16-gt/test-2,16,2,3,Health and safety in small businesses,8,10,true,-2,7,8,0,0,0,0,ok-count
+cambridge-16-gt/test-2,16,2,4,Jobs in ancient Egypt,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-16-gt/test-3,16,3,0,Maps showing walks starting from Bingham Town Hall,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-16-gt/test-3,16,3,1,The Maplehampton scarecrow competition – a great success!,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-16-gt/test-3,16,3,2,Qualities that make a great barista,8,10,true,-2,8,8,0,0,0,0,ok-count
+cambridge-16-gt/test-3,16,3,3,Running a meeting,10,10,true,0,1,10,0,0,0,0,ok-count
+cambridge-16-gt/test-3,16,3,4,Feathers as decoration in European history,10,10,true,0,9,9,1,1,0,0,ok-count
+cambridge-16-gt/test-4,16,4,0,The best hiking boots,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-16-gt/test-4,16,4,1,Beekeeping workshop at Elm Farm,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-16-gt/test-4,16,4,2,Should you pay someone to write your CV?,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-16-gt/test-4,16,4,3,Starting a new job,10,10,true,0,2,10,0,0,0,0,ok-count
+cambridge-16-gt/test-4,16,4,4,History of women’s football in Britain,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-17-gt/test-1,17,1,0,Arriving in Singapore by plane,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-17-gt/test-1,17,1,1,Singapore Airport,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-17-gt/test-1,17,1,2,Singapore Guide A walk around the Orchard Road district,9,10,true,-1,4,9,0,0,0,0,ok-count
+cambridge-17-gt/test-1,17,1,3,Writing a personal CV that will attract employers,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-17-gt/test-1,17,1,4,The value of being organised at work,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-17-gt/test-1,17,1,5,A significant development in mining safety,10,10,true,0,3,10,0,0,0,0,ok-count
+cambridge-17-gt/test-2,17,2,0,Want to rent a property?,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-17-gt/test-2,17,2,1,Cycle lights,10,10,true,0,4,9,1,1,0,0,ok-count
+cambridge-17-gt/test-2,17,2,2,Maintaining a safe environment for employees working on computers,10,10,true,0,1,10,0,0,0,0,ok-count
+cambridge-17-gt/test-2,17,2,3,Using portable ladders,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-17-gt/test-2,17,2,4,The story of the Fosbury Flop,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-17-gt/test-3,17,3,0,Local countryside walks,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-17-gt/test-3,17,3,1,Poppi Properties,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-17-gt/test-3,17,3,2,Procedure for making a complaint at work,10,10,true,0,1,10,0,0,0,0,ok-count
+cambridge-17-gt/test-3,17,3,3,Driving a taxi or private hire vehicle,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-17-gt/test-3,17,3,4,Forced rhubarb,10,10,true,0,2,10,0,0,0,0,ok-count
+cambridge-17-gt/test-4,17,4,0,Outdoor activities for all the family,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-17-gt/test-4,17,4,1,Hinchingbrooke School Sixth Form,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-17-gt/test-4,17,4,2,Tree cutters at work,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-17-gt/test-4,17,4,3,Plumbing skills,10,10,true,0,2,10,0,0,0,0,ok-count
+cambridge-17-gt/test-4,17,4,4,Why it is important to save species like the dormouse,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-18-gt/test-1,18,1,0,What to do if your clothes have been lost or damaged by a dry cleaner,10,10,true,0,3,9,1,1,0,0,ok-count
+cambridge-18-gt/test-1,18,1,1,Groups for readers and writers,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-18-gt/test-1,18,1,2,Mechanical lifting equipment,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-18-gt/test-1,18,1,3,Dealing with customer complaints,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-18-gt/test-1,18,1,4,White storks back in Britain after hundreds of years,10,10,true,0,8,10,0,0,0,0,ok-count
+cambridge-18-gt/test-2,18,2,0,Choosing the best sleeping bag,10,10,true,0,3,10,0,0,0,0,ok-count
+cambridge-18-gt/test-2,18,2,1,The Spread the Word Life Writing Prize,10,10,true,0,3,10,0,0,0,0,ok-count
+cambridge-18-gt/test-2,18,2,2,Encouraging employees to be healthy: a guide for employers,8,10,true,-2,7,8,0,0,0,0,ok-count
+cambridge-18-gt/test-2,18,2,3,Marama Beach Hotel and Bistro: guidelines for working in the kitchen,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-18-gt/test-2,18,2,4,A home-sewing revival: the return of Clothkits,10,10,true,0,5,9,1,1,0,0,ok-count
+cambridge-18-gt/test-3,18,3,0,Manly Beaches,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-18-gt/test-3,18,3,1,Sydney Water: advice for customers paying a bill,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-18-gt/test-3,18,3,2,Company car parking policy,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-18-gt/test-3,18,3,3,Ensuring safety in the office,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-18-gt/test-3,18,3,4,Roman Roads,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-18-gt/test-4,18,4,0,The best ice cream makers,10,10,true,0,3,10,0,0,0,0,ok-count
+cambridge-18-gt/test-4,18,4,1,Photography weekend course on the coast of Cornwall,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-18-gt/test-4,18,4,2,Respiratory Protective Equipment — advice for factory employees,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-18-gt/test-4,18,4,3,Working with cows in a dairy,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-18-gt/test-4,18,4,4,Night photography in autumn,10,10,true,0,10,10,0,0,0,0,ok-count
+cambridge-19-gt/test-1,19,1,0,Gobridge Tramlink — Frequently Asked Questions (FAQs),10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-19-gt/test-1,19,1,1,Adorable knitwear,10,10,true,0,2,10,0,0,0,0,ok-count
+cambridge-19-gt/test-1,19,1,2,How to become a great leader,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-19-gt/test-1,19,1,3,Resigning from a job in a professional manner,10,10,true,0,2,10,0,0,0,0,ok-count
+cambridge-19-gt/test-1,19,1,4,Emojis,10,10,true,0,3,10,0,0,0,0,ok-count
+cambridge-19-gt/test-2,19,2,0,Local campsites,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-19-gt/test-2,19,2,1,Durridge Heights (DH) Newsletter,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-19-gt/test-2,19,2,2,A day in the life of a care worker,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-19-gt/test-2,19,2,3,How to find a good balance between your work and your personal life,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-19-gt/test-2,19,2,4,City’s ‘Henry’ programme gives children choices while helping parents stay in the driving seat,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-19-gt/test-3,19,3,0,Film reviews,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-19-gt/test-3,19,3,1,Sports events in New Zealand,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-19-gt/test-3,19,3,2,What to do if you are made redundant,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-19-gt/test-3,19,3,3,Palvin’s Restaurant,10,10,true,0,2,8,0,2,0,0,ok-count
+cambridge-19-gt/test-3,19,3,4,The forgotten role of women in medieval arts,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-19-gt/test-4,19,4,0,Customer reviews of cafés in the town of Artingly,10,10,true,0,2,10,0,0,0,0,ok-count
+cambridge-19-gt/test-4,19,4,1,Frog Valley development,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-19-gt/test-4,19,4,2,Percil Training Institute,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-19-gt/test-4,19,4,3,Percil Memorial Training Scholarships,10,10,true,0,3,10,0,0,0,0,ok-count
+cambridge-19-gt/test-4,19,4,4,Divided opinions about letting farmland return to its natural state,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-20-gt/test-1,20,1,0,Top campsites to visit,10,10,true,0,3,10,0,0,0,0,ok-count
+cambridge-20-gt/test-1,20,1,1,Cycling in Plymouth,10,10,true,0,4,10,0,0,0,0,ok-count
+cambridge-20-gt/test-1,20,1,2,Learning to conduct difficult conversations in the workplace,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-20-gt/test-1,20,1,3,Making a success out of a new business,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-20-gt/test-1,20,1,4,Reading Section 3,10,10,true,0,6,9,0,1,0,0,ok-count
+cambridge-20-gt/test-2,20,2,0,Great cycling trails,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-20-gt/test-2,20,2,1,What steps to take to become a fashion designer,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-20-gt/test-2,20,2,2,Types of training in business,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-20-gt/test-2,20,2,3,The small business lifecycle,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-20-gt/test-2,20,2,4,The nursery that took all the children’s toys away,10,10,true,0,8,10,0,0,0,0,ok-count
+cambridge-20-gt/test-3,20,3,0,Why not visit Wales and go to a festival?,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-20-gt/test-3,20,3,1,The benefits of taking an advanced driving course,10,10,true,0,6,10,0,0,0,0,ok-count
+cambridge-20-gt/test-3,20,3,2,Cambridge is a city of cycles,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-20-gt/test-3,20,3,3,Natural Environment Research Council,10,10,true,0,3,10,0,0,0,0,ok-count
+cambridge-20-gt/test-3,20,3,4,WIND POWER - A TURN FOR THE BETTER,10,10,true,0,9,10,0,0,0,0,ok-count
+cambridge-20-gt/test-4,20,4,0,The best bags for taking things to the sports centre or gym,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-20-gt/test-4,20,4,1,Why not try coasteering in North Devon?,10,10,true,0,5,10,0,0,0,0,ok-count
+cambridge-20-gt/test-4,20,4,2,Opportunities for graduates — freelance writing,10,10,true,0,7,10,0,0,0,0,ok-count
+cambridge-20-gt/test-4,20,4,3,How to make sure your CV catches the hiring manager's eye,10,10,true,0,1,10,0,0,0,0,ok-count
+cambridge-20-gt/test-4,20,4,4,How archaeologists made some exciting discoveries in southeast Turkey,10,10,true,0,9,10,0,0,0,0,ok-count

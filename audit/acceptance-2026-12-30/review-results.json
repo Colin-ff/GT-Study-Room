@@ -1,0 +1,18 @@
+{
+  "url": "http://127.0.0.1:41763/tests/cambridge-15-gt/test-2.html?practice=mock&mode=reading",
+  "pairRows": 6,
+  "pairTexts": [
+    "Heavy-duty locks and keys → There is an extra charge for locks and keys.",
+    "You can hire the unit with the storage capacity you need → It is possible to arrange to share a storage unit with someone else.",
+    "With 24-hour access → You can pick up your property from the storage unit during the night-time.",
+    "park cars and lorries immediately outside their units → You can drive your vehicle right next to your storage unit.",
+    "flexible hire periods → Students’ possessions can only be stored during vacation periods.",
+    "You are responsible for organising transport → The storage company will collect and deliver students’ property."
+  ],
+  "before": [],
+  "after": [
+    "manual T2 phrase"
+  ],
+  "manualAppended": true,
+  "errors": []
+}

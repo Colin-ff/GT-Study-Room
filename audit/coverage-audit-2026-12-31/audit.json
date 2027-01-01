@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-31",
+  "scope": "Read-only live Sites v35 audit",
+  "site": "https://gstudyroom.space",
+  "release_json": {
+    "http_status": 200,
+    "commit": "22ea89a5e7e031c5a898e11ccb7cbd4751628b7a",
+    "tree": "72c3e6cd1af248a26cf18e9dea00009c14b28670"
+  },
+  "marked_dom": {
+    "T1": {
+      "total": 3,
+      "registered": 3,
+      "unregistered": 0
+    },
+    "T2": {
+      "total": 3,
+      "registered": 3,
+      "unregistered": 0
+    },
+    "total": {
+      "total": 6,
+      "registered": 6,
+      "unregistered": 0
+    }
+  },
+  "marked_rows": [
+    {
+      "i": 0,
+      "color": "highlight-yellow",
+      "text": "Consumer",
+      "key": "0:title",
+      "before": {
+        "sel": "Consumer",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "Consumer",
+        "translation": "Consumer  n.  消费者、使用者\n本文义 · 购买商品的顾客",
+        "hidden": false
+      },
+      "test": 1,
+      "registered": true
+    },
+    {
+      "i": 1,
+      "color": "highlight-green",
+      "text": "What",
+      "key": "0:0",
+      "before": {
+        "sel": "What",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "What",
+        "translation": "What  pron.  什么、所…的事\n本文义 · what to do 指应该采取什么措施",
+        "hidden": false
+      },
+      "test": 1,
+      "registered": true
+    },
+    {
+      "i": 2,
+      "color": "highlight-yellow",
+      "text": "You",
+      "key": "q:0:q1:0",
+      "before": {
+        "sel": "You",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "You",
+        "translation": "You  pron.  你、你们\n本文义 · 指阅读建议的消费者",
+        "hidden": false
+      },
+      "test": 1,
+      "registered": true
+    },
+    {
+      "i": 0,
+      "color": "highlight-yellow",
+      "text": "Harvey's",
+      "key": "0:title",
+      "before": {
+        "sel": "Harvey's",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "Harvey's",
+        "translation": "Harvey's  暂未收录，可加入词汇表。",
+        "hidden": false
+      },
+      "test": 2,
+      "registered": true
+    },
+    {
+      "i": 1,
+      "color": "highlight-green",
+      "text": "Harv",
+      "key": "0:0",
+      "before": {
+        "sel": "Harv",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "Harv",
+        "translation": "Harv  暂未收录，可加入词汇表。",
+        "hidden": false
+      },
+      "test": 2,
+      "registered": true
+    },
+    {
+      "i": 2,
+      "color": "highlight-yellow",
+      "text": "The",
+      "key": "q:0:q1:0",
+      "before": {
+        "sel": "The",
+        "hidden": false,
+        "disabled": false
+      },
+      "after": {
+        "sel": "The",
+        "translation": "The  art.  该、这些\n本文义 · 特指上下文中的人或事物",
+        "hidden": false
+      },
+      "test": 2,
+      "registered": true
+    }
+  ],
+  "requested_terms": [
+    {
+      "term": "client",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "client",
+      "provider_result": "client  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "lorries",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "lorries",
+      "provider_result": "lorries  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "cluttering",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "cluttering",
+      "provider_result": "cluttering  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "decorated",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "decorated",
+      "provider_result": "decorated  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "nonsense",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "nonsense",
+      "provider_result": "nonsense  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "competitive",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "competitive",
+      "provider_result": "competitive  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "organising",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "organising",
+      "provider_result": "organising  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": true,
+        "reading-paraphrases.js.source.txt": true
+      }
+    },
+    {
+      "term": "van",
+      "location": "passage",
+      "dom_found": true,
+      "selected": "van",
+      "provider_result": "van  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    },
+    {
+      "term": "vehicle",
+      "location": "question",
+      "dom_found": true,
+      "selected": "vehicle",
+      "provider_result": "vehicle  暂未收录，可加入词汇表。",
+      "registered": true,
+      "source_exact_key_presence": {
+        "sample-translations.js.source.txt": false,
+        "vocabulary-coverage.js.source.txt": false,
+        "reading-paraphrases.js.source.txt": false
+      }
+    }
+  ],
+  "vocabulary_rendering": {
+    "T1": {
+      "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-1?mode=reading",
+      "panel": true,
+      "panelText": "Vocabulary\n一键翻译 ▾\nClose\n\nVocabulary · Consumer advice\n\n单词与短语\n同义替换\n+ 加词\n\n2 entries\n\nConsumer\nn. 消费者、用户\n本文义 · 购买商品的顾客\n我的备注\n×\nYou\npron. 你、你们\n本文义 · 指阅读建议的消费者\n我的备注\n×",
+      "rows": [
+        {
+          "i": 0,
+          "text": "Consumern.  消费者、用户\n本文义 · 购买商品的顾客我的备注×",
+          "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">Consumer</div><div class=\"vocab-definition\">n.  消费者、用户\n本文义 · 购买商品的顾客</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for Consumer\" style=\"height: 58px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove Consumer\">×</button></article>"
+        },
+        {
+          "i": 1,
+          "text": "Youpron.  你、你们\n本文义 · 指阅读建议的消费者我的备注×",
+          "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">You</div><div class=\"vocab-definition\">pron.  你、你们\n本文义 · 指阅读建议的消费者</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for You\" style=\"height: 58px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove You\">×</button></article>"
+        }
+      ],
+      "pairs": [
+        "Q1left with your neighbour → left with a neighbour",
+        "Q2doesn’t turn up → non-delivered item",
+        "Q3don’t receive the item → the item fails to arrive",
+        "Q4within 120 days → a time limit",
+        "Q5paid by credit card → a credit card payment",
+        "Q6PayPal’s online resolution centre → PayPal’s online resolution centre原词定位，文中未评价效率或口碑",
+        "自定义manual source → manual prompt"
+      ],
+      "buttons": [
+        {
+          "text": "黄色高亮",
+          "disabled": false
+        },
+        {
+          "text": "绿色高亮",
+          "disabled": false
+        },
+        {
+          "text": "全部高亮",
+          "disabled": false
+        }
+      ],
+      "scrollWidth": 731,
+      "innerWidth": 746
+    },
+    "T2": {
+      "url": "https://gstudyroom.space/tests/cambridge-15-gt/test-2?mode=reading",
+      "panel": true,
+      "panelText": "Vocabulary\n一键翻译 ▾\nClose\n\nVocabulary · Harvey's Storage\n\n单词与短语\n同义替换\n+ 加词\n\n3 entries\n\nHarvey's\n我的备注\n×\nThe\nart. 该、这些\n本文义 · 特指上下文中的人或事物\n我的备注\n×\nConsumer\nn. 消费者、用户\n本文义 · 购买商品的顾客\n我的备注\n×",
+      "rows": [
+        {
+          "i": 0,
+          "text": "Harvey's我的备注×",
+          "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">Harvey's</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for Harvey's\" style=\"height: 58px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove Harvey's\">×</button></article>"
+        },
+        {
+          "i": 1,
+          "text": "Theart.  该、这些\n本文义 · 特指上下文中的人或事物我的备注×",
+          "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">The</div><div class=\"vocab-definition\">art.  该、这些\n本文义 · 特指上下文中的人或事物</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for The\" style=\"height: 71px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove The\">×</button></article>"
+        },
+        {
+          "i": 2,
+          "text": "Consumern.  消费者、用户\n本文义 · 购买商品的顾客我的备注×",
+          "html": "<article class=\"vocab-row\"><div class=\"vocab-word-cell\"><div class=\"vocab-word\">Consumer</div><div class=\"vocab-definition\">n.  消费者、用户\n本文义 · 购买商品的顾客</div></div><div class=\"vocab-cell\"><span class=\"vocab-note-label\">我的备注</span><textarea maxlength=\"2000\" rows=\"2\" placeholder=\"Meaning or notes\" aria-label=\"Notes for Consumer\" style=\"height: 58px;\"></textarea><span class=\"vocab-feedback\" role=\"status\"></span></div><button class=\"vocab-button vocab-delete\" type=\"button\" aria-label=\"Remove Consumer\">×</button></article>"
+        }
+      ],
+      "pairs": [
+        "Q1heavy-duty locks and keys → extra charge",
+        "Q2storage capacity → share a storage unit",
+        "Q324-hour access → night-time",
+        "Q4immediately outside → right next to",
+        "Q5flexible hire periods → vacation periods",
+        "Q6organising transport → collect and deliver",
+        "自定义manual source → manual prompt"
+      ],
+      "buttons": [
+        {
+          "text": "黄色高亮",
+          "disabled": false
+        },
+        {
+          "text": "绿色高亮",
+          "disabled": false
+        },
+        {
+          "text": "全部高亮",
+          "disabled": false
+        }
+      ],
+      "scrollWidth": 731,
+      "innerWidth": 746
+    }
+  },
+  "synonyms": {
+    "T1_rows": [
+      "Q1left with your neighbour → left with a neighbour",
+      "Q2doesn’t turn up → non-delivered item",
+      "Q3don’t receive the item → the item fails to arrive",
+      "Q4within 120 days → a time limit",
+      "Q5paid by credit card → a credit card payment",
+      "Q6PayPal’s online resolution centre → PayPal’s online resolution centre原词定位，文中未评价效率或口碑",
+      "自定义manual source → manual prompt"
+    ],
+    "T2_rows": [
+      "Q1heavy-duty locks and keys → extra charge",
+      "Q2storage capacity → share a storage unit",
+      "Q324-hour access → night-time",
+      "Q4immediately outside → right next to",
+      "Q5flexible hire periods → vacation periods",
+      "Q6organising transport → collect and deliver",
+      "自定义manual source → manual prompt"
+    ]
+  },
+  "artifacts": [
+    "t1-initial.json",
+    "t1-initial.png",
+    "t1-marks.json",
+    "t1-vocab.json",
+    "t1-vocab.png",
+    "t2-initial.json",
+    "t2-initial.png",
+    "t2-marks.json",
+    "t2-vocab.json",
+    "t2-vocab.png",
+    "t2-targets.json",
+    "t2-targets.png",
+    "t2-client-missing.json",
+    "t2-client-missing.png",
+    "vehicle.json",
+    "phrase-controls.json",
+    "provider-presence.json"
+  ]
+}

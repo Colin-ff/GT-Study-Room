@@ -1,0 +1,154 @@
+{
+  "generatedAt": "2027-01-01",
+  "scope": [
+    "cambridge-15-gt/test-1",
+    "cambridge-15-gt/test-2",
+    "cambridge-15-gt/test-3",
+    "cambridge-15-gt/test-4",
+    "cambridge-16-gt/test-1",
+    "cambridge-16-gt/test-2",
+    "cambridge-16-gt/test-3",
+    "cambridge-16-gt/test-4",
+    "cambridge-17-gt/test-1",
+    "cambridge-17-gt/test-2",
+    "cambridge-17-gt/test-3",
+    "cambridge-17-gt/test-4"
+  ],
+  "articles": {
+    "cambridge-15-gt/test-1": {
+      "rows": 40,
+      "byPassage": {
+        "0": 6,
+        "1": 8,
+        "2": 8,
+        "3": 5,
+        "4": 13
+      },
+      "gaps": []
+    },
+    "cambridge-15-gt/test-2": {
+      "rows": 40,
+      "byPassage": {
+        "0": 6,
+        "1": 8,
+        "2": 6,
+        "3": 7,
+        "4": 13
+      },
+      "gaps": []
+    },
+    "cambridge-15-gt/test-3": {
+      "rows": 50,
+      "byPassage": {
+        "2": 10,
+        "4": 10,
+        "0": 10,
+        "1": 10,
+        "3": 10
+      },
+      "gaps": []
+    },
+    "cambridge-15-gt/test-4": {
+      "rows": 50,
+      "byPassage": {
+        "3": 10,
+        "4": 10,
+        "0": 10,
+        "1": 10,
+        "2": 10
+      },
+      "gaps": []
+    },
+    "cambridge-16-gt/test-1": {
+      "rows": 50,
+      "byPassage": {
+        "1": 10,
+        "2": 10,
+        "3": 10,
+        "0": 10,
+        "4": 10
+      },
+      "gaps": []
+    },
+    "cambridge-16-gt/test-2": {
+      "rows": 50,
+      "byPassage": {
+        "2": 10,
+        "3": 10,
+        "0": 10,
+        "1": 10,
+        "4": 10
+      },
+      "gaps": []
+    },
+    "cambridge-16-gt/test-3": {
+      "rows": 49,
+      "byPassage": {
+        "0": 10,
+        "1": 9,
+        "2": 10,
+        "3": 10,
+        "4": 10
+      },
+      "gaps": []
+    },
+    "cambridge-16-gt/test-4": {
+      "rows": 50,
+      "byPassage": {
+        "0": 10,
+        "1": 10,
+        "2": 10,
+        "3": 10,
+        "4": 10
+      },
+      "gaps": []
+    },
+    "cambridge-17-gt/test-1": {
+      "rows": 54,
+      "byPassage": {
+        "1": 8,
+        "2": 10,
+        "0": 6,
+        "3": 10,
+        "4": 10,
+        "5": 10
+      },
+      "gaps": []
+    },
+    "cambridge-17-gt/test-2": {
+      "rows": 50,
+      "byPassage": {
+        "0": 10,
+        "1": 10,
+        "2": 10,
+        "3": 10,
+        "4": 10
+      },
+      "gaps": []
+    },
+    "cambridge-17-gt/test-3": {
+      "rows": 43,
+      "byPassage": {
+        "0": 7,
+        "1": 10,
+        "2": 6,
+        "3": 10,
+        "4": 10
+      },
+      "gaps": []
+    },
+    "cambridge-17-gt/test-4": {
+      "rows": 45,
+      "byPassage": {
+        "4": 10,
+        "0": 10,
+        "1": 10,
+        "2": 10,
+        "3": 5
+      },
+      "gaps": []
+    }
+  },
+  "totalRows": 571,
+  "totalGaps": 0
+}

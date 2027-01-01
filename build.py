@@ -20,6 +20,9 @@ def build(root=ROOT):
     catalog_template = (root / "frontend/catalog.html").read_text(encoding="utf-8")
     reading_headings = json.loads((root / "bank/reading-headings.json").read_text(encoding="utf-8"))
     compatibility = json.loads((root / "bank/compatibility.json").read_text(encoding="utf-8"))
+    compatibility["reading_text_moves"] = json.loads(
+        (root / "bank/reading-highlight-map.json").read_text(encoding="utf-8")
+    )
     exam_styles, exam_script = page_assets("exam", "../../", version)
     catalog_styles, catalog_script = page_assets("catalog", "../", version)
 
@@ -59,7 +62,7 @@ def build(root=ROOT):
             data = json.dumps(test, ensure_ascii=False).replace("<", "\\u003c")
             target.write_text(exam.replace("__PAGE_TITLE__", f"G Study Room · {title} · Test {test_number}")
                               .replace("__BOOK_LABEL__", f"{title} · General Training")
-                              .replace("__TEST_LABEL__", f"Test {test_number} Practice")
+                              .replace("__TEST_LABEL__", f"Test {test_number}")
                               .replace("__BOOK_URL__", "../../" + book_url)
                               .replace("__APP_STYLES__", exam_styles).replace("__APP_SCRIPT__", exam_script)
                               .replace("__EXAM_DATA__", data), encoding="utf-8")
