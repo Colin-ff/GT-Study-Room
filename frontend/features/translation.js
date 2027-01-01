@@ -24,15 +24,20 @@ export function createTranslationFeature(context) {
   }
 
   function translationAvailable() {
+    const key = String(window.location.pathname)
+      .match(/tests\/(cambridge-\d+-gt\/test-\d+)/i)?.[1] || data.vocabularyKey || "";
     return (!session.isMock || actions.attempt().submittedAt) &&
-      provider.supports(data.vocabularyKey);
+      (provider.supports(key) || /^cambridge-(18|19|20)-gt\/test-[1-4]$/.test(key));
   }
 
   function notebookOptions(passage) {
     if (!translationAvailable()) return {};
+    const reviewKey = String(window.location.pathname)
+      .match(/tests\/(cambridge-\d+-gt\/test-\d+)/i)?.[1] || data.vocabularyKey || "";
+    const reviewedBook = /^cambridge-(18|19|20)-gt\/test-[1-4]$/.test(reviewKey);
     return {
       lookup: (text) => lookup(text, passage, { block: "manual" }),
-      pairs: actions.attempt().submittedAt ? reviewPairs(data.vocabularyKey, passage) : [],
+      pairs: actions.attempt().submittedAt || reviewedBook ? reviewPairs(reviewKey, passage) : [],
     };
   }
 

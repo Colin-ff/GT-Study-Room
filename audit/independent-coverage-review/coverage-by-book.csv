@@ -1,0 +1,7 @@
+﻿book,tests,passages,questions,articleTokens,questionTokens,totalTokens,articleUniqueRaw,normalizedUniqueTerms,providerSupported,providerHits,unregistered,uniqueCoverageRate,tokenCoverageRate,providerLexicalRows,providerExpandedRows,providerRecordTotal,lexicalImageDerivedRows,fallbackLeakUniqueTerms,excludedSourceImageTokens
+15,4,20,160,8958,3487,12445,3461,2797,true,2797,0,1,1,8427,52,8479,0,0,0
+16,4,20,160,9062,3262,12324,3646,2866,true,2866,0,1,1,8351,89,8440,0,0,0
+17,4,21,160,9275,3656,12931,3630,2828,true,2828,0,1,1,8594,95,8689,2,0,10068
+18,4,20,160,9174,3161,12335,3667,2879,true,2879,0,1,1,8225,0,8225,0,0,139500
+19,4,20,160,9348,3625,12973,3629,2836,true,2836,0,1,1,9246,0,9246,0,0,0
+20,4,20,160,9156,3529,12685,3466,2685,true,2685,0,1,1,8484,0,8484,0,0,0

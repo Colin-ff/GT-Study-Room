@@ -1,0 +1,338 @@
+{
+  "audit": "independent-coverage-review",
+  "generatedAt": "2027-01-01T10:37:56.194Z",
+  "snapshot": null,
+  "auditedCommit": null,
+  "methodology": {
+    "tokenRegex": "(?:[A-Za-z]\\.)+|[A-Za-z]+(?:[’'][A-Za-z]+|-[A-Za-z]+)*",
+    "normalization": "NFKC + lowercase + curly→straight apostrophe + whitespace collapse (matches providerKey)",
+    "textScopes": "article = passage title + blocks; question = all string fields of groups for the passage excluding sourceImage; phrase spot checks use curated multiword terms (lexical/expanded/target/15 paraphrase) or natural content bigrams",
+    "coverageRate": "providerHits / normalizedUniqueTerms (official provider supported testKeys only; unsupported fallback hits reported separately). Per-test sums and cross-test union figures are both reported.",
+    "publishable": false
+  },
+  "grand": {
+    "books": 6,
+    "tests": 24,
+    "articles": 121,
+    "questions": 960,
+    "groups": 169,
+    "sourceImageGroups": 13,
+    "articleTokens": 54973,
+    "questionTokens": 20720,
+    "totalTokens": 75693,
+    "excludedSourceImageTokens": 149568,
+    "articleUniqueRaw": 25189,
+    "normalizedUnique": 25128,
+    "providerHits": 25128,
+    "unregistered": 0,
+    "fallbackUnique": 0,
+    "fallbackTokens": 0,
+    "providerSupportedTests": 24,
+    "unsupportedTests": 0,
+    "lexicalRows": 51327,
+    "expandedRows": 236,
+    "uniqueCoverageRate": 1,
+    "tokenCoverageRate": 1,
+    "tokenHits": 75693,
+    "uniqueTermsUnionAll": 8200,
+    "providerHitsUnionAll": 8200,
+    "unionCoverageRate": 1,
+    "uniqueTermsUnion15to17": 5656,
+    "providerHitsUnion15to17": 5656,
+    "unionCoverageRate15to17": 1,
+    "uniqueTermsUnion18to20": 5503
+  },
+  "groups": {
+    "books15to17": {
+      "tests": 12,
+      "articles": 61,
+      "questions": 480,
+      "articleTokens": 27295,
+      "questionTokens": 10405,
+      "totalTokens": 37700,
+      "normalizedUniqueTerms": 12572,
+      "uniqueTermsUnion": 5656,
+      "providerHits": 12572,
+      "unregistered": 0,
+      "uniqueCoverageRate": 1,
+      "tokenCoverageRate": 1
+    },
+    "books18to20": {
+      "tests": 12,
+      "articles": 60,
+      "questions": 480,
+      "articleTokens": 27678,
+      "questionTokens": 10315,
+      "totalTokens": 37993,
+      "normalizedUniqueTerms": 12556,
+      "uniqueTermsUnion": 5503,
+      "providerHits": 12556,
+      "unregistered": 0,
+      "uniqueCoverageRate": 0,
+      "tokenCoverageRate": 0,
+      "fallbackUniqueTerms": 0,
+      "fallbackLeakTokenOccurrences": 0
+    }
+  },
+  "paraphrase": {
+    "rows1517": 580,
+    "groundedBoth1517": 570,
+    "assignedQuestionHasNeither1517": 5,
+    "wrongQuestionAttribution1517": 10,
+    "ungrounded1517": 0,
+    "identical1517": 4,
+    "groundedBothEx15T1T2": 498,
+    "rowsEx15T1T2": 500,
+    "rows18": 598,
+    "articles18": 60,
+    "articles1517": 61,
+    "articlesWithin8to12_1517": 54,
+    "deviatingArticles1517": 7,
+    "deviatingDetail1517": [
+      {
+        "testKey": "cambridge-15-gt/test-1",
+        "passage": 0,
+        "rows": 6
+      },
+      {
+        "testKey": "cambridge-15-gt/test-1",
+        "passage": 3,
+        "rows": 5
+      },
+      {
+        "testKey": "cambridge-15-gt/test-1",
+        "passage": 4,
+        "rows": 13
+      },
+      {
+        "testKey": "cambridge-15-gt/test-2",
+        "passage": 0,
+        "rows": 6
+      },
+      {
+        "testKey": "cambridge-15-gt/test-2",
+        "passage": 2,
+        "rows": 6
+      },
+      {
+        "testKey": "cambridge-15-gt/test-2",
+        "passage": 3,
+        "rows": 7
+      },
+      {
+        "testKey": "cambridge-15-gt/test-2",
+        "passage": 4,
+        "rows": 13
+      }
+    ]
+  },
+  "spotChecks": {
+    "totalChecks": 1210,
+    "articles": 121,
+    "perArticle": 10,
+    "supported": {
+      "checks": 1210,
+      "pass": 1066,
+      "fail": 144
+    },
+    "unsupported": {
+      "checks": 0,
+      "pass": 0,
+      "foundByFallback": 0
+    },
+    "byCategorySupported": {
+      "possessive": {
+        "checks": 79,
+        "pass": 79,
+        "found": 79
+      },
+      "hyphenated": {
+        "checks": 111,
+        "pass": 111,
+        "found": 111
+      },
+      "plural": {
+        "checks": 242,
+        "pass": 242,
+        "found": 242
+      },
+      "ordinary": {
+        "checks": 294,
+        "pass": 294,
+        "found": 294
+      },
+      "phrase": {
+        "checks": 242,
+        "pass": 98,
+        "found": 98
+      },
+      "question-stem": {
+        "checks": 242,
+        "pass": 242,
+        "found": 242
+      }
+    },
+    "byCategoryUnsupported": {},
+    "phrase": {
+      "supportedCurated": {
+        "checks": 95,
+        "pass": 95
+      },
+      "supportedNatural": {
+        "checks": 147,
+        "pass": 3
+      },
+      "unsupported": {
+        "checks": 0,
+        "pass": 0
+      },
+      "naturalSamples": [
+        {
+          "testKey": "cambridge-15-gt/test-1",
+          "passage": 0,
+          "term": "item cost"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-1",
+          "passage": 1,
+          "term": "exterior stays"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-1",
+          "passage": 3,
+          "term": "get either"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-1",
+          "passage": 4,
+          "term": "brought enormous"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-2",
+          "passage": 0,
+          "term": "secure units"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-2",
+          "passage": 1,
+          "term": "holds collections"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-2",
+          "passage": 2,
+          "term": "high concentrations"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-2",
+          "passage": 3,
+          "term": "feel like"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-2",
+          "passage": 4,
+          "term": "come near"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-3",
+          "passage": 0,
+          "term": "glass trophy"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-3",
+          "passage": 1,
+          "term": "provides wrist"
+        },
+        {
+          "testKey": "cambridge-15-gt/test-3",
+          "passage": 2,
+          "term": "someone within"
+        }
+      ]
+    }
+  },
+  "providerDataCheck": {
+    "lexicalCoverage": {
+      "generatedAt": "2026-12-31",
+      "historicalTargetRecords": 13315,
+      "totalRecords": 51327,
+      "uniqueEntries": 20776,
+      "verifiedRecords": 10781,
+      "generatedRecords": 40546,
+      "pendingMissing": 0,
+      "skipped": 0,
+      "coverage": 1
+    },
+    "lexicalRows": 51327,
+    "expandedRows": 236,
+    "rawTotalRows": 51563,
+    "imageDerivedRows": 2,
+    "cleanedTotalRows": 51561,
+    "distinctPairs": 908,
+    "topRepeatedPairs": [
+      {
+        "pair": "part => section",
+        "count": 31
+      },
+      {
+        "pair": "construct => build",
+        "count": 14
+      },
+      {
+        "pair": "there => there",
+        "count": 10
+      },
+      {
+        "pair": "wildlife => animals",
+        "count": 8
+      },
+      {
+        "pair": "boots => boots",
+        "count": 7
+      },
+      {
+        "pair": "bags => bag",
+        "count": 7
+      },
+      {
+        "pair": "path => path",
+        "count": 5
+      },
+      {
+        "pair": "some => some",
+        "count": 5
+      },
+      {
+        "pair": "student => students",
+        "count": 5
+      },
+      {
+        "pair": "festivals => event",
+        "count": 5
+      },
+      {
+        "pair": "festival => event",
+        "count": 5
+      },
+      {
+        "pair": "needed => required",
+        "count": 4
+      },
+      {
+        "pair": "keyboard => keyboard",
+        "count": 4
+      },
+      {
+        "pair": "species => types",
+        "count": 4
+      },
+      {
+        "pair": "pupils => pupil",
+        "count": 4
+      }
+    ]
+  },
+  "conclusion": {
+    "publishable": false,
+    "reason": "Cambridge 18-20 无 lexical provider 数据与同义替换数据；15-17 的 15 T3/T4、16、17 同义替换多未对应题干/答案与原文；17 T1 lexical 数据被 base64 sourceImage 污染；另有字段/质量缺陷。"
+  }
+}

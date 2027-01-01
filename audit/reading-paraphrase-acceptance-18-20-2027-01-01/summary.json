@@ -1,0 +1,703 @@
+{
+  "generatedAt": "2027-01-01",
+  "port": 4176,
+  "passed": true,
+  "pages": [
+    {
+      "book": 18,
+      "test": 1,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · What to do if your clothes have been lost or damaged by a dry cleaner"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q2\nprovide → give\nPassage 1 Â· Q2 Â· bank/OCR aligned wording",
+        "Q5\npayment → compensation\nPassage 1 Â· Q5 Â· bank/OCR aligned wording",
+        "Q5\nclaim → request\nPassage 1 Â· Q5 Â· bank/OCR aligned wording"
+      ]
+    },
+    {
+      "book": 18,
+      "test": 2,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Choosing the best sleeping bag"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Choosing the best sleeping bag"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Choosing the best sleeping bag"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Choosing the best sleeping bag"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Choosing the best sleeping bag"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Choosing the best sleeping bag"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Choosing the best sleeping bag"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nSleeping → sleeping\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+        "Q1\nBag → bag\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+        "Q1\nSleep → sleeping\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor"
+      ]
+    },
+    {
+      "book": 18,
+      "test": 3,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Manly Beaches"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Manly Beaches"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Manly Beaches"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Manly Beaches"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Manly Beaches"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Manly Beaches"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Manly Beaches"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q6\nuse → employ\nPassage 1 Â· Q6 Â· bank/OCR aligned wording",
+        "Q6\nwork → employment\nPassage 1 Â· Q6 Â· bank/OCR aligned wording",
+        "Q1\nBeaches → beach\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor"
+      ]
+    },
+    {
+      "book": 18,
+      "test": 4,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best ice cream makers"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best ice cream makers"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best ice cream makers"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best ice cream makers"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best ice cream makers"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best ice cream makers"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q3\nset → fixed\nPassage 1 Â· Q3 Â· bank/OCR aligned wording",
+        "Q1\nIce → ice\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+        "Q1\nCream → cream\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor"
+      ]
+    },
+    {
+      "book": 19,
+      "test": 1,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Gobridge Tramlink — Frequently Asked Questions (FAQs)"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q4\nprice → cost\nPassage 1 Â· Q4 Â· bank/OCR aligned wording",
+        "Q6\nextra → additional\nPassage 1 Â· Q6 Â· bank/OCR aligned wording",
+        "Q6\nevent → festivals\nPassage 1 Â· Q6 Â· bank/OCR aligned wording"
+      ]
+    },
+    {
+      "book": 19,
+      "test": 2,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Local campsites"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Local campsites"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Local campsites"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Local campsites"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Local campsites"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Local campsites"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Local campsites"
+        },
+        {
+          "passage": "7",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Local campsites"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q3\ncamping → camp\nPassage 1 Â· Q3 Â· bank/OCR lexical anchor",
+        "Q4\ncampers → Campers\nPassage 1 Â· Q4 Â· bank/OCR lexical anchor",
+        "Q6\nfew → Few\nPassage 1 Â· Q6 Â· bank/OCR lexical anchor"
+      ]
+    },
+    {
+      "book": 19,
+      "test": 3,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Film reviews"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Film reviews"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Film reviews"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Film reviews"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Film reviews"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Film reviews"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Film reviews"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nreviews → reviewer\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+        "Q2\nFilm → film\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor",
+        "Q2\nseemed → seems\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor"
+      ]
+    },
+    {
+      "book": 19,
+      "test": 4,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Customer reviews of cafés in the town of Artingly"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Customer reviews of cafés in the town of Artingly"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Customer reviews of cafés in the town of Artingly"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Customer reviews of cafés in the town of Artingly"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Customer reviews of cafés in the town of Artingly"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Customer reviews of cafés in the town of Artingly"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Customer reviews of cafés in the town of Artingly"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\ncup → Cup\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+        "Q4\nCustomer → customer\nPassage 1 Â· Q4 Â· bank/OCR lexical anchor",
+        "Q4\nLocal → local\nPassage 1 Â· Q4 Â· bank/OCR lexical anchor"
+      ]
+    },
+    {
+      "book": 20,
+      "test": 1,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Top campsites to visit"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Top campsites to visit"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Top campsites to visit"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Top campsites to visit"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Top campsites to visit"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Top campsites to visit"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Top campsites to visit"
+        },
+        {
+          "passage": "7",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Top campsites to visit"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\ntents → tent\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+        "Q2\nthere → There\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor",
+        "Q3\nthere → There\nPassage 1 Â· Q3 Â· bank/OCR lexical anchor"
+      ]
+    },
+    {
+      "book": 20,
+      "test": 2,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Great cycling trails"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Great cycling trails"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Great cycling trails"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Great cycling trails"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Great cycling trails"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Great cycling trails"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Great cycling trails"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q6\nformer → old\nPassage 1 Â· Q6 Â· bank/OCR aligned wording",
+        "Q1\ntrails → trail\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+        "Q1\nCycle → cycle\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor"
+      ]
+    },
+    {
+      "book": 20,
+      "test": 3,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Why not visit Wales and go to a festival?"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Why not visit Wales and go to a festival?"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Why not visit Wales and go to a festival?"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Why not visit Wales and go to a festival?"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Why not visit Wales and go to a festival?"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · Why not visit Wales and go to a festival?"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q1\nfestivals → event\nPassage 1 Â· Q1 Â· bank/OCR aligned wording",
+        "Q1\nfestival → event\nPassage 1 Â· Q1 Â· bank/OCR aligned wording",
+        "Q2\nfestivals → event\nPassage 1 Â· Q2 Â· bank/OCR aligned wording"
+      ]
+    },
+    {
+      "book": 20,
+      "test": 4,
+      "rows": 10,
+      "tabEnabled": true,
+      "switches": [
+        {
+          "passage": "0",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+        },
+        {
+          "passage": "1",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+        },
+        {
+          "passage": "2",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+        },
+        {
+          "passage": "3",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+        },
+        {
+          "passage": "4",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+        },
+        {
+          "passage": "5",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+        },
+        {
+          "passage": "6",
+          "tabEnabled": true,
+          "rows": 10,
+          "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+        }
+      ],
+      "errors": 0,
+      "networkErrors": 0,
+      "overflow": false,
+      "sample": [
+        "Q7\nheavier → weighed more\nPassage 1 Â· Q7 Â· bank/OCR aligned wording",
+        "Q1\nbags → bag\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+        "Q2\nbags → bag\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor"
+      ]
+    }
+  ]
+}

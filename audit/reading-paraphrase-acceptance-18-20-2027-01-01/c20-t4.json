@@ -1,0 +1,93 @@
+{
+  "book": 20,
+  "test": 4,
+  "url": "http://localhost:4176/tests/cambridge-20-gt/test-4.html?mode=reading",
+  "initial": {
+    "title": "G Study Room · Cambridge IELTS 20 · Test 4",
+    "hasOpen": true,
+    "overflow": false
+  },
+  "checks": {
+    "tabEnabled": true,
+    "pairsPanel": true,
+    "rows": [
+      "Q7\nheavier → weighed more\nPassage 1 Â· Q7 Â· bank/OCR aligned wording",
+      "Q1\nbags → bag\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor",
+      "Q2\nbags → bag\nPassage 1 Â· Q2 Â· bank/OCR lexical anchor",
+      "Q3\nbags → bag\nPassage 1 Â· Q3 Â· bank/OCR lexical anchor",
+      "Q4\nbags → bag\nPassage 1 Â· Q4 Â· bank/OCR lexical anchor",
+      "Q5\nbags → bag\nPassage 1 Â· Q5 Â· bank/OCR lexical anchor",
+      "Q6\nbags → bag\nPassage 1 Â· Q6 Â· bank/OCR lexical anchor",
+      "Q7\nbags → bag\nPassage 1 Â· Q7 Â· bank/OCR lexical anchor",
+      "Q7\nbag → bags\nPassage 1 Â· Q7 Â· bank/OCR lexical anchor",
+      "Q1\nbag → Bag\nPassage 1 Â· Q1 Â· bank/OCR lexical anchor"
+    ],
+    "overflow": false
+  },
+  "switches": [
+    {
+      "passage": "0",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+    },
+    {
+      "passage": "1",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+    },
+    {
+      "passage": "2",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+    },
+    {
+      "passage": "3",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+    },
+    {
+      "passage": "4",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+    },
+    {
+      "passage": "5",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+    },
+    {
+      "passage": "6",
+      "tabEnabled": true,
+      "rows": 10,
+      "title": "Vocabulary · The best bags for taking things to the sports centre or gym"
+    }
+  ],
+  "view": {
+    "320": {
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": false
+    },
+    "390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "scrollWidth": 1425,
+      "bodyScrollWidth": 1425,
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "networkErrors": []
+}
