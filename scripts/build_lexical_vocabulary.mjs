@@ -59,7 +59,14 @@ const addToken = (key, passage, token) => {
   if (value && records[key]?.[passage]) records[key][passage].set(value, null);
 };
 const addText = (key, passage, text) => {
-  for (const token of String(text || "").match(words) || []) addToken(key, passage, token);
+  const source = String(text || "");
+  for (const match of source.matchAll(words)) {
+    const token = match[0];
+    const start = match.index ?? 0;
+    const end = start + token.length;
+    if (/\d/.test(source[start - 1] || "") || /\d/.test(source[end] || "")) continue;
+    addToken(key, passage, token);
+  }
 };
 
 for (const item of target.items) addText("cambridge-" + item.book + "-gt/test-" + item.test, item.passage, item.term);
@@ -81,11 +88,62 @@ addVerifiedTable(localVerifiedLexicon);
 for (const table of supplements) addVerifiedTable(table);
 for (const passages of Object.values(expanded)) for (const entry of passages) addVerifiedTable(entry.terms);
 
+// Reuse a verified base word for common inflected forms that are present in
+// the bank. This keeps the dictionary local while covering regular plurals,
+// third-person forms, past forms, and -ing forms without inventing meanings.
+// Ambiguous or irregular forms are left pending for explicit review.
+const candidateTerms = new Set();
+for (const passageMaps of Object.values(records)) for (const passageMap of passageMaps)
+  for (const term of passageMap.keys()) candidateTerms.add(term);
+const familyDerivedTerms = new Set();
+const usableRow = (row) => Array.isArray(row) && row.length >= 3 &&
+  row[1] && row[2] && !["事物或概念", "文中提到的对象或概念", "性质或特征"].includes(row[1]) &&
+  !["事物或概念", "文中提到的对象或概念", "性质或特征"].includes(row[2]);
+const familyRoots = (term) => {
+  const roots = [];
+  const add = (root) => { if (root && root !== term && root.length >= 3) roots.push(root); };
+  if (term.endsWith("ies") && term.length > 4) add(term.slice(0, -3) + "y");
+  if (term.endsWith("ied") && term.length > 4) add(term.slice(0, -3) + "y");
+  if (term.endsWith("ves") && term.length > 4) {
+    add(term.slice(0, -3) + "f");
+    add(term.slice(0, -3) + "fe");
+  }
+  if (term.endsWith("ing") && term.length > 5) {
+    const stem = term.slice(0, -3);
+    add(stem);
+    add(stem + "e");
+    if (/(.)\1$/.test(stem)) add(stem.slice(0, -1));
+  }
+  if (term.endsWith("ed") && term.length > 4) {
+    const stem = term.slice(0, -2);
+    add(stem);
+    add(stem + "e");
+    if (/(.)\1$/.test(stem)) add(stem.slice(0, -1));
+  }
+  if (term.endsWith("es") && term.length > 4) {
+    add(term.slice(0, -2));
+    add(term.slice(0, -1));
+  }
+  if (term.endsWith("s") && term.length > 3 && !term.endsWith("ss") && !term.endsWith("us"))
+    add(term.slice(0, -1));
+  return [...new Set(roots)];
+};
+for (const term of [...candidateTerms].sort()) {
+  if (verifiedRows.has(term) || properNames.has(term)) continue;
+  const roots = familyRoots(term).filter((root) => usableRow(verifiedRows.get(root)));
+  const uniqueRoots = [...new Set(roots)];
+  if (uniqueRoots.length !== 1) continue;
+  const base = verifiedRows.get(uniqueRoots[0]);
+  verifiedRows.set(term, [base[0], base[1], base[2], ""]);
+  familyDerivedTerms.add(term);
+}
+
 const output = {};
 let candidateRecords = 0;
 let totalRecords = 0;
 let verifiedRecords = 0;
 let unregisteredRecords = 0;
+let derivedRecords = 0;
 const uniqueCandidates = new Set();
 const uniqueEntries = new Set();
 const pending = [];
@@ -102,6 +160,7 @@ for (const key of keys) {
         continue;
       }
       totalRecords++;
+      if (familyDerivedTerms.has(term)) derivedRecords++;
       uniqueEntries.add(term);
       terms[term] = [
         known[0], known[1], known[2],
@@ -121,6 +180,8 @@ const coverage = {
   uniqueCandidates: uniqueCandidates.size,
   uniqueEntries: uniqueEntries.size,
   verifiedRecords,
+  derivedRecords,
+  derivedUniqueEntries: familyDerivedTerms.size,
   generatedRecords: 0,
   unregisteredRecords,
   pendingMissing: unregisteredRecords,
