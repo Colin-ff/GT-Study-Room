@@ -6,6 +6,8 @@ import { localVerifiedLexicon } from "../frontend/data/local-verified-lexicon.js
 import commonAdditions from "../frontend/data/common-lexical-additions.js";
 import extendedAdditions from "../frontend/data/extended-lexical-additions.js";
 import backfillAdditions from "../frontend/data/lexical-backfill-2027-01-02.js";
+import backfillAdditions2 from "../frontend/data/lexical-backfill-2027-01-02b.js";
+import backfillAdditions3 from "../frontend/data/lexical-backfill-2027-01-02c.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const targetPath = path.join(root, "audit/coverage-expansion-2026-12-31/target-missing-terms.json");
@@ -93,6 +95,8 @@ addVerifiedTable(localVerifiedLexicon);
 addVerifiedTable(commonAdditions);
 addVerifiedTable(extendedAdditions);
 addVerifiedTable(backfillAdditions);
+addVerifiedTable(backfillAdditions2);
+addVerifiedTable(backfillAdditions3);
 for (const table of supplements) addVerifiedTable(table);
 for (const passages of Object.values(expanded)) for (const entry of passages) addVerifiedTable(entry.terms);
 
