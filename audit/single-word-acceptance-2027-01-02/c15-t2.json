@@ -3,16 +3,17 @@
   "test": 2,
   "url": "http://localhost:4177/tests/cambridge-15-gt/test-2.html?mode=reading",
   "seeded": {
-    "term": "business",
+    "term": "books",
     "passage": 0,
-    "owner": "0:1",
-    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:1\":[[570,578,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}"
+    "owner": "0:3",
+    "state": "{\"attempts\":{\"reading\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{\"0:3\":[[164,169,\"yellow\"]]},\"drafts\":[\"\",\"\"],\"submittedAt\":null},\"writing\":{\"deadline\":null,\"remainingMs\":3600000,\"timerPaused\":true,\"answers\":{},\"flags\":{},\"highlights\":{},\"drafts\":[\"\",\"\"],\"submittedAt\":null}},\"history\":[]}"
   },
   "translated": {
-    "term": "business",
-    "progress": "已保存 1 词 · 已翻译 1/1",
+    "term": "books",
+    "progress": "已保存 1 词 · 已翻译 0/1 · 未收录 1（tteri）",
     "rows": [
-      "business\nn. 企业、生意\n本文义 · 配偶经营的业务\n我的备注\n×"
+      "business\nn. 企业、生意\n本文义 · 配偶经营的业务\n我的备注\n×",
+      "tteri\n我的备注\n×"
     ],
     "overflow": false
   },

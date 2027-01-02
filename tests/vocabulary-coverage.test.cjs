@@ -60,6 +60,20 @@ test('ordinary-word casing is normalised and QA words have local meanings', asyn
   );
 });
 
+test('regular word families reuse verified local meanings', async () => {
+  const { sampleProvider, lexicalCoverage } = await modules();
+  assert.ok(lexicalCoverage.derivedUniqueEntries > 0);
+  for (const [term, testKey, passage, root] of [
+    ['payments', 'cambridge-15-gt/test-1', 3, 'payment'],
+    ['buildings', 'cambridge-15-gt/test-2', 1, 'building'],
+  ]) {
+    const derived = sampleProvider.translate(term, { testKey, passage });
+    const base = sampleProvider.translate(root, { testKey, passage });
+    assert.deepEqual(derived?.meanings, base?.meanings, term);
+    assert.equal(derived?.source, 'verified-local', term);
+  }
+});
+
 test('all Cambridge tests expose local lexical indexes', async () => {
   const { sampleProvider, lexicalVocabulary } = await modules();
   for (const book of [15, 16, 17, 18, 19, 20]) for (let testNumber = 1; testNumber <= 4; testNumber++) {
