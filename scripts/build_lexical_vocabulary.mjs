@@ -3,6 +3,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { common, supplements } from "../frontend/data/reading-terms.js";
 import { localVerifiedLexicon } from "../frontend/data/local-verified-lexicon.js";
+import commonAdditions from "../frontend/data/common-lexical-additions.js";
+import extendedAdditions from "../frontend/data/extended-lexical-additions.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const targetPath = path.join(root, "audit/coverage-expansion-2026-12-31/target-missing-terms.json");
@@ -18,6 +20,7 @@ const normalise = (value) => String(value || "")
   .toLowerCase();
 const isWord = (value) => /^[A-Za-z]+(?:['’\-][A-Za-z]+)*$/.test(String(value || ""));
 const canonical = (value) => normalise(value);
+const ignoredArtifacts = new Set(["e", "g", "d", "i", "k", "m", "n", "p", "s", "ii", "iii", "iv", "v", "vi", "vii", "viii", "pm", "caf", "th"]);
 
 const records = Object.fromEntries(keys.map((key) => [key, Array.from({ length: books[key].passages.length }, () => new Map())]));
 const contexts = Object.fromEntries(keys.map((key) => [key, books[key].passages.map((passage) => passage.title)]));
@@ -56,6 +59,7 @@ const isProperName = (token) => {
 const addToken = (key, passage, token) => {
   if (!isWord(token) || isProperName(token)) return;
   const value = canonical(token);
+  if (ignoredArtifacts.has(value)) return;
   if (value && records[key]?.[passage]) records[key][passage].set(value, null);
 };
 const addText = (key, passage, text) => {
@@ -85,6 +89,8 @@ const addVerifiedTable = (table) => {
 };
 addVerifiedTable(common);
 addVerifiedTable(localVerifiedLexicon);
+addVerifiedTable(commonAdditions);
+addVerifiedTable(extendedAdditions);
 for (const table of supplements) addVerifiedTable(table);
 for (const passages of Object.values(expanded)) for (const entry of passages) addVerifiedTable(entry.terms);
 
@@ -128,14 +134,19 @@ const familyRoots = (term) => {
     add(term.slice(0, -1));
   return [...new Set(roots)];
 };
-for (const term of [...candidateTerms].sort()) {
-  if (verifiedRows.has(term) || properNames.has(term)) continue;
-  const roots = familyRoots(term).filter((root) => usableRow(verifiedRows.get(root)));
-  const uniqueRoots = [...new Set(roots)];
-  if (uniqueRoots.length !== 1) continue;
-  const base = verifiedRows.get(uniqueRoots[0]);
-  verifiedRows.set(term, [base[0], base[1], base[2], ""]);
-  familyDerivedTerms.add(term);
+let changed = true;
+while (changed) {
+  changed = false;
+  for (const term of [...candidateTerms].sort()) {
+    if (verifiedRows.has(term) || properNames.has(term)) continue;
+    const roots = familyRoots(term).filter((root) => usableRow(verifiedRows.get(root)));
+    const uniqueRoots = [...new Set(roots)];
+    if (uniqueRoots.length !== 1) continue;
+    const base = verifiedRows.get(uniqueRoots[0]);
+    verifiedRows.set(term, [base[0], base[1], base[2], ""]);
+    familyDerivedTerms.add(term);
+    changed = true;
+  }
 }
 
 const output = {};

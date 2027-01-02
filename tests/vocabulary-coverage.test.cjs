@@ -31,6 +31,7 @@ test('lexical inventory contains verified single words only', async () => {
   assert.equal(lexicalCoverage.generatedRecords, 0);
   assert.equal(lexicalCoverage.pendingMissing, lexicalCoverage.unregisteredRecords);
   assert.ok(lexicalCoverage.unregisteredRecords > 0);
+  assert.ok(lexicalCoverage.coverage >= 0.8, `coverage ${lexicalCoverage.coverage}`);
   assert.equal(lexicalCoverage.coverage, lexicalCoverage.verifiedRecords / lexicalCoverage.candidateRecords);
 });
 

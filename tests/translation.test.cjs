@@ -173,10 +173,12 @@ test("empty selection, storage failure, stale requests, mock and unrelated tests
   await delay(10);
   assert.equal(y.values.has(notebook), false);
   assert.equal(y.q("#translation-progress").textContent, "");
-  for (const options of [{ mock: true }, { number: 2 }, { book: 14 }]) {
+  for (const options of [{ mock: true }, { book: 14 }]) {
     const z = await setup(t, options);
     assert.equal(z.q("#translate-yellow, #translate-word"), null);
   }
+  const supported = await setup(t, { number: 2 });
+  assert.ok(supported.q("#translate-yellow, #translate-word"));
 });
 
 test("all seven groups resolve through their real annotation nodes, including options and filtered worksheets", async (t) => {
