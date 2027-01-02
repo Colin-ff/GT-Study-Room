@@ -15,6 +15,11 @@ class ReleaseTests(unittest.TestCase):
     def git(self, root, *args):
         return subprocess.check_output(["git", "-C", str(root), *args], stderr=subprocess.PIPE).decode().strip()
 
+    def write_fixture(self, path, text):
+        # Write committed fixture bytes explicitly so Windows newline
+        # translation cannot change the blob that source_tree verifies.
+        path.write_bytes(text.encode("utf-8"))
+
     def init_repo(self, root, remote):
         root.mkdir()
         self.git(root, "init", "-q")
@@ -38,12 +43,12 @@ class ReleaseTests(unittest.TestCase):
         manifest = json.dumps({"project_id": self.project, "static": {"directory": "dist"}})
         for repo in (self.source, self.stage):
             (repo / ".openai").mkdir()
-            (repo / ".openai/hosting.json").write_text(manifest)
-            (repo / ".gitignore").write_text("dist/\n.openai/github-source.json\n")
+            self.write_fixture(repo / ".openai/hosting.json", manifest)
+            self.write_fixture(repo / ".gitignore", "dist/\n.openai/github-source.json\n")
         (self.source / "frontend").mkdir()
-        (self.source / "frontend/home.html").write_text("<h1>Committed GitHub page</h1>")
-        (self.source / "build.py").write_text("from pathlib import Path\nPath('dist').mkdir(exist_ok=True)\nPath('dist/index.html').write_text(Path('frontend/home.html').read_text())\n")
-        (self.stage / "old-root-template.html").write_text("old mirror")
+        self.write_fixture(self.source / "frontend/home.html", "<h1>Committed GitHub page</h1>")
+        self.write_fixture(self.source / "build.py", "from pathlib import Path\nPath('dist').mkdir(exist_ok=True)\nPath('dist/index.html').write_text(Path('frontend/home.html').read_text())\n")
+        self.write_fixture(self.stage / "old-root-template.html", "old mirror")
         self.sha = self.commit(self.source)
         self.commit(self.stage)
 

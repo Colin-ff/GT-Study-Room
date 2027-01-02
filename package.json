@@ -3,8 +3,8 @@
   "private": true,
   "scripts": {
     "dev": "node preview.mjs",
-    "build": "python3 build.py",
-    "test": "python3 build.py && node --test tests/*.test.cjs && python3 -m unittest discover -s tests"
+    "build": "python build.py",
+    "test": "python build.py && node --test tests/*.test.cjs && python -m unittest discover -s tests"
   },
   "devDependencies": {
     "@phosphor-icons/core": "2.1.1",

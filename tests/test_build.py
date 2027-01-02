@@ -15,10 +15,10 @@ class BuildTests(unittest.TestCase):
         subprocess.run([sys.executable,"build.py"],cwd=ROOT,check=True)
 
     def test_all_28_compiled_question_payloads_match_the_pre_refactor_baseline(self):
-        fixture=json.loads((ROOT/'tests/fixtures/bank-invariants.json').read_text())
+        fixture=json.loads((ROOT/'tests/fixtures/bank-invariants.json').read_text(encoding='utf-8'))
         self.assertEqual(len(fixture),28)
         for name,expected in fixture.items():
-            html=(ROOT/'dist/tests'/name).read_text()
+            html=(ROOT/'dist/tests'/name).read_text(encoding='utf-8')
             data=json.loads(re.search(r'<script type="application/json" id="test-data">(.*?)</script>',html,re.S)[1])
             actual=hashlib.sha256(json.dumps(data,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
             self.assertEqual(actual,expected,name)
@@ -28,7 +28,7 @@ class BuildTests(unittest.TestCase):
         subprocess.run([sys.executable,'build.py'],cwd=ROOT,check=True)
         self.assertFalse((ROOT/'dist/stale.js').exists())
         for html in (ROOT/'dist').rglob('*.html'):
-            for target in re.findall(r'(?:src|href)="([^"]*assets/app/[^"]+)"',html.read_text()):
+            for target in re.findall(r'(?:src|href)="([^"]*assets/app/[^"]+)"',html.read_text(encoding='utf-8')):
                 self.assertTrue((html.parent/target).resolve().is_file(),str(html)+': '+target)
 
 
